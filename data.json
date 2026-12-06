@@ -34,7 +34,7 @@
     "ate": "2027-01-31",
     "cor": "forte",
     "de": "2027-01-16",
-    "foco": "Cooper de teste, alvo de 2.900 m",
+    "foco": "Cooper de teste, alvo de 2.900 m. Se ficar longe do caminho para 3.000, a meta desce para 2.950 ou 2.900.",
     "nome": "Teste",
     "periodo": "Segunda quinzena de janeiro",
     "status": "proxima"
@@ -52,7 +52,7 @@
     "ate": "2027-05-15",
     "cor": "forte",
     "de": "2027-04-01",
-    "foco": "Ritmo de 4'00 a 4'08, simulado e polimento",
+    "foco": "Ritmo da meta (4'00), simulado e polimento",
     "nome": "Específico",
     "periodo": "Abril até o TAF",
     "status": "proxima"
@@ -60,10 +60,10 @@
   ],
   "inicioCiclo": "2026-11-19",
   "meta": {
-   "distancia": 2900,
+   "distancia": 3000,
    "prova": "TAF de maio de 2027",
-   "ritmo": "4'08",
-   "volta": "1'39"
+   "ritmo": "4'00",
+   "volta": "1'36"
   },
   "pendencias": [
    {
@@ -108,8 +108,8 @@
    },
    {
     "cls": "forte",
-    "controle": "piso 2.900, alvo 3.000 m",
-    "ritmo": "4'00 a 4'08",
+    "controle": "3.000 m (piso 2.900)",
+    "ritmo": "4'00",
     "tipo": "Meta de maio"
    }
   ],
@@ -151,7 +151,7 @@
     {
      "data": "2027-05-15",
      "rotulo": "TAF maio",
-     "valor": "2.900 a 3.000"
+     "valor": "3.000"
     }
    ]
   },

@@ -1,6 +1,6 @@
 # RAIA
 
-App de treinos de corrida rumo aos 2.900 m no Cooper de 12 minutos. Instala no Android pelo Chrome e funciona sem internet com os últimos dados salvos.
+App de treinos de corrida rumo aos 3.000 m no Cooper de 12 minutos. Instala no Android pelo Chrome e funciona sem internet com os últimos dados salvos.
 
 ## Arquivos
 

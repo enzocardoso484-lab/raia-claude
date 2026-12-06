@@ -1,5 +1,5 @@
 // RAIA: abre na hora com a última versão salva e guarda a nova em segundo plano.
-const V = 'raia-v2';
+const V = 'raia-v2-1';
 const BASE = self.registration.scope;
 const url = p => new URL(p, BASE).href;
 const PAGINA = url('./');
