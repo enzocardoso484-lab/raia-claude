@@ -13,37 +13,37 @@
     "status": "feito"
    },
    {
-    "ate": "2026-12-20",
+    "ate": "2026-12-16",
     "cor": "leve",
     "de": "2026-11-23",
-    "foco": "Volume de cerca de 26 para 32 km por semana, 1 treino de qualidade",
+    "foco": "4 corridas por semana, volume de cerca de 20 para 30 km, 1 treino de qualidade",
     "nome": "Base 1",
-    "periodo": "23/11 até as férias",
+    "periodo": "23/11 a 16/12",
     "status": "atual"
    },
    {
-    "ate": "2027-01-19",
+    "ate": "2027-01-15",
     "cor": "leve",
-    "de": "2026-12-21",
-    "foco": "5 dias de corrida, volume até 38 a 40 km, longão até 80 min",
+    "de": "2026-12-17",
+    "foco": "5 corridas e 2 treinos de qualidade por semana, volume até cerca de 40 km, longão até 80 min",
     "nome": "Base 2",
-    "periodo": "Férias de 30 dias",
+    "periodo": "Férias, 17/12 a 15/01",
     "status": "proxima"
    },
    {
     "ate": "2027-01-31",
     "cor": "forte",
-    "de": "2027-01-20",
-    "foco": "Cooper de teste, alvo de 2.850 m",
+    "de": "2027-01-16",
+    "foco": "Cooper de teste, alvo de 2.900 m",
     "nome": "Teste",
-    "periodo": "Fim de janeiro",
+    "periodo": "Segunda quinzena de janeiro",
     "status": "proxima"
    },
    {
     "ate": "2027-03-31",
     "cor": "mod",
     "de": "2027-02-01",
-    "foco": "Limiar e tiros de 1.000 m, 2 treinos de qualidade",
+    "foco": "Limiar e tiros de 1.000 m, 2 treinos de qualidade, ritmos rumo a 4'00",
     "nome": "Limiar",
     "periodo": "Fevereiro e março",
     "status": "proxima"
@@ -52,7 +52,7 @@
     "ate": "2027-05-15",
     "cor": "forte",
     "de": "2027-04-01",
-    "foco": "Ritmo da meta (4'08), simulado e polimento",
+    "foco": "Ritmo de 4'00 a 4'08, simulado e polimento",
     "nome": "Específico",
     "periodo": "Abril até o TAF",
     "status": "proxima"
@@ -71,11 +71,7 @@
     "titulo": "Data exata do TAF de maio"
    },
    {
-    "detalhe": "Para encaixar a fase Base 2 com 5 dias de corrida.",
-    "titulo": "Datas das férias"
-   },
-   {
-    "detalhe": "Pista de 310 ou 400 m, e se é no calor. Decide se a meta fica em 2.900 ou sobe para 2.950 m.",
+    "detalhe": "Pista de 310 ou 400 m, e se é no calor. Ajuda a fechar o alvo final entre 2.900 e 3.000 m.",
     "titulo": "Pista e horário do TAF"
    }
   ],
@@ -112,8 +108,8 @@
    },
    {
     "cls": "forte",
-    "controle": "2.900 m",
-    "ritmo": "4'08",
+    "controle": "piso 2.900, alvo 3.000 m",
+    "ritmo": "4'00 a 4'08",
     "tipo": "Meta de maio"
    }
   ],
@@ -145,17 +141,17 @@
     {
      "data": "2027-01-30",
      "rotulo": "Teste",
-     "valor": "2.850"
+     "valor": "2.900"
     },
     {
      "data": "2027-04-17",
      "rotulo": "Simulado",
-     "valor": "2.880"
+     "valor": "2.950"
     },
     {
      "data": "2027-05-15",
      "rotulo": "TAF maio",
-     "valor": "2.900+"
+     "valor": "2.900 a 3.000"
     }
    ]
   },
@@ -392,6 +388,129 @@
     "Dormiu menos de 6h: encurte para 30 a 40 min."
    ],
    "titulo": "Semana 2 da base"
+  },
+  {
+   "titulo": "Semana 3 da base",
+   "inicio": "2026-12-14",
+   "fim": "2026-12-20",
+   "fase": "Base 1",
+   "regras": [
+    "Leves e longão pela FC. Limiar pelo ritmo.",
+    "Dia quente (acima de 27 °C): leves mais devagar.",
+    "Aula de EF forte entra no lugar do limiar.",
+    "Dor que muda a passada: pare e avise.",
+    "Dormiu menos de 6h: encurte para 30 a 40 min.",
+    "2 ou mais noites abaixo de 5h na semana: o limiar vira leve.",
+    "Só avança para a semana seguinte se os leves seguirem fáceis e sem dor."
+   ],
+   "dias": [
+    {
+     "data": "2026-12-14",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "40 min",
+     "linhas": [
+      "FC até 160"
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-15",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Força liberada"
+     ]
+    },
+    {
+     "data": "2026-12-16",
+     "tipo": "limiar",
+     "titulo": "Limiar",
+     "principal": "4 × 6 min",
+     "linhas": [
+      "4'40 a 4'55 por km",
+      "2 min de trote leve entre os blocos",
+      "10 min leves antes e depois"
+     ],
+     "blocos": [
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      }
+     ],
+     "nota": "Um bloco a mais que na semana 2. Se o 3 × 6 da semana 2 foi difícil, repita 3 × 6.",
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-17",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "45 min",
+     "linhas": [
+      "FC até 160"
+     ],
+     "nota": "Primeiro dia de férias.",
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-18",
+     "tipo": "folga",
+     "titulo": "Folga"
+    },
+    {
+     "data": "2026-12-19",
+     "tipo": "longao",
+     "titulo": "Longão",
+     "principal": "75 min",
+     "linhas": [
+      "FC até 160"
+     ],
+     "nota": "Leve água. De manhã, se estiver quente.",
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-20",
+     "tipo": "regenerativo",
+     "titulo": "Regenerativo",
+     "principal": "30 min",
+     "linhas": [
+      "FC até 150",
+      "Opcional: só se as pernas estiverem bem"
+     ],
+     "status": "pendente"
+    }
+   ]
   }
  ],
  "atividades": [
