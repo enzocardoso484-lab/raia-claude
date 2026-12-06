@@ -1,5 +1,6 @@
 {
  "estado": {
+  "atleta": "Enzo",
   "faseAtual": "Base 1",
   "fases": [
    {
@@ -182,7 +183,7 @@
      "linhas": [
       "FC até 155"
      ],
-     "nota": "Pouco sono na noite anterior.",
+     "nota": "Noite de 4h34 de sono.",
      "principal": "40 min",
      "status": "nao_feito",
      "tipo": "leve",
@@ -394,6 +395,141 @@
  ],
  "atividades": [
   {
+   "data": "2026-10-13",
+   "distanciaKm": 6.84,
+   "duracaoMin": 48,
+   "fc": 167,
+   "nome": "3 × 10 min",
+   "nota": "Entrou no lugar dos tiros.",
+   "rpe": "9",
+   "tipo": "aula"
+  },
+  {
+   "data": "2026-10-14",
+   "distanciaKm": 5.43,
+   "duracaoMin": 40,
+   "fc": 154,
+   "nome": "Regenerativo",
+   "ritmo": "7'22",
+   "rpe": "1",
+   "tipo": "regenerativo"
+  },
+  {
+   "data": "2026-10-15",
+   "distanciaKm": 4.46,
+   "duracaoMin": 23,
+   "fc": 179,
+   "nome": "Fartlek",
+   "nota": "Fortes a 4'37 e 4'22.",
+   "ritmo": "5'10",
+   "rpe": "8",
+   "tipo": "fartlek"
+  },
+  {
+   "data": "2026-10-17",
+   "distanciaKm": 10.03,
+   "duracaoMin": 57,
+   "fc": 172,
+   "nome": "Longão 10 km",
+   "nota": "Final acelerado: 5'13 e 4'40.",
+   "ritmo": "5'41",
+   "rpe": "8",
+   "tipo": "longao"
+  },
+  {
+   "data": "2026-10-19",
+   "distanciaKm": 6.66,
+   "duracaoMin": 40,
+   "fc": 170,
+   "nome": "4 × 4 min",
+   "nota": "Fortes a 4'12/km.",
+   "ritmo": "6'01",
+   "rpe": "9 a 10",
+   "tipo": "aula"
+  },
+  {
+   "data": "2026-10-20",
+   "distanciaKm": 5.73,
+   "duracaoMin": 40,
+   "fc": 149,
+   "nome": "Regenerativo",
+   "ritmo": "6'59",
+   "tipo": "regenerativo"
+  },
+  {
+   "data": "2026-10-22",
+   "distanciaKm": 4.49,
+   "duracaoMin": 23,
+   "fc": 177,
+   "nome": "Fartlek",
+   "nota": "Fortes a 4'35 e 4'22.",
+   "ritmo": "5'08",
+   "tipo": "fartlek"
+  },
+  {
+   "data": "2026-10-24",
+   "distanciaKm": 10.03,
+   "duracaoMin": 66,
+   "fc": 169,
+   "nome": "Longão 10 km",
+   "ritmo": "6'34",
+   "tipo": "longao"
+  },
+  {
+   "data": "2026-10-26",
+   "distanciaKm": 4,
+   "duracaoMin": 21,
+   "fc": 152,
+   "nome": "Tiros",
+   "ritmo": "5'20",
+   "rpe": "8",
+   "tipo": "tiros"
+  },
+  {
+   "data": "2026-10-28",
+   "duracaoMin": 30,
+   "fc": 133,
+   "nome": "HIIT",
+   "tipo": "forte"
+  },
+  {
+   "data": "2026-10-31",
+   "duracaoMin": 37,
+   "nome": "Força",
+   "tipo": "forca"
+  },
+  {
+   "data": "2026-11-09",
+   "distanciaKm": 3,
+   "duracaoMin": 13,
+   "fc": 154,
+   "nome": "Corrida forte",
+   "nota": "Mais 340 m a 3'11 (RPE 10).",
+   "ritmo": "4'19",
+   "rpe": "8",
+   "tipo": "forte"
+  },
+  {
+   "data": "2026-11-12",
+   "distanciaKm": 5,
+   "duracaoMin": 24,
+   "fc": 185,
+   "nome": "Fartlek",
+   "ritmo": "4'55",
+   "rpe": "9",
+   "tipo": "fartlek"
+  },
+  {
+   "data": "2026-11-15",
+   "distanciaKm": 10,
+   "duracaoMin": 64,
+   "fc": 179,
+   "nome": "Corrida em esteira",
+   "ritmo": "6'28",
+   "rpe": "6",
+   "tipo": "moderado"
+  },
+  {
    "data": "2026-11-19",
    "distanciaKm": 2.8,
    "duracaoMin": 12,
@@ -426,7 +562,7 @@
    "duracaoMin": 263,
    "fc": 90,
    "nome": "Atividade de campo",
-   "nota": "Trilha com mochila e equipamento.",
+   "nota": "Trilha em Franco da Rocha, com mochila e equipamento.",
    "rpe": "1",
    "tipo": "campo"
   },
