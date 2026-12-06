@@ -120,15 +120,15 @@
   "ritmosNota": "Leves e longões pela FC, treinos fortes pelo ritmo. Em dia quente (acima de 27 °C), leves mais devagar.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-05T17:09:00-03:00",
+   "lidoEm": "2026-12-06T20:42:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-05",
-    "distanciaKm": 6,
-    "duracaoMin": 41,
-    "fc": 156,
-    "nome": "São Paulo Corrida",
-    "ritmo": "6'56",
-    "tipo": "leve"
+    "data": "2026-12-06",
+    "distanciaKm": 9.1,
+    "duracaoMin": 60,
+    "fc": 152,
+    "nome": "Longão",
+    "ritmo": "6'36",
+    "tipo": "longao"
    }
   },
   "trajetoria": {
@@ -243,11 +243,12 @@
       "FC até 160",
       "Ritmo perto de 7'00"
      ],
-     "nota": "Prefira de manhã: previsão de 19 a 24 °C. Leve água.",
+     "nota": "FC média dentro do teto, RPE 2. Também fez força, 54 min.",
      "principal": "60 min",
-     "status": "pendente",
+     "status": "feito",
      "tipo": "longao",
-     "titulo": "Longão"
+     "titulo": "Longão",
+     "feito": "60 min · 9,1 km · 6'36/km · FC 152"
     }
    ],
    "fase": "Base 1",
@@ -591,6 +592,22 @@
    "ritmo": "6'56",
    "rpe": "2",
    "tipo": "leve"
+  },
+  {
+   "data": "2026-12-06",
+   "distanciaKm": 9.1,
+   "duracaoMin": 60,
+   "fc": 152,
+   "nome": "Longão",
+   "ritmo": "6'36",
+   "rpe": "2",
+   "tipo": "longao"
+  },
+  {
+   "data": "2026-12-06",
+   "duracaoMin": 54,
+   "nome": "Força",
+   "tipo": "forca"
   }
  ]
 }
