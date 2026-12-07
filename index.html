@@ -183,6 +183,12 @@ main{padding-block:18px 8px}
 .sd.agora .sdm{--bar:#fff}
 .wsum{padding:4px 18px 6px;text-align:center;font-size:13px;color:var(--muted);font-weight:600}
 .wsum b{color:var(--ink);font-weight:800}
+.wsum{display:flex;flex-direction:column;align-items:center;gap:6px}
+.wpct{display:flex;align-items:baseline;gap:6px}
+.wpct .wpn{font-family:var(--disp);font-stretch:112%;letter-spacing:-.015em;font-size:22px;font-weight:800;color:var(--ink)}
+.wbar{display:block;width:100%;max-width:260px;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.wbar i{display:block;height:100%;border-radius:inherit;background:var(--leve);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.hpct{font-weight:800;color:var(--leve-ink)}
 .dias{list-style:none;padding:2px 6px 6px}
 .dia{border-radius:16px;transition:background-color .35s}
 .dia.today{background:color-mix(in srgb,var(--hot) 9%,transparent)}
@@ -435,7 +441,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='2.1';
+const VERSAO='2.2';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -633,12 +639,18 @@ function stripHTML(w){
     return `<button class="sd st-${m}${d.data===today()?' agora':''}" type="button" data-d="${esc(d.data)}" style="--bar:var(--${t.cls})" aria-label="${esc(rot)}"><span class="sdw">${INI[x.getDay()]}</span><span class="sdn">${x.getDate()}</span><i class="sdm"></i></button>`;
   }).join('');
 }
+function pctSemana(w){
+  const plan=(w.dias||[]).filter(d=>!['folga','forca','campo','aula'].includes(d.tipo)&&d.status!=='movido');
+  if(!plan.length)return null;
+  const feitas=plan.filter(d=>d.status==='feito'||d.status==='parcial').length;
+  const fechada=w.fim<today();
+  return {feitas,total:plan.length,pct:Math.round(feitas/plan.length*100),fechada};
+}
 function resumoSemana(w){
-  const plan=(w.dias||[]).filter(d=>d.tipo!=='folga');
-  if(!plan.length)return '';
-  const feitos=plan.filter(d=>d.status==='feito'||d.status==='parcial').length;
+  const P=pctSemana(w);
+  if(!P)return '';
   const k=S.ativ.filter(a=>a.data>=w.inicio&&a.data<=w.fim&&isRun(a)).reduce((s,a)=>s+(+a.distanciaKm||0),0);
-  return `<b>${feitos} de ${plan.length}</b> treinos feitos${k>0?`, <b>${km(k)} km</b> corridos`:''}`;
+  return `<span class="wpct"><b class="wpn">${P.pct}%</b><span>das corridas ${P.fechada?'feitas':'feitas até agora'}</span></span><span class="wbar" role="img" aria-label="${P.pct}% das corridas da semana feitas"><i style="width:${P.pct}%"></i></span><span class="wdet"><b>${P.feitas} de ${P.total}</b> corridas${k>0?`, <b>${km(k)} km</b>`:''}</span>`;
 }
 function renderSemana(){
   const W=S.semanas;
@@ -682,7 +694,8 @@ function renderHist(){
   h+=volumeHTML(lista);
   for(const [k,list] of groups){
     const r=list.filter(isRun);
-    h+=`<section class="card"><header class="hwh"><b>${esc(faixa(k,addDays(k,6)))}</b><span>${r.length} ${r.length===1?'corrida':'corridas'}, ${km(r.reduce((s,a)=>s+(+a.distanciaKm||0),0))} km</span></header><ul class="acts">${list.map(actHTML).join('')}</ul></section>`;
+    const wk=S.semanas.find(x=>x.inicio===k),P=wk?pctSemana(wk):null;
+    h+=`<section class="card"><header class="hwh"><b>${esc(faixa(k,addDays(k,6)))}</b><span>${P?`<span class="hpct">${P.pct}%</span>, `:''}${r.length} ${r.length===1?'corrida':'corridas'}, ${km(r.reduce((s,a)=>s+(+a.distanciaKm||0),0))} km</span></header><ul class="acts">${list.map(actHTML).join('')}</ul></section>`;
   }
   box.innerHTML=h;
 }
