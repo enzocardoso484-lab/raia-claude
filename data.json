@@ -116,15 +116,15 @@
   "ritmosNota": "Leves e longões pela FC, treinos fortes pelo ritmo. Em dia quente (acima de 27 °C), leves mais devagar.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-06T20:42:00-03:00",
+   "lidoEm": "2026-12-07T09:27:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-06",
-    "distanciaKm": 9.1,
-    "duracaoMin": 60,
-    "fc": 152,
-    "nome": "Longão",
-    "ritmo": "6'36",
-    "tipo": "longao"
+    "data": "2026-12-07",
+    "distanciaKm": 6.1,
+    "duracaoMin": 40,
+    "fc": 158,
+    "nome": "Leve + progressivo",
+    "ritmo": "6'30",
+    "tipo": "leve"
    }
   },
   "trajetoria": {
@@ -292,11 +292,12 @@
       "32 min com FC até 155",
       "Últimos 8 min progressivo: 6'30, 6'05, 5'45 e 5'30, 2 min cada"
      ],
-     "nota": "Termina no moderado, não é tiro. Saia solto.",
+     "nota": "RPE 3. Cerca de 4 min no moderado, no fim. Noite de 5h38 de sono.",
      "principal": "40 min",
-     "status": "pendente",
+     "status": "feito",
      "tipo": "leve",
-     "titulo": "Leve + progressivo"
+     "titulo": "Leve + progressivo",
+     "feito": "40 min · 6,1 km · 6'30/km · FC 158"
     },
     {
      "data": "2026-12-08",
@@ -727,6 +728,16 @@
    "duracaoMin": 54,
    "nome": "Força",
    "tipo": "forca"
+  },
+  {
+   "data": "2026-12-07",
+   "distanciaKm": 6.1,
+   "duracaoMin": 40,
+   "fc": 158,
+   "nome": "Leve + progressivo",
+   "ritmo": "6'30",
+   "rpe": "3",
+   "tipo": "leve"
   }
  ]
 }
