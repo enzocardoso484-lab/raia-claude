@@ -16,7 +16,7 @@
     "ate": "2026-12-16",
     "cor": "leve",
     "de": "2026-11-23",
-    "foco": "4 corridas por semana, volume de cerca de 20 para 30 km, 1 treino de qualidade",
+    "foco": "4 corridas por semana, volume de cerca de 20 para 30 km, 1 limiar por semana e volta dos tiros curtos",
     "nome": "Base 1",
     "periodo": "23/11 a 16/12",
     "status": "atual"
@@ -25,7 +25,7 @@
     "ate": "2027-01-15",
     "cor": "leve",
     "de": "2026-12-17",
-    "foco": "5 corridas e 2 treinos de qualidade por semana, volume até cerca de 40 km, longão até 80 min",
+    "foco": "5 corridas por semana com 2 treinos fortes: limiar e tiros de VO2 (3 a 4 min, depois 1.000 m). Volume até cerca de 40 km, longão até 80 min",
     "nome": "Base 2",
     "periodo": "Férias, 17/12 a 15/01",
     "status": "proxima"
@@ -78,14 +78,14 @@
   "ritmos": [
    {
     "cls": "leve",
-    "controle": "FC até 155 a 160",
-    "ritmo": "6'40 a 7'10",
+    "controle": "FC até 165 (160 no calor)",
+    "ritmo": "6'10 a 6'35",
     "tipo": "Leve"
    },
    {
     "cls": "leve",
-    "controle": "FC até 160",
-    "ritmo": "6'45 a 7'15",
+    "controle": "FC até 165 (160 no calor)",
+    "ritmo": "6'15 a 6'45",
     "tipo": "Longão"
    },
    {
@@ -102,6 +102,12 @@
    },
    {
     "cls": "forte",
+    "controle": "pelo ritmo",
+    "ritmo": "4'10 a 4'25",
+    "tipo": "Tiros de VO2"
+   },
+   {
+    "cls": "forte",
     "controle": "2.800 m",
     "ritmo": "cerca de 4'17",
     "tipo": "Cooper hoje"
@@ -113,7 +119,7 @@
     "tipo": "Meta de maio"
    }
   ],
-  "ritmosNota": "Leves e longões pela FC, treinos fortes pelo ritmo. Em dia quente (acima de 27 °C), leves mais devagar.",
+  "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
    "lidoEm": "2026-12-07T09:27:00-03:00",
@@ -353,18 +359,93 @@
     },
     {
      "data": "2026-12-11",
-     "linhas": [
-      "FC até 160"
-     ],
-     "principal": "40 min",
-     "status": "pendente",
      "tipo": "leve",
-     "titulo": "Leve"
+     "titulo": "Leve + tiros curtos",
+     "principal": "40 min",
+     "linhas": [
+      "15 min leves com FC até 165",
+      "6 × 1 min a 4'05 a 4'20, com 1 min de trote entre eles",
+      "Termine leve até fechar os 40 min"
+     ],
+     "nota": "Só faça os tiros se o limiar de quarta foi bem e as pernas estiverem boas. Senão, leve normal de 40 min.",
+     "blocos": [
+      {
+       "min": 15,
+       "tipo": "leve",
+       "txt": "leve"
+      },
+      {
+       "min": 1,
+       "tipo": "forte",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "forte",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "forte",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "forte",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "forte",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "forte",
+       "txt": ""
+      },
+      {
+       "min": 1,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 13,
+       "tipo": "leve",
+       "txt": "leve"
+      }
+     ],
+     "status": "pendente"
     },
     {
      "data": "2026-12-12",
      "linhas": [
-      "FC até 160"
+      "FC até 165 (até 160 acima de 27 °C)"
      ],
      "nota": "Leve água.",
      "principal": "65 a 70 min",
@@ -382,9 +463,8 @@
    "fim": "2026-12-13",
    "inicio": "2026-12-07",
    "regras": [
-    "Leves e longão pela FC. Limiar pelo ritmo.",
-    "Dia quente (acima de 27 °C): leves mais devagar.",
-    "Aula de EF forte entra no lugar do limiar.",
+    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min."
    ],
@@ -396,22 +476,50 @@
    "fim": "2026-12-20",
    "fase": "Base 1",
    "regras": [
-    "Leves e longão pela FC. Limiar pelo ritmo.",
-    "Dia quente (acima de 27 °C): leves mais devagar.",
-    "Aula de EF forte entra no lugar do limiar.",
+    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
+    "Tiros: se não segurar 4'25, encerre a série ali.",
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
-    "2 ou mais noites abaixo de 5h na semana: o limiar vira leve.",
+    "2 ou mais noites abaixo de 5h na semana: faça só um treino forte.",
     "Só avança para a semana seguinte se os leves seguirem fáceis e sem dor."
    ],
    "dias": [
     {
      "data": "2026-12-14",
      "tipo": "leve",
-     "titulo": "Leve",
+     "titulo": "Leve + progressivo",
      "principal": "40 min",
      "linhas": [
-      "FC até 160"
+      "32 min com FC até 165",
+      "Últimos 8 min progressivo: 6'20, 6'00, 5'40 e 5'25, 2 min cada"
+     ],
+     "blocos": [
+      {
+       "min": 32,
+       "tipo": "leve",
+       "txt": "FC até 165"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "6'20"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "6'00"
+      },
+      {
+       "min": 2,
+       "tipo": "mod",
+       "txt": "5'40"
+      },
+      {
+       "min": 2,
+       "tipo": "mod",
+       "txt": "5'25"
+      }
      ],
      "status": "pendente"
     },
@@ -479,15 +587,70 @@
      "titulo": "Leve",
      "principal": "45 min",
      "linhas": [
-      "FC até 160"
+      "FC até 165 (até 160 acima de 27 °C)"
      ],
      "nota": "Primeiro dia de férias.",
      "status": "pendente"
     },
     {
      "data": "2026-12-18",
-     "tipo": "folga",
-     "titulo": "Folga"
+     "tipo": "tiros",
+     "titulo": "Tiros de VO2",
+     "principal": "5 × 3 min",
+     "linhas": [
+      "4'10 a 4'25 por km",
+      "2 min de trote entre os tiros",
+      "15 min leves antes e 10 depois"
+     ],
+     "nota": "Primeiro treino de VO2 desde o TAF. Forte, mas sem ir ao máximo: o último tiro tem que sair no mesmo ritmo do primeiro.",
+     "blocos": [
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      }
+     ],
+     "status": "pendente"
     },
     {
      "data": "2026-12-19",
@@ -495,21 +658,15 @@
      "titulo": "Longão",
      "principal": "75 min",
      "linhas": [
-      "FC até 160"
+      "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Leve água. De manhã, se estiver quente.",
+     "nota": "Leve água. De manhã, se estiver quente. Se as pernas estiverem pesadas por causa dos tiros, faça 60 min.",
      "status": "pendente"
     },
     {
      "data": "2026-12-20",
-     "tipo": "regenerativo",
-     "titulo": "Regenerativo",
-     "principal": "30 min",
-     "linhas": [
-      "FC até 150",
-      "Opcional: só se as pernas estiverem bem"
-     ],
-     "status": "pendente"
+     "tipo": "folga",
+     "titulo": "Folga"
     }
    ]
   }
