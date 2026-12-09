@@ -97,13 +97,13 @@
    {
     "cls": "mod",
     "controle": "pelo ritmo",
-    "ritmo": "4'40 a 4'55",
+    "ritmo": "4'40 a 5'00",
     "tipo": "Limiar"
    },
    {
     "cls": "forte",
     "controle": "pelo ritmo",
-    "ritmo": "4'10 a 4'25",
+    "ritmo": "4'05 a 4'30",
     "tipo": "Tiros de VO2"
    },
    {
@@ -367,7 +367,7 @@
      "principal": "40 min",
      "linhas": [
       "15 min leves com FC até 165",
-      "6 × 1 min a 4'05 a 4'20, com 1 min de trote entre eles",
+      "6 × 1 min a 4'00 a 4'25, com 1 min de trote entre eles",
       "Termine leve até fechar os 40 min"
      ],
      "nota": "Só faça os tiros se o limiar de quarta foi bem e as pernas estiverem boas. Senão, leve normal de 40 min.",
@@ -481,7 +481,7 @@
    "regras": [
     "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
     "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
-    "Tiros: se não segurar 4'25, encerre a série ali.",
+    "Tiros: se não segurar 4'30, encerre a série ali.",
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
     "2 ou mais noites abaixo de 5h na semana: faça só um treino forte.",
@@ -540,7 +540,7 @@
      "titulo": "Limiar",
      "principal": "4 × 6 min",
      "linhas": [
-      "4'40 a 4'55 por km",
+      "4'40 a 5'00 por km",
       "2 min de trote leve entre os blocos",
       "10 min leves antes e depois"
      ],
@@ -601,7 +601,7 @@
      "titulo": "Tiros de VO2",
      "principal": "5 × 3 min",
      "linhas": [
-      "4'10 a 4'25 por km",
+      "4'05 a 4'30 por km",
       "2 min de trote entre os tiros",
       "15 min leves antes e 10 depois"
      ],
