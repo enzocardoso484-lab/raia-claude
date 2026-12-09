@@ -348,7 +348,7 @@
       "4'40 a 4'55 por km",
       "2 min de trote leve entre os blocos"
      ],
-     "nota": "Os dois primeiros blocos no ritmo; o terceiro saiu mais rápido que a faixa. Aquecimento feito, sem gravar.",
+     "nota": "Os dois primeiros blocos no ritmo; o terceiro saiu mais rápido que a faixa. Aquecimento feito, sem gravar. Treino de perna feito.",
      "principal": "3 × 6 min",
      "status": "feito",
      "tipo": "limiar",
@@ -915,6 +915,12 @@
    "rpe": "7",
    "tipo": "limiar",
    "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes."
+  },
+  {
+   "data": "2026-12-09",
+   "nome": "Treino de perna",
+   "tipo": "forca",
+   "nota": "Perna depois do limiar."
   }
  ]
 }
