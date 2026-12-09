@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-07T09:27:00-03:00",
+   "lidoEm": "2026-12-09T13:22:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-07",
-    "distanciaKm": 6.1,
-    "duracaoMin": 40,
-    "fc": 158,
-    "nome": "Leve + progressivo",
-    "ritmo": "6'30",
-    "tipo": "leve"
+    "data": "2026-12-09",
+    "distanciaKm": 4.45,
+    "duracaoMin": 22,
+    "fc": 191,
+    "nome": "Limiar 3 × 6 min",
+    "ritmo": "4'57",
+    "tipo": "limiar"
    }
   },
   "trajetoria": {
@@ -311,7 +311,9 @@
       "Superior liberado"
      ],
      "tipo": "folga",
-     "titulo": "Folga"
+     "titulo": "Folga",
+     "status": "folga",
+     "feito": "Força, 51 min"
     },
     {
      "blocos": [
@@ -346,11 +348,12 @@
       "4'40 a 4'55 por km",
       "2 min de trote leve entre os blocos"
      ],
-     "nota": "Antes da perna: 3 × 6 saltos em caixote baixo e 3 × 8 saltos de tornozelo.",
+     "nota": "Os dois primeiros blocos no ritmo; o terceiro saiu mais rápido que a faixa. Sem aquecimento registrado.",
      "principal": "3 × 6 min",
-     "status": "pendente",
+     "status": "feito",
      "tipo": "limiar",
-     "titulo": "Limiar + perna"
+     "titulo": "Limiar + perna",
+     "feito": "3 × 6 min · 4'41 · 4'40 · 4'32/km · 4,4 km · RPE 7"
     },
     {
      "data": "2026-12-10",
@@ -895,6 +898,23 @@
    "ritmo": "6'30",
    "rpe": "3",
    "tipo": "leve"
+  },
+  {
+   "data": "2026-12-08",
+   "duracaoMin": 51,
+   "nome": "Força",
+   "tipo": "forca"
+  },
+  {
+   "data": "2026-12-09",
+   "distanciaKm": 4.45,
+   "duracaoMin": 22,
+   "fc": 191,
+   "nome": "Limiar 3 × 6 min",
+   "ritmo": "4'57",
+   "rpe": "7",
+   "tipo": "limiar",
+   "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes."
   }
  ]
 }
