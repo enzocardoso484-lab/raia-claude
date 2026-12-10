@@ -1,926 +1,932 @@
 {
- "estado": {
-  "atleta": "Enzo",
-  "faseAtual": "Base 1",
-  "fases": [
-   {
-    "ate": "2026-11-22",
-    "cor": "folga",
-    "de": "2026-11-19",
-    "foco": "Absorver o TAF",
-    "nome": "Recuperação",
-    "periodo": "19 a 22/11",
-    "status": "feito"
-   },
-   {
-    "ate": "2026-12-16",
-    "cor": "leve",
-    "de": "2026-11-23",
-    "foco": "4 corridas por semana, volume de cerca de 20 para 30 km, 1 limiar por semana e volta dos tiros curtos",
-    "nome": "Base 1",
-    "periodo": "23/11 a 16/12",
-    "status": "atual"
-   },
-   {
-    "ate": "2027-01-15",
-    "cor": "leve",
-    "de": "2026-12-17",
-    "foco": "5 corridas por semana com 2 treinos fortes: limiar e tiros de VO2 (3 a 4 min, depois 1.000 m). Volume até cerca de 40 km, longão até 80 min",
-    "nome": "Base 2",
-    "periodo": "Férias, 17/12 a 15/01",
-    "status": "proxima"
-   },
-   {
-    "ate": "2027-01-31",
-    "cor": "forte",
-    "de": "2027-01-16",
-    "foco": "Cooper de teste, alvo de 2.900 m. Se ficar longe do caminho para 3.000, a meta desce para 2.950 ou 2.900.",
-    "nome": "Teste",
-    "periodo": "Segunda quinzena de janeiro",
-    "status": "proxima"
-   },
-   {
-    "ate": "2027-03-31",
-    "cor": "mod",
-    "de": "2027-02-01",
-    "foco": "Limiar e tiros de 1.000 m, 2 treinos de qualidade, ritmos rumo a 4'00",
-    "nome": "Limiar",
-    "periodo": "Fevereiro e março",
-    "status": "proxima"
-   },
-   {
-    "ate": "2027-05-15",
-    "cor": "forte",
-    "de": "2027-04-01",
-    "foco": "Ritmo da meta (4'00), simulado e polimento",
-    "nome": "Específico",
-    "periodo": "Abril até o TAF",
-    "status": "proxima"
-   }
+  "estado": {
+    "atleta": "Enzo",
+    "faseAtual": "Base 1",
+    "fases": [
+      {
+        "ate": "2026-11-22",
+        "cor": "folga",
+        "de": "2026-11-19",
+        "foco": "Absorver o TAF",
+        "nome": "Recuperação",
+        "periodo": "19 a 22/11",
+        "status": "feito"
+      },
+      {
+        "ate": "2026-12-16",
+        "cor": "leve",
+        "de": "2026-11-23",
+        "foco": "4 corridas por semana, volume de cerca de 20 para 30 km, 1 limiar por semana e volta dos tiros curtos",
+        "nome": "Base 1",
+        "periodo": "23/11 a 16/12",
+        "status": "atual"
+      },
+      {
+        "ate": "2027-01-15",
+        "cor": "leve",
+        "de": "2026-12-17",
+        "foco": "5 corridas por semana com 2 treinos fortes: limiar e tiros de VO2 (3 a 4 min, depois 1.000 m). Volume até cerca de 40 km, longão até 80 min",
+        "nome": "Base 2",
+        "periodo": "Férias, 17/12 a 15/01",
+        "status": "proxima"
+      },
+      {
+        "ate": "2027-01-31",
+        "cor": "forte",
+        "de": "2027-01-16",
+        "foco": "Cooper de teste, alvo de 2.900 m. Se ficar longe do caminho para 3.000, a meta desce para 2.950 ou 2.900.",
+        "nome": "Teste",
+        "periodo": "Segunda quinzena de janeiro",
+        "status": "proxima"
+      },
+      {
+        "ate": "2027-03-31",
+        "cor": "mod",
+        "de": "2027-02-01",
+        "foco": "Limiar e tiros de 1.000 m, 2 treinos de qualidade, ritmos rumo a 4'00",
+        "nome": "Limiar",
+        "periodo": "Fevereiro e março",
+        "status": "proxima"
+      },
+      {
+        "ate": "2027-05-15",
+        "cor": "forte",
+        "de": "2027-04-01",
+        "foco": "Ritmo da meta (4'00), simulado e polimento",
+        "nome": "Específico",
+        "periodo": "Abril até o TAF",
+        "status": "proxima"
+      }
+    ],
+    "inicioCiclo": "2026-11-19",
+    "meta": {
+      "distancia": 3000,
+      "prova": "TAF de maio de 2027",
+      "ritmo": "4'00",
+      "volta": "1'36"
+    },
+    "pendencias": [
+      {
+        "detalhe": "Define a duração de cada fase e liga a contagem regressiva.",
+        "titulo": "Data exata do TAF de maio"
+      },
+      {
+        "detalhe": "Pista de 310 ou 400 m, e se é no calor. Ajuda a fechar o alvo final entre 2.900 e 3.000 m.",
+        "titulo": "Pista e horário do TAF"
+      }
+    ],
+    "ritmos": [
+      {
+        "cls": "leve",
+        "controle": "FC até 165 (160 no calor)",
+        "ritmo": "6'10 a 6'35",
+        "tipo": "Leve"
+      },
+      {
+        "cls": "leve",
+        "controle": "FC até 165 (160 no calor)",
+        "ritmo": "6'15 a 6'45",
+        "tipo": "Longão"
+      },
+      {
+        "cls": "mod",
+        "controle": "pelo ritmo",
+        "ritmo": "5'15 a 5'35",
+        "tipo": "Moderado"
+      },
+      {
+        "cls": "mod",
+        "controle": "pelo ritmo",
+        "ritmo": "4'40 a 5'00",
+        "tipo": "Limiar"
+      },
+      {
+        "cls": "forte",
+        "controle": "pelo ritmo",
+        "ritmo": "4'05 a 4'30",
+        "tipo": "Tiros de VO2"
+      },
+      {
+        "cls": "forte",
+        "controle": "2.800 m",
+        "ritmo": "cerca de 4'17",
+        "tipo": "Cooper hoje"
+      },
+      {
+        "cls": "forte",
+        "controle": "3.000 m (piso 2.900)",
+        "ritmo": "4'00",
+        "tipo": "Meta de maio"
+      }
+    ],
+    "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
+    "sync": {
+      "fonte": "intervals.icu, Garmin Forerunner 965",
+      "lidoEm": "2026-12-10T11:10:00-03:00",
+      "ultimaAtividade": {
+        "data": "2026-12-09",
+        "distanciaKm": 4.45,
+        "duracaoMin": 22,
+        "fc": 191,
+        "nome": "Limiar 3 × 6 min",
+        "ritmo": "4'57",
+        "tipo": "limiar"
+      }
+    },
+    "trajetoria": {
+      "aproximado": true,
+      "fim": "2027-05-15",
+      "inicio": "2026-11-19",
+      "marcos": [
+        {
+          "data": "2026-11-19",
+          "feito": true,
+          "rotulo": "TAF nov",
+          "valor": "2.800"
+        },
+        {
+          "data": "2027-01-30",
+          "rotulo": "Teste",
+          "valor": "2.900"
+        },
+        {
+          "data": "2027-04-17",
+          "rotulo": "Simulado",
+          "valor": "2.950"
+        },
+        {
+          "data": "2027-05-15",
+          "rotulo": "TAF maio",
+          "valor": "3.000"
+        }
+      ]
+    },
+    "ultimoCooper": {
+      "contexto": "TAF na pista de 310 m, no calor",
+      "data": "2026-11-19",
+      "distancia": 2800,
+      "rotulo": "TAF nov"
+    }
+  },
+  "semanas": [
+    {
+      "dias": [
+        {
+          "data": "2026-11-30",
+          "linhas": [
+            "Volta do campo"
+          ],
+          "status": "folga",
+          "tipo": "folga",
+          "titulo": "Folga"
+        },
+        {
+          "data": "2026-12-01",
+          "linhas": [
+            "FC até 155"
+          ],
+          "nota": "Noite de 4h34 de sono.",
+          "principal": "40 min",
+          "status": "nao_feito",
+          "tipo": "leve",
+          "titulo": "Leve"
+        },
+        {
+          "data": "2026-12-02",
+          "feito": "30 min · 4,3 km · 6'52/km · FC 150",
+          "linhas": [
+            "FC até 160"
+          ],
+          "principal": "40 min",
+          "status": "parcial",
+          "tipo": "leve",
+          "titulo": "Leve + perna"
+        },
+        {
+          "data": "2026-12-03",
+          "feito": "Força, 39 min",
+          "status": "folga",
+          "tipo": "folga",
+          "titulo": "Folga"
+        },
+        {
+          "data": "2026-12-04",
+          "linhas": [
+            "FC até 160"
+          ],
+          "nota": "Passou para sábado.",
+          "principal": "40 min",
+          "status": "movido",
+          "tipo": "leve",
+          "titulo": "Leve"
+        },
+        {
+          "data": "2026-12-05",
+          "feito": "41 min · 6,0 km · 6'56/km · FC 156",
+          "linhas": [
+            "FC até 160"
+          ],
+          "nota": "O longão passou para domingo.",
+          "principal": "40 min",
+          "status": "feito",
+          "tipo": "leve",
+          "titulo": "Leve (no lugar do longão)"
+        },
+        {
+          "blocos": [
+            {
+              "min": 60,
+              "tipo": "leve",
+              "txt": "leve"
+            }
+          ],
+          "data": "2026-12-06",
+          "linhas": [
+            "FC até 160",
+            "Ritmo perto de 7'00"
+          ],
+          "nota": "FC média dentro do teto, RPE 2. Também fez força, 54 min.",
+          "principal": "60 min",
+          "status": "feito",
+          "tipo": "longao",
+          "titulo": "Longão",
+          "feito": "60 min · 9,1 km · 6'36/km · FC 152"
+        }
+      ],
+      "fase": "Base 1",
+      "fim": "2026-12-06",
+      "inicio": "2026-11-30",
+      "regras": [
+        "Leves e longão pela FC.",
+        "Dormiu menos de 6h: encurte o treino para 30 a 40 min.",
+        "Treino perdido não precisa ser reposto."
+      ],
+      "titulo": "Semana 1 da base"
+    },
+    {
+      "dias": [
+        {
+          "blocos": [
+            {
+              "min": 32,
+              "tipo": "leve",
+              "txt": "FC até 155"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "6'30"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "6'05"
+            },
+            {
+              "min": 2,
+              "tipo": "mod",
+              "txt": "5'45"
+            },
+            {
+              "min": 2,
+              "tipo": "mod",
+              "txt": "5'30"
+            }
+          ],
+          "data": "2026-12-07",
+          "linhas": [
+            "32 min com FC até 155",
+            "Últimos 8 min progressivo: 6'30, 6'05, 5'45 e 5'30, 2 min cada"
+          ],
+          "nota": "RPE 3. Cerca de 4 min no moderado, no fim. Noite de 5h38 de sono.",
+          "principal": "40 min",
+          "status": "feito",
+          "tipo": "leve",
+          "titulo": "Leve + progressivo",
+          "feito": "40 min · 6,1 km · 6'30/km · FC 158"
+        },
+        {
+          "data": "2026-12-08",
+          "linhas": [
+            "Superior liberado"
+          ],
+          "tipo": "folga",
+          "titulo": "Folga",
+          "status": "folga",
+          "feito": "Força, 51 min"
+        },
+        {
+          "blocos": [
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            }
+          ],
+          "data": "2026-12-09",
+          "linhas": [
+            "4'40 a 4'55 por km",
+            "2 min de trote leve entre os blocos"
+          ],
+          "nota": "Os dois primeiros blocos no ritmo; o terceiro saiu mais rápido que a faixa. Aquecimento feito, sem gravar. Treino de perna feito.",
+          "principal": "3 × 6 min",
+          "status": "feito",
+          "tipo": "limiar",
+          "titulo": "Limiar + perna",
+          "feito": "3 × 6 min · 4'41 · 4'40 · 4'32/km · 4,4 km · RPE 7"
+        },
+        {
+          "data": "2026-12-10",
+          "tipo": "folga",
+          "titulo": "Folga",
+          "status": "folga",
+          "linhas": [
+            "Ombro liberado, sem impulso das pernas e sem falha"
+          ],
+          "nota": "Noite de 4h18 de sono."
+        },
+        {
+          "data": "2026-12-11",
+          "tipo": "leve",
+          "titulo": "Leve + tiros curtos",
+          "principal": "40 min",
+          "linhas": [
+            "15 min leves com FC até 165",
+            "6 × 1 min a 4'00 a 4'25, com 1 min de trote entre eles",
+            "Termine leve até fechar os 40 min"
+          ],
+          "nota": "Só faça os tiros se as pernas estiverem boas e você dormir bem hoje. Noite de 4h18 em 10/12: se dormir pouco de novo, faça leve normal de 40 min.",
+          "blocos": [
+            {
+              "min": 15,
+              "tipo": "leve",
+              "txt": "leve"
+            },
+            {
+              "min": 1,
+              "tipo": "forte",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "leve",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "forte",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "leve",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "forte",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "leve",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "forte",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "leve",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "forte",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "leve",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "forte",
+              "txt": ""
+            },
+            {
+              "min": 1,
+              "tipo": "leve",
+              "txt": ""
+            },
+            {
+              "min": 13,
+              "tipo": "leve",
+              "txt": "leve"
+            }
+          ],
+          "status": "pendente"
+        },
+        {
+          "data": "2026-12-12",
+          "linhas": [
+            "FC até 165 (até 160 acima de 27 °C)"
+          ],
+          "nota": "Leve água.",
+          "principal": "65 a 70 min",
+          "status": "pendente",
+          "tipo": "longao",
+          "titulo": "Longão"
+        },
+        {
+          "data": "2026-12-13",
+          "tipo": "folga",
+          "titulo": "Folga"
+        }
+      ],
+      "fase": "Base 1",
+      "fim": "2026-12-13",
+      "inicio": "2026-12-07",
+      "regras": [
+        "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+        "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
+        "Dor que muda a passada: pare e avise.",
+        "Dormiu menos de 6h: encurte para 30 a 40 min."
+      ],
+      "titulo": "Semana 2 da base"
+    },
+    {
+      "titulo": "Semana 3 da base",
+      "inicio": "2026-12-14",
+      "fim": "2026-12-20",
+      "fase": "Base 1",
+      "regras": [
+        "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+        "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
+        "Tiros: se não segurar 4'30, encerre a série ali.",
+        "Dor que muda a passada: pare e avise.",
+        "Dormiu menos de 6h: encurte para 30 a 40 min.",
+        "2 ou mais noites abaixo de 5h na semana: faça só um treino forte.",
+        "Só avança para a semana seguinte se os leves seguirem fáceis e sem dor."
+      ],
+      "dias": [
+        {
+          "data": "2026-12-14",
+          "tipo": "leve",
+          "titulo": "Leve + progressivo",
+          "principal": "40 min",
+          "linhas": [
+            "32 min com FC até 165",
+            "Últimos 8 min progressivo: 6'20, 6'00, 5'40 e 5'25, 2 min cada"
+          ],
+          "blocos": [
+            {
+              "min": 32,
+              "tipo": "leve",
+              "txt": "FC até 165"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "6'20"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "6'00"
+            },
+            {
+              "min": 2,
+              "tipo": "mod",
+              "txt": "5'40"
+            },
+            {
+              "min": 2,
+              "tipo": "mod",
+              "txt": "5'25"
+            }
+          ],
+          "status": "pendente"
+        },
+        {
+          "data": "2026-12-15",
+          "tipo": "folga",
+          "titulo": "Folga",
+          "linhas": [
+            "Força liberada"
+          ]
+        },
+        {
+          "data": "2026-12-16",
+          "tipo": "limiar",
+          "titulo": "Limiar",
+          "principal": "4 × 6 min",
+          "linhas": [
+            "4'40 a 5'00 por km",
+            "2 min de trote leve entre os blocos",
+            "10 min leves antes e depois"
+          ],
+          "blocos": [
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 6,
+              "tipo": "mod",
+              "txt": "limiar"
+            }
+          ],
+          "nota": "Um bloco a mais que na semana 2. Se o 3 × 6 da semana 2 foi difícil, repita 3 × 6.",
+          "status": "pendente"
+        },
+        {
+          "data": "2026-12-17",
+          "tipo": "leve",
+          "titulo": "Leve",
+          "principal": "45 min",
+          "linhas": [
+            "FC até 165 (até 160 acima de 27 °C)"
+          ],
+          "nota": "Primeiro dia de férias.",
+          "status": "pendente"
+        },
+        {
+          "data": "2026-12-18",
+          "tipo": "tiros",
+          "titulo": "Tiros de VO2",
+          "principal": "5 × 3 min",
+          "linhas": [
+            "4'05 a 4'30 por km",
+            "2 min de trote entre os tiros",
+            "15 min leves antes e 10 depois"
+          ],
+          "nota": "Primeiro treino de VO2 desde o TAF. Forte, mas sem ir ao máximo: o último tiro tem que sair no mesmo ritmo do primeiro.",
+          "blocos": [
+            {
+              "min": 3,
+              "tipo": "forte",
+              "txt": "tiro"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 3,
+              "tipo": "forte",
+              "txt": "tiro"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 3,
+              "tipo": "forte",
+              "txt": "tiro"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 3,
+              "tipo": "forte",
+              "txt": "tiro"
+            },
+            {
+              "min": 2,
+              "tipo": "leve",
+              "txt": "trote"
+            },
+            {
+              "min": 3,
+              "tipo": "forte",
+              "txt": "tiro"
+            }
+          ],
+          "status": "pendente"
+        },
+        {
+          "data": "2026-12-19",
+          "tipo": "longao",
+          "titulo": "Longão",
+          "principal": "75 min",
+          "linhas": [
+            "FC até 165 (até 160 acima de 27 °C)"
+          ],
+          "nota": "Leve água. De manhã, se estiver quente. Se as pernas estiverem pesadas por causa dos tiros, faça 60 min.",
+          "status": "pendente"
+        },
+        {
+          "data": "2026-12-20",
+          "tipo": "folga",
+          "titulo": "Folga"
+        }
+      ]
+    }
   ],
-  "inicioCiclo": "2026-11-19",
-  "meta": {
-   "distancia": 3000,
-   "prova": "TAF de maio de 2027",
-   "ritmo": "4'00",
-   "volta": "1'36"
-  },
-  "pendencias": [
-   {
-    "detalhe": "Define a duração de cada fase e liga a contagem regressiva.",
-    "titulo": "Data exata do TAF de maio"
-   },
-   {
-    "detalhe": "Pista de 310 ou 400 m, e se é no calor. Ajuda a fechar o alvo final entre 2.900 e 3.000 m.",
-    "titulo": "Pista e horário do TAF"
-   }
-  ],
-  "ritmos": [
-   {
-    "cls": "leve",
-    "controle": "FC até 165 (160 no calor)",
-    "ritmo": "6'10 a 6'35",
-    "tipo": "Leve"
-   },
-   {
-    "cls": "leve",
-    "controle": "FC até 165 (160 no calor)",
-    "ritmo": "6'15 a 6'45",
-    "tipo": "Longão"
-   },
-   {
-    "cls": "mod",
-    "controle": "pelo ritmo",
-    "ritmo": "5'15 a 5'35",
-    "tipo": "Moderado"
-   },
-   {
-    "cls": "mod",
-    "controle": "pelo ritmo",
-    "ritmo": "4'40 a 5'00",
-    "tipo": "Limiar"
-   },
-   {
-    "cls": "forte",
-    "controle": "pelo ritmo",
-    "ritmo": "4'05 a 4'30",
-    "tipo": "Tiros de VO2"
-   },
-   {
-    "cls": "forte",
-    "controle": "2.800 m",
-    "ritmo": "cerca de 4'17",
-    "tipo": "Cooper hoje"
-   },
-   {
-    "cls": "forte",
-    "controle": "3.000 m (piso 2.900)",
-    "ritmo": "4'00",
-    "tipo": "Meta de maio"
-   }
-  ],
-  "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
-  "sync": {
-   "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-09T13:22:00-03:00",
-   "ultimaAtividade": {
-    "data": "2026-12-09",
-    "distanciaKm": 4.45,
-    "duracaoMin": 22,
-    "fc": 191,
-    "nome": "Limiar 3 × 6 min",
-    "ritmo": "4'57",
-    "tipo": "limiar"
-   }
-  },
-  "trajetoria": {
-   "aproximado": true,
-   "fim": "2027-05-15",
-   "inicio": "2026-11-19",
-   "marcos": [
+  "atividades": [
     {
-     "data": "2026-11-19",
-     "feito": true,
-     "rotulo": "TAF nov",
-     "valor": "2.800"
+      "data": "2026-10-13",
+      "distanciaKm": 6.84,
+      "duracaoMin": 48,
+      "fc": 167,
+      "nome": "3 × 10 min",
+      "nota": "Entrou no lugar dos tiros.",
+      "rpe": "9",
+      "tipo": "aula"
     },
     {
-     "data": "2027-01-30",
-     "rotulo": "Teste",
-     "valor": "2.900"
+      "data": "2026-10-14",
+      "distanciaKm": 5.43,
+      "duracaoMin": 40,
+      "fc": 154,
+      "nome": "Regenerativo",
+      "ritmo": "7'22",
+      "rpe": "1",
+      "tipo": "regenerativo"
     },
     {
-     "data": "2027-04-17",
-     "rotulo": "Simulado",
-     "valor": "2.950"
+      "data": "2026-10-15",
+      "distanciaKm": 4.46,
+      "duracaoMin": 23,
+      "fc": 179,
+      "nome": "Fartlek",
+      "nota": "Fortes a 4'37 e 4'22.",
+      "ritmo": "5'10",
+      "rpe": "8",
+      "tipo": "fartlek"
     },
     {
-     "data": "2027-05-15",
-     "rotulo": "TAF maio",
-     "valor": "3.000"
+      "data": "2026-10-17",
+      "distanciaKm": 10.03,
+      "duracaoMin": 57,
+      "fc": 172,
+      "nome": "Longão 10 km",
+      "nota": "Final acelerado: 5'13 e 4'40.",
+      "ritmo": "5'41",
+      "rpe": "8",
+      "tipo": "longao"
+    },
+    {
+      "data": "2026-10-19",
+      "distanciaKm": 6.66,
+      "duracaoMin": 40,
+      "fc": 170,
+      "nome": "4 × 4 min",
+      "nota": "Fortes a 4'12/km.",
+      "ritmo": "6'01",
+      "rpe": "9 a 10",
+      "tipo": "aula"
+    },
+    {
+      "data": "2026-10-20",
+      "distanciaKm": 5.73,
+      "duracaoMin": 40,
+      "fc": 149,
+      "nome": "Regenerativo",
+      "ritmo": "6'59",
+      "tipo": "regenerativo"
+    },
+    {
+      "data": "2026-10-22",
+      "distanciaKm": 4.49,
+      "duracaoMin": 23,
+      "fc": 177,
+      "nome": "Fartlek",
+      "nota": "Fortes a 4'35 e 4'22.",
+      "ritmo": "5'08",
+      "tipo": "fartlek"
+    },
+    {
+      "data": "2026-10-24",
+      "distanciaKm": 10.03,
+      "duracaoMin": 66,
+      "fc": 169,
+      "nome": "Longão 10 km",
+      "ritmo": "6'34",
+      "tipo": "longao"
+    },
+    {
+      "data": "2026-10-26",
+      "distanciaKm": 4,
+      "duracaoMin": 21,
+      "fc": 152,
+      "nome": "Tiros",
+      "ritmo": "5'20",
+      "rpe": "8",
+      "tipo": "tiros"
+    },
+    {
+      "data": "2026-10-28",
+      "duracaoMin": 30,
+      "fc": 133,
+      "nome": "HIIT",
+      "tipo": "forte"
+    },
+    {
+      "data": "2026-10-31",
+      "duracaoMin": 37,
+      "nome": "Força",
+      "tipo": "forca"
+    },
+    {
+      "data": "2026-11-09",
+      "distanciaKm": 3,
+      "duracaoMin": 13,
+      "fc": 154,
+      "nome": "Corrida forte",
+      "nota": "Mais 340 m a 3'11 (RPE 10).",
+      "ritmo": "4'19",
+      "rpe": "8",
+      "tipo": "forte"
+    },
+    {
+      "data": "2026-11-12",
+      "distanciaKm": 5,
+      "duracaoMin": 24,
+      "fc": 185,
+      "nome": "Fartlek",
+      "ritmo": "4'55",
+      "rpe": "9",
+      "tipo": "fartlek"
+    },
+    {
+      "data": "2026-11-15",
+      "distanciaKm": 10,
+      "duracaoMin": 64,
+      "fc": 179,
+      "nome": "Corrida em esteira",
+      "ritmo": "6'28",
+      "rpe": "6",
+      "tipo": "moderado"
+    },
+    {
+      "data": "2026-11-19",
+      "distanciaKm": 2.8,
+      "duracaoMin": 12,
+      "fc": 194,
+      "nome": "TAF: Cooper de 12 min",
+      "nota": "2.800 m oficiais na pista de 310 m, no calor. O GPS marcou 2,7 km.",
+      "ritmo": "4'17",
+      "rpe": "10",
+      "tipo": "teste"
+    },
+    {
+      "data": "2026-11-21",
+      "duracaoMin": 46,
+      "nome": "Força",
+      "tipo": "forca"
+    },
+    {
+      "data": "2026-11-22",
+      "distanciaKm": 6.5,
+      "duracaoMin": 44,
+      "fc": 159,
+      "nome": "Leve",
+      "ritmo": "6'54",
+      "rpe": "3",
+      "tipo": "leve"
+    },
+    {
+      "data": "2026-11-25",
+      "distanciaKm": 11,
+      "duracaoMin": 263,
+      "fc": 90,
+      "nome": "Atividade de campo",
+      "nota": "Trilha em Franco da Rocha, com mochila e equipamento.",
+      "rpe": "1",
+      "tipo": "campo"
+    },
+    {
+      "data": "2026-12-02",
+      "distanciaKm": 4.3,
+      "duracaoMin": 30,
+      "fc": 150,
+      "nome": "Rodagem 30 min",
+      "ritmo": "6'52",
+      "rpe": "2",
+      "tipo": "leve"
+    },
+    {
+      "data": "2026-12-03",
+      "duracaoMin": 39,
+      "nome": "Força",
+      "tipo": "forca"
+    },
+    {
+      "data": "2026-12-05",
+      "distanciaKm": 6,
+      "duracaoMin": 41,
+      "fc": 156,
+      "nome": "Leve",
+      "ritmo": "6'56",
+      "rpe": "2",
+      "tipo": "leve"
+    },
+    {
+      "data": "2026-12-06",
+      "distanciaKm": 9.1,
+      "duracaoMin": 60,
+      "fc": 152,
+      "nome": "Longão",
+      "ritmo": "6'36",
+      "rpe": "2",
+      "tipo": "longao"
+    },
+    {
+      "data": "2026-12-06",
+      "duracaoMin": 54,
+      "nome": "Força",
+      "tipo": "forca"
+    },
+    {
+      "data": "2026-12-07",
+      "distanciaKm": 6.1,
+      "duracaoMin": 40,
+      "fc": 158,
+      "nome": "Leve + progressivo",
+      "ritmo": "6'30",
+      "rpe": "3",
+      "tipo": "leve"
+    },
+    {
+      "data": "2026-12-08",
+      "duracaoMin": 51,
+      "nome": "Força",
+      "tipo": "forca"
+    },
+    {
+      "data": "2026-12-09",
+      "distanciaKm": 4.45,
+      "duracaoMin": 22,
+      "fc": 191,
+      "nome": "Limiar 3 × 6 min",
+      "ritmo": "4'57",
+      "rpe": "7",
+      "tipo": "limiar",
+      "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes."
+    },
+    {
+      "data": "2026-12-09",
+      "nome": "Treino de perna",
+      "tipo": "forca",
+      "nota": "Perna depois do limiar, 33 min.",
+      "duracaoMin": 33
     }
-   ]
-  },
-  "ultimoCooper": {
-   "contexto": "TAF na pista de 310 m, no calor",
-   "data": "2026-11-19",
-   "distancia": 2800,
-   "rotulo": "TAF nov"
-  }
- },
- "semanas": [
-  {
-   "dias": [
-    {
-     "data": "2026-11-30",
-     "linhas": [
-      "Volta do campo"
-     ],
-     "status": "folga",
-     "tipo": "folga",
-     "titulo": "Folga"
-    },
-    {
-     "data": "2026-12-01",
-     "linhas": [
-      "FC até 155"
-     ],
-     "nota": "Noite de 4h34 de sono.",
-     "principal": "40 min",
-     "status": "nao_feito",
-     "tipo": "leve",
-     "titulo": "Leve"
-    },
-    {
-     "data": "2026-12-02",
-     "feito": "30 min · 4,3 km · 6'52/km · FC 150",
-     "linhas": [
-      "FC até 160"
-     ],
-     "principal": "40 min",
-     "status": "parcial",
-     "tipo": "leve",
-     "titulo": "Leve + perna"
-    },
-    {
-     "data": "2026-12-03",
-     "feito": "Força, 39 min",
-     "status": "folga",
-     "tipo": "folga",
-     "titulo": "Folga"
-    },
-    {
-     "data": "2026-12-04",
-     "linhas": [
-      "FC até 160"
-     ],
-     "nota": "Passou para sábado.",
-     "principal": "40 min",
-     "status": "movido",
-     "tipo": "leve",
-     "titulo": "Leve"
-    },
-    {
-     "data": "2026-12-05",
-     "feito": "41 min · 6,0 km · 6'56/km · FC 156",
-     "linhas": [
-      "FC até 160"
-     ],
-     "nota": "O longão passou para domingo.",
-     "principal": "40 min",
-     "status": "feito",
-     "tipo": "leve",
-     "titulo": "Leve (no lugar do longão)"
-    },
-    {
-     "blocos": [
-      {
-       "min": 60,
-       "tipo": "leve",
-       "txt": "leve"
-      }
-     ],
-     "data": "2026-12-06",
-     "linhas": [
-      "FC até 160",
-      "Ritmo perto de 7'00"
-     ],
-     "nota": "FC média dentro do teto, RPE 2. Também fez força, 54 min.",
-     "principal": "60 min",
-     "status": "feito",
-     "tipo": "longao",
-     "titulo": "Longão",
-     "feito": "60 min · 9,1 km · 6'36/km · FC 152"
-    }
-   ],
-   "fase": "Base 1",
-   "fim": "2026-12-06",
-   "inicio": "2026-11-30",
-   "regras": [
-    "Leves e longão pela FC.",
-    "Dormiu menos de 6h: encurte o treino para 30 a 40 min.",
-    "Treino perdido não precisa ser reposto."
-   ],
-   "titulo": "Semana 1 da base"
-  },
-  {
-   "dias": [
-    {
-     "blocos": [
-      {
-       "min": 32,
-       "tipo": "leve",
-       "txt": "FC até 155"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "6'30"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "6'05"
-      },
-      {
-       "min": 2,
-       "tipo": "mod",
-       "txt": "5'45"
-      },
-      {
-       "min": 2,
-       "tipo": "mod",
-       "txt": "5'30"
-      }
-     ],
-     "data": "2026-12-07",
-     "linhas": [
-      "32 min com FC até 155",
-      "Últimos 8 min progressivo: 6'30, 6'05, 5'45 e 5'30, 2 min cada"
-     ],
-     "nota": "RPE 3. Cerca de 4 min no moderado, no fim. Noite de 5h38 de sono.",
-     "principal": "40 min",
-     "status": "feito",
-     "tipo": "leve",
-     "titulo": "Leve + progressivo",
-     "feito": "40 min · 6,1 km · 6'30/km · FC 158"
-    },
-    {
-     "data": "2026-12-08",
-     "linhas": [
-      "Superior liberado"
-     ],
-     "tipo": "folga",
-     "titulo": "Folga",
-     "status": "folga",
-     "feito": "Força, 51 min"
-    },
-    {
-     "blocos": [
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      }
-     ],
-     "data": "2026-12-09",
-     "linhas": [
-      "4'40 a 4'55 por km",
-      "2 min de trote leve entre os blocos"
-     ],
-     "nota": "Os dois primeiros blocos no ritmo; o terceiro saiu mais rápido que a faixa. Aquecimento feito, sem gravar. Treino de perna feito.",
-     "principal": "3 × 6 min",
-     "status": "feito",
-     "tipo": "limiar",
-     "titulo": "Limiar + perna",
-     "feito": "3 × 6 min · 4'41 · 4'40 · 4'32/km · 4,4 km · RPE 7"
-    },
-    {
-     "data": "2026-12-10",
-     "tipo": "folga",
-     "titulo": "Folga"
-    },
-    {
-     "data": "2026-12-11",
-     "tipo": "leve",
-     "titulo": "Leve + tiros curtos",
-     "principal": "40 min",
-     "linhas": [
-      "15 min leves com FC até 165",
-      "6 × 1 min a 4'00 a 4'25, com 1 min de trote entre eles",
-      "Termine leve até fechar os 40 min"
-     ],
-     "nota": "Só faça os tiros se o limiar de quarta foi bem e as pernas estiverem boas. Senão, leve normal de 40 min.",
-     "blocos": [
-      {
-       "min": 15,
-       "tipo": "leve",
-       "txt": "leve"
-      },
-      {
-       "min": 1,
-       "tipo": "forte",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "forte",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "forte",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "forte",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "forte",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "forte",
-       "txt": ""
-      },
-      {
-       "min": 1,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 13,
-       "tipo": "leve",
-       "txt": "leve"
-      }
-     ],
-     "status": "pendente"
-    },
-    {
-     "data": "2026-12-12",
-     "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
-     ],
-     "nota": "Leve água.",
-     "principal": "65 a 70 min",
-     "status": "pendente",
-     "tipo": "longao",
-     "titulo": "Longão"
-    },
-    {
-     "data": "2026-12-13",
-     "tipo": "folga",
-     "titulo": "Folga"
-    }
-   ],
-   "fase": "Base 1",
-   "fim": "2026-12-13",
-   "inicio": "2026-12-07",
-   "regras": [
-    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
-    "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
-    "Dor que muda a passada: pare e avise.",
-    "Dormiu menos de 6h: encurte para 30 a 40 min."
-   ],
-   "titulo": "Semana 2 da base"
-  },
-  {
-   "titulo": "Semana 3 da base",
-   "inicio": "2026-12-14",
-   "fim": "2026-12-20",
-   "fase": "Base 1",
-   "regras": [
-    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
-    "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
-    "Tiros: se não segurar 4'30, encerre a série ali.",
-    "Dor que muda a passada: pare e avise.",
-    "Dormiu menos de 6h: encurte para 30 a 40 min.",
-    "2 ou mais noites abaixo de 5h na semana: faça só um treino forte.",
-    "Só avança para a semana seguinte se os leves seguirem fáceis e sem dor."
-   ],
-   "dias": [
-    {
-     "data": "2026-12-14",
-     "tipo": "leve",
-     "titulo": "Leve + progressivo",
-     "principal": "40 min",
-     "linhas": [
-      "32 min com FC até 165",
-      "Últimos 8 min progressivo: 6'20, 6'00, 5'40 e 5'25, 2 min cada"
-     ],
-     "blocos": [
-      {
-       "min": 32,
-       "tipo": "leve",
-       "txt": "FC até 165"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "6'20"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "6'00"
-      },
-      {
-       "min": 2,
-       "tipo": "mod",
-       "txt": "5'40"
-      },
-      {
-       "min": 2,
-       "tipo": "mod",
-       "txt": "5'25"
-      }
-     ],
-     "status": "pendente"
-    },
-    {
-     "data": "2026-12-15",
-     "tipo": "folga",
-     "titulo": "Folga",
-     "linhas": [
-      "Força liberada"
-     ]
-    },
-    {
-     "data": "2026-12-16",
-     "tipo": "limiar",
-     "titulo": "Limiar",
-     "principal": "4 × 6 min",
-     "linhas": [
-      "4'40 a 5'00 por km",
-      "2 min de trote leve entre os blocos",
-      "10 min leves antes e depois"
-     ],
-     "blocos": [
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 6,
-       "tipo": "mod",
-       "txt": "limiar"
-      }
-     ],
-     "nota": "Um bloco a mais que na semana 2. Se o 3 × 6 da semana 2 foi difícil, repita 3 × 6.",
-     "status": "pendente"
-    },
-    {
-     "data": "2026-12-17",
-     "tipo": "leve",
-     "titulo": "Leve",
-     "principal": "45 min",
-     "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
-     ],
-     "nota": "Primeiro dia de férias.",
-     "status": "pendente"
-    },
-    {
-     "data": "2026-12-18",
-     "tipo": "tiros",
-     "titulo": "Tiros de VO2",
-     "principal": "5 × 3 min",
-     "linhas": [
-      "4'05 a 4'30 por km",
-      "2 min de trote entre os tiros",
-      "15 min leves antes e 10 depois"
-     ],
-     "nota": "Primeiro treino de VO2 desde o TAF. Forte, mas sem ir ao máximo: o último tiro tem que sair no mesmo ritmo do primeiro.",
-     "blocos": [
-      {
-       "min": 3,
-       "tipo": "forte",
-       "txt": "tiro"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 3,
-       "tipo": "forte",
-       "txt": "tiro"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 3,
-       "tipo": "forte",
-       "txt": "tiro"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 3,
-       "tipo": "forte",
-       "txt": "tiro"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": "trote"
-      },
-      {
-       "min": 3,
-       "tipo": "forte",
-       "txt": "tiro"
-      }
-     ],
-     "status": "pendente"
-    },
-    {
-     "data": "2026-12-19",
-     "tipo": "longao",
-     "titulo": "Longão",
-     "principal": "75 min",
-     "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
-     ],
-     "nota": "Leve água. De manhã, se estiver quente. Se as pernas estiverem pesadas por causa dos tiros, faça 60 min.",
-     "status": "pendente"
-    },
-    {
-     "data": "2026-12-20",
-     "tipo": "folga",
-     "titulo": "Folga"
-    }
-   ]
-  }
- ],
- "atividades": [
-  {
-   "data": "2026-10-13",
-   "distanciaKm": 6.84,
-   "duracaoMin": 48,
-   "fc": 167,
-   "nome": "3 × 10 min",
-   "nota": "Entrou no lugar dos tiros.",
-   "rpe": "9",
-   "tipo": "aula"
-  },
-  {
-   "data": "2026-10-14",
-   "distanciaKm": 5.43,
-   "duracaoMin": 40,
-   "fc": 154,
-   "nome": "Regenerativo",
-   "ritmo": "7'22",
-   "rpe": "1",
-   "tipo": "regenerativo"
-  },
-  {
-   "data": "2026-10-15",
-   "distanciaKm": 4.46,
-   "duracaoMin": 23,
-   "fc": 179,
-   "nome": "Fartlek",
-   "nota": "Fortes a 4'37 e 4'22.",
-   "ritmo": "5'10",
-   "rpe": "8",
-   "tipo": "fartlek"
-  },
-  {
-   "data": "2026-10-17",
-   "distanciaKm": 10.03,
-   "duracaoMin": 57,
-   "fc": 172,
-   "nome": "Longão 10 km",
-   "nota": "Final acelerado: 5'13 e 4'40.",
-   "ritmo": "5'41",
-   "rpe": "8",
-   "tipo": "longao"
-  },
-  {
-   "data": "2026-10-19",
-   "distanciaKm": 6.66,
-   "duracaoMin": 40,
-   "fc": 170,
-   "nome": "4 × 4 min",
-   "nota": "Fortes a 4'12/km.",
-   "ritmo": "6'01",
-   "rpe": "9 a 10",
-   "tipo": "aula"
-  },
-  {
-   "data": "2026-10-20",
-   "distanciaKm": 5.73,
-   "duracaoMin": 40,
-   "fc": 149,
-   "nome": "Regenerativo",
-   "ritmo": "6'59",
-   "tipo": "regenerativo"
-  },
-  {
-   "data": "2026-10-22",
-   "distanciaKm": 4.49,
-   "duracaoMin": 23,
-   "fc": 177,
-   "nome": "Fartlek",
-   "nota": "Fortes a 4'35 e 4'22.",
-   "ritmo": "5'08",
-   "tipo": "fartlek"
-  },
-  {
-   "data": "2026-10-24",
-   "distanciaKm": 10.03,
-   "duracaoMin": 66,
-   "fc": 169,
-   "nome": "Longão 10 km",
-   "ritmo": "6'34",
-   "tipo": "longao"
-  },
-  {
-   "data": "2026-10-26",
-   "distanciaKm": 4,
-   "duracaoMin": 21,
-   "fc": 152,
-   "nome": "Tiros",
-   "ritmo": "5'20",
-   "rpe": "8",
-   "tipo": "tiros"
-  },
-  {
-   "data": "2026-10-28",
-   "duracaoMin": 30,
-   "fc": 133,
-   "nome": "HIIT",
-   "tipo": "forte"
-  },
-  {
-   "data": "2026-10-31",
-   "duracaoMin": 37,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-11-09",
-   "distanciaKm": 3,
-   "duracaoMin": 13,
-   "fc": 154,
-   "nome": "Corrida forte",
-   "nota": "Mais 340 m a 3'11 (RPE 10).",
-   "ritmo": "4'19",
-   "rpe": "8",
-   "tipo": "forte"
-  },
-  {
-   "data": "2026-11-12",
-   "distanciaKm": 5,
-   "duracaoMin": 24,
-   "fc": 185,
-   "nome": "Fartlek",
-   "ritmo": "4'55",
-   "rpe": "9",
-   "tipo": "fartlek"
-  },
-  {
-   "data": "2026-11-15",
-   "distanciaKm": 10,
-   "duracaoMin": 64,
-   "fc": 179,
-   "nome": "Corrida em esteira",
-   "ritmo": "6'28",
-   "rpe": "6",
-   "tipo": "moderado"
-  },
-  {
-   "data": "2026-11-19",
-   "distanciaKm": 2.8,
-   "duracaoMin": 12,
-   "fc": 194,
-   "nome": "TAF: Cooper de 12 min",
-   "nota": "2.800 m oficiais na pista de 310 m, no calor. O GPS marcou 2,7 km.",
-   "ritmo": "4'17",
-   "rpe": "10",
-   "tipo": "teste"
-  },
-  {
-   "data": "2026-11-21",
-   "duracaoMin": 46,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-11-22",
-   "distanciaKm": 6.5,
-   "duracaoMin": 44,
-   "fc": 159,
-   "nome": "Leve",
-   "ritmo": "6'54",
-   "rpe": "3",
-   "tipo": "leve"
-  },
-  {
-   "data": "2026-11-25",
-   "distanciaKm": 11,
-   "duracaoMin": 263,
-   "fc": 90,
-   "nome": "Atividade de campo",
-   "nota": "Trilha em Franco da Rocha, com mochila e equipamento.",
-   "rpe": "1",
-   "tipo": "campo"
-  },
-  {
-   "data": "2026-12-02",
-   "distanciaKm": 4.3,
-   "duracaoMin": 30,
-   "fc": 150,
-   "nome": "Rodagem 30 min",
-   "ritmo": "6'52",
-   "rpe": "2",
-   "tipo": "leve"
-  },
-  {
-   "data": "2026-12-03",
-   "duracaoMin": 39,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-12-05",
-   "distanciaKm": 6,
-   "duracaoMin": 41,
-   "fc": 156,
-   "nome": "Leve",
-   "ritmo": "6'56",
-   "rpe": "2",
-   "tipo": "leve"
-  },
-  {
-   "data": "2026-12-06",
-   "distanciaKm": 9.1,
-   "duracaoMin": 60,
-   "fc": 152,
-   "nome": "Longão",
-   "ritmo": "6'36",
-   "rpe": "2",
-   "tipo": "longao"
-  },
-  {
-   "data": "2026-12-06",
-   "duracaoMin": 54,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-12-07",
-   "distanciaKm": 6.1,
-   "duracaoMin": 40,
-   "fc": 158,
-   "nome": "Leve + progressivo",
-   "ritmo": "6'30",
-   "rpe": "3",
-   "tipo": "leve"
-  },
-  {
-   "data": "2026-12-08",
-   "duracaoMin": 51,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-12-09",
-   "distanciaKm": 4.45,
-   "duracaoMin": 22,
-   "fc": 191,
-   "nome": "Limiar 3 × 6 min",
-   "ritmo": "4'57",
-   "rpe": "7",
-   "tipo": "limiar",
-   "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes."
-  },
-  {
-   "data": "2026-12-09",
-   "nome": "Treino de perna",
-   "tipo": "forca",
-   "nota": "Perna depois do limiar."
-  }
- ]
+  ]
 }
