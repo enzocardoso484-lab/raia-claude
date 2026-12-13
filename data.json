@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-13T07:05:00-03:00",
+   "lidoEm": "2026-12-13T12:55:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-11",
-    "nome": "Leve + 6 tiros de 1 min",
-    "tipo": "leve",
-    "duracaoMin": 40,
-    "distanciaKm": 6.4,
-    "ritmo": "6'13",
-    "fc": 165
+    "data": "2026-12-13",
+    "nome": "Longão",
+    "tipo": "longao",
+    "duracaoMin": 69,
+    "distanciaKm": 10.0,
+    "ritmo": "6'57",
+    "fc": 163
    }
   },
   "trajetoria": {
@@ -468,8 +468,9 @@
      "linhas": [
       "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Veio do sábado. Leve água; de manhã, se estiver quente.",
-     "status": "pendente"
+     "nota": "RPE 2. Dia quente (máxima de 31 °C): FC mais alta no mesmo ritmo.",
+     "status": "feito",
+     "feito": "69 min · 10 km · 6'57/km · FC 163"
     }
    ],
    "fase": "Base 1",
@@ -950,6 +951,16 @@
    "fc": 165,
    "rpe": "3",
    "nota": "Ritmo médio inclui os tiros."
+  },
+  {
+   "data": "2026-12-13",
+   "nome": "Longão",
+   "tipo": "longao",
+   "duracaoMin": 69,
+   "distanciaKm": 10.0,
+   "ritmo": "6'57",
+   "fc": 163,
+   "rpe": "2"
   }
  ]
 }
