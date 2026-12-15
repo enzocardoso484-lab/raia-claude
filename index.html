@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RAIA</title>
 <meta name="description" content="Treinos rumo aos 3.000 m no Cooper de 12 minutos.">
-<meta name="theme-color" content="#2147E0">
+<meta name="theme-color" content="#0E0C0B">
 <meta name="color-scheme" content="light dark">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
@@ -21,11 +21,11 @@ try{if(sessionStorage.getItem('raia-abriu')||matchMedia('(prefers-reduced-motion
 @property --p{syntax:'<number>';inherits:true;initial-value:0}
 @property --k{syntax:'<number>';inherits:true;initial-value:0}
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#070b16);--surface:light-dark(#f3f5fa,#10172a);--surface2:light-dark(#e7ebf4,#19223b);
---ink:light-dark(#0b1226,#eef1f8);--muted:light-dark(#596277,#9aa4bc);--line:light-dark(#dfe4ee,#243051);
---brand:light-dark(#2147e0,#4f72ff);--hot:light-dark(#e8335a,#ff6b8e);--on:light-dark(#ffffff,#08101f);
+--bg:light-dark(#ffffff,#0a0908);--surface:light-dark(#f5f3f1,#171412);--surface2:light-dark(#eae6e2,#231e1a);
+--ink:light-dark(#140f0b,#f4efea);--muted:light-dark(#6b625b,#a39a92);--line:light-dark(#e3ded9,#2e2723);
+--brand:light-dark(#ff6a13,#ff7a2b);--hot:light-dark(#e2560a,#ff8a3d);--on:light-dark(#ffffff,#0e0c0b);--on-brand:#140f0b;
 --leve:light-dark(#0ea77a,#2fd39c);--leve-bg:light-dark(#d9f5ea,#0f3328);--leve-ink:light-dark(#06704e,#7ef0c6);
---mod:light-dark(#f0a10b,#ffbe3d);--mod-bg:light-dark(#fff0cf,#3a2c0b);--mod-ink:light-dark(#835600,#ffd88a);
+--mod:light-dark(#e3b100,#ffcf33);--mod-bg:light-dark(#fff5c7,#3a300b);--mod-ink:light-dark(#7a5c00,#ffe08a);
 --forte:light-dark(#d6334a,#f0524f);--forte-bg:light-dark(#ffe0e5,#3c1620);--forte-ink:light-dark(#ad182e,#ffadb9);
 --forca:light-dark(#7b5cf4,#a58bff);--forca-bg:light-dark(#ebe5ff,#251c4d);--forca-ink:light-dark(#5131c8,#cdbfff);
 --folga:light-dark(#c3cad9,#38456a);
@@ -42,11 +42,11 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-user-select:
 :focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .disp,.seg b,.dd>span,.sdn,.dp,.nmain,.stats b,.gstats b,.mk b,.zp,.vval{font-family:var(--disp);font-stretch:112%;font-weight:800;letter-spacing:-.015em}
 .wm{font-family:var(--disp);font-weight:900;font-stretch:125%;font-style:italic;letter-spacing:-.035em;line-height:1;white-space:nowrap}
-.wm::after{content:"";display:inline-block;width:.17em;height:.17em;border-radius:50%;background:#ff4f6e;margin-left:.05em}
+.wm::after{content:"";display:inline-block;width:.17em;height:.17em;border-radius:50%;background:#ff6a13;margin-left:.05em}
 .wrap{max-width:600px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 
 /* abertura */
-#splash{position:fixed;inset:0;z-index:60;background:#2147e0;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding-bottom:8vh}
+#splash{position:fixed;inset:0;z-index:60;background:#0e0c0b;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding-bottom:8vh}
 .sem-splash #splash{display:none}
 .sp-sym{width:104px;height:104px;display:block;animation:spIn .5s var(--spring) both}
 .sp-l{opacity:0;stroke-dasharray:1;stroke-dashoffset:1;animation:traca .62s cubic-bezier(.65,0,.35,1) forwards .12s}
@@ -61,7 +61,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-user-select:
 @keyframes surge{to{opacity:1;transform:none}}
 
 /* topo */
-.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#2147e0 0%,#1c3dcc 52%,#142c9c 100%);padding-top:calc(env(safe-area-inset-top,0px) + 14px);border-radius:0 0 30px 30px}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(120% 90% at 100% 100%,rgba(255,106,19,.22),transparent 60%),linear-gradient(160deg,#1c1612 0%,#0e0c0b 60%);padding-top:calc(env(safe-area-inset-top,0px) + 14px);border-radius:0 0 30px 30px}
 .lanes{position:absolute;right:-36px;bottom:-46px;width:330px;height:230px;opacity:.16;pointer-events:none}
 .hero .wrap{position:relative;padding-block:0 20px}
 .htop{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:42px}
@@ -78,22 +78,22 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-user-select:
 .icob[aria-pressed=false] .ondas{opacity:0;transform:scale(.3)}
 .icob[aria-pressed=false] .corte{opacity:1}
 .modo{position:relative;display:inline-flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.15)}
-.knob{position:absolute;top:3px;left:3px;width:36px;height:30px;border-radius:999px;background:#fff;box-shadow:0 2px 8px rgba(0,10,60,.28);transition:transform .55s var(--spring)}
+.knob{position:absolute;top:3px;left:3px;width:36px;height:30px;border-radius:999px;background:#ff6a13;box-shadow:0 2px 8px rgba(0,10,60,.28);transition:transform .55s var(--spring)}
 :root[data-ui=dark] .knob{transform:translateX(36px)}
 .modo button{position:relative;width:36px;height:30px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.85);cursor:pointer;display:grid;place-items:center;transition:color .3s,transform .35s var(--spring)}
 .modo button:active{transform:scale(.86);transition-duration:.08s}
-.modo button[aria-pressed=true]{color:#142c9c}
+.modo button[aria-pressed=true]{color:#140f0b}
 .modo svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 h1{font-size:clamp(36px,10vw,48px);line-height:1;margin-top:14px;font-stretch:116%}
 .hsub{margin-top:8px;color:rgba(255,255,255,.86);font-size:14px;font-weight:600}
 .prog{margin-top:20px}
 .pista{position:relative;height:24px;transition:--p 1.3s var(--out3)}
 .trilho{position:absolute;left:0;right:0;top:7px;height:10px;border-radius:99px;background:rgba(255,255,255,.16)}
-.rastro{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(255,79,110,0),rgba(255,79,110,.5) 55%,#ff4f6e);transform-origin:0 50%;transform:scaleX(var(--p))}
+.rastro{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(255,106,19,0),rgba(255,106,19,.55) 55%,#ff6a13);transform-origin:0 50%;transform:scaleX(var(--p))}
 .marco{position:absolute;top:-4px;width:2px;height:18px;margin-left:-1px;border-radius:2px;background:rgba(255,255,255,.45)}
 .marco.fim{top:-7px;width:6px;height:24px;margin-left:-6px;background:repeating-linear-gradient(180deg,#fff 0 4px,rgba(255,255,255,.28) 4px 8px)}
 .corrida{position:absolute;inset:0;pointer-events:none;transform:translateX(calc(var(--p)*100%))}
-.corredor{position:absolute;top:3px;left:-9px;width:18px;height:18px;border-radius:50%;background:#ff4f6e;box-shadow:0 0 0 3px #fff,0 6px 16px rgba(255,40,80,.55)}
+.corredor{position:absolute;top:3px;left:-9px;width:18px;height:18px;border-radius:50%;background:#ff6a13;box-shadow:0 0 0 3px #fff,0 6px 16px rgba(255,106,19,.6)}
 .corredor::after{content:"";position:absolute;inset:-3px;border-radius:50%;animation:pulso 2.8s ease-out 2.4s infinite}
 @keyframes pulso{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%,100%{box-shadow:0 0 0 13px rgba(255,255,255,0)}}
 .pl{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:12.5px;color:rgba(255,255,255,.85);font-weight:700}
@@ -125,7 +125,7 @@ main{padding-block:18px 8px}
 
 .next{position:relative;border-radius:24px;padding:18px 18px 20px;background:radial-gradient(130% 90% at 100% 0%,color-mix(in srgb,var(--bar) 24%,transparent),transparent 62%),var(--surface)}
 .nwhen{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:13px;font-weight:800;color:var(--muted)}
-.nwhen .now{background:var(--hot);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px}
+.nwhen .now{background:var(--brand);color:var(--on-brand);border-radius:999px;padding:2px 10px;font-size:12px}
 .next h2{font-size:clamp(30px,9vw,40px);line-height:1.02;margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .nmain{font-size:20px;margin-top:4px;color:color-mix(in srgb,var(--bar) 72%,var(--ink))}
 .nlines{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px}
@@ -141,7 +141,7 @@ main{padding-block:18px 8px}
 .seg b{font-size:17px}
 .bar.mini .seg b{font-size:13px}
 .seg.leve{background:var(--leve)}
-.seg.mod{background:var(--mod);color:#2a1d00}
+.seg.mod{background:var(--mod);color:#2a2000}
 .seg.forte{background:var(--forte)}
 .seg.forca{background:var(--forca)}
 .seg.folga{background:var(--folga);color:var(--ink)}
@@ -178,9 +178,9 @@ main{padding-block:18px 8px}
 .sd.st-folga .sdm{width:5px;height:5px;margin:7px 0 2px;background:var(--folga);box-shadow:none}
 .sd.st-folga .sdn{color:var(--muted)}
 .sd.agora{background:var(--brand)}
-.sd.agora .sdw{color:rgba(255,255,255,.8)}
-.sd.agora .sdn{color:#fff}
-.sd.agora .sdm{--bar:#fff}
+.sd.agora .sdw{color:rgba(20,15,11,.7)}
+.sd.agora .sdn{color:#140f0b}
+.sd.agora .sdm{--bar:#140f0b}
 .wsum{padding:4px 18px 6px;text-align:center;font-size:13px;color:var(--muted);font-weight:600}
 .wsum b{color:var(--ink);font-weight:800}
 .wsum{display:flex;flex-direction:column;align-items:center;gap:6px}
@@ -226,7 +226,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 .chip.ok{background:var(--leve-bg);color:var(--leve-ink)}
 .chip.mod{background:var(--mod-bg);color:var(--mod-ink)}
 .chip.bad{background:var(--forte-bg);color:var(--forte-ink)}
-.chip.now{background:var(--hot);color:#fff}
+.chip.now{background:var(--brand);color:var(--on-brand)}
 .chip.mute{color:var(--muted);background:var(--surface2)}
 .chip.plain{color:var(--brand);background:color-mix(in srgb,var(--brand) 13%,transparent)}
 .rhead{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 18px;border:0;background:none;cursor:pointer;text-align:left;color:inherit;transition:transform .35s var(--spring)}
@@ -329,7 +329,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 .steps li{counter-increment:s;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;font-size:14px}
 .steps li::before{content:counter(s);width:26px;height:26px;border-radius:50%;background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand);font-weight:800;display:grid;place-items:center;font-size:13px}
 .refbox{display:flex;justify-content:center}
-.btnr{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 24px;border:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:800;font-size:14.5px;cursor:pointer;min-height:48px;box-shadow:0 10px 22px -12px var(--brand);transition:transform .35s var(--spring),background-color .3s}
+.btnr{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 24px;border:0;border-radius:999px;background:var(--brand);color:var(--on-brand);font-weight:800;font-size:14.5px;cursor:pointer;min-height:48px;box-shadow:0 10px 22px -12px var(--brand);transition:transform .35s var(--spring),background-color .3s}
 .btnr:active{transform:scale(.94);transition-duration:.08s}
 .btnr .ico{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
 .btnr.busy .ico{animation:gira .8s linear infinite}
@@ -344,14 +344,14 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 .tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border:0;background:none;border-radius:20px;color:var(--muted);font-size:11.5px;font-weight:800;cursor:pointer;min-height:54px;transition:color .3s,transform .35s var(--spring)}
 .tab:active{transform:scale(.9);transition-duration:.08s}
 .tab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.tab[aria-current=page]{color:#fff}
+.tab[aria-current=page]{color:#140f0b}
 .tab[aria-current=page] svg{animation:salta .55s var(--spring)}
 @keyframes salta{35%{transform:translateY(-3px) scale(1.14)}}
 
 /* aviso, puxar para atualizar */
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:14px;width:max-content;max-width:min(92vw,440px);padding:12px 16px 12px 18px;border-radius:16px;background:light-dark(#0b1226,#eef1f8);color:light-dark(#ffffff,#0b1226);font-weight:700;font-size:14px;box-shadow:0 14px 34px -12px rgba(0,0,0,.5);transform:translate(-50%,24px) scale(.94);opacity:0;pointer-events:none;transition:transform .5s var(--spring),opacity .22s}
 .toast.on{transform:translate(-50%,0) scale(1);opacity:1;pointer-events:auto}
-.toast button{border:0;background:none;color:light-dark(#9fb2ff,#2147e0);font-weight:800;font-size:14px;padding:6px 2px;cursor:pointer}
+.toast button{border:0;background:none;color:light-dark(#ff8a3d,#e2560a);font-weight:800;font-size:14px;padding:6px 2px;cursor:pointer}
 .ptr{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:30;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:#fff;box-shadow:0 10px 24px -8px rgba(10,20,60,.5);display:grid;place-items:center;transform:translateY(-70px);opacity:0;pointer-events:none}
 .ptr svg{width:30px;height:30px;overflow:visible}
 .ptr path{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--k))}
@@ -369,17 +369,17 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 </head>
 <body>
 <div id="splash" aria-hidden="true">
-  <svg class="sp-sym" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="#fff"/><g fill="none" stroke="#2147E0" stroke-width="8" stroke-linecap="round"><path class="sp-l" pathLength="1" d="M16 77V61A38 38 0 0 1 54 23H84"/><path class="sp-l" pathLength="1" d="M28 77V61A26 26 0 0 1 54 35H84"/><path class="sp-l" pathLength="1" d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle class="sp-dot" cx="83" cy="47" r="7" fill="#FF4F6E"/></svg>
+  <svg class="sp-sym" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="#FF6A13"/><g fill="none" stroke="#140F0B" stroke-width="8" stroke-linecap="round"><path class="sp-l" pathLength="1" d="M16 77V61A38 38 0 0 1 54 23H84"/><path class="sp-l" pathLength="1" d="M28 77V61A26 26 0 0 1 54 35H84"/><path class="sp-l" pathLength="1" d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle class="sp-dot" cx="83" cy="47" r="7" fill="#FFFFFF"/></svg>
   <p class="sp-wm wm">RAIA</p>
   <p class="sp-tag">Rumo aos 3.000</p>
 </div>
-<div id="ptr" class="ptr" aria-hidden="true"><svg viewBox="0 0 100 100"><g fill="none" stroke="#2147E0" stroke-width="9" stroke-linecap="round"><path pathLength="1" d="M16 77V61A38 38 0 0 1 54 23H84"/><path pathLength="1" d="M28 77V61A26 26 0 0 1 54 35H84"/><path pathLength="1" d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="8" fill="#FF4F6E"/></svg></div>
+<div id="ptr" class="ptr" aria-hidden="true"><svg viewBox="0 0 100 100"><g fill="none" stroke="#FF6A13" stroke-width="9" stroke-linecap="round"><path pathLength="1" d="M16 77V61A38 38 0 0 1 54 23H84"/><path pathLength="1" d="M28 77V61A26 26 0 0 1 54 35H84"/><path pathLength="1" d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="8" fill="#140F0B"/></svg></div>
 
 <header id="hero" class="hero">
-  <svg class="lanes" viewBox="0 0 330 230" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2"><path d="M20 230A200 200 0 0 1 220 30H330"/><path d="M46 230A174 174 0 0 1 220 56H330"/><path d="M72 230A148 148 0 0 1 220 82H330"/><path d="M98 230A122 122 0 0 1 220 108H330"/><path d="M124 230A96 96 0 0 1 220 134H330"/></g></svg>
+  <svg class="lanes" viewBox="0 0 330 230" aria-hidden="true"><g fill="none" stroke="#FF6A13" stroke-width="2"><path d="M20 230A200 200 0 0 1 220 30H330"/><path d="M46 230A174 174 0 0 1 220 56H330"/><path d="M72 230A148 148 0 0 1 220 82H330"/><path d="M98 230A122 122 0 0 1 220 108H330"/><path d="M124 230A96 96 0 0 1 220 134H330"/></g></svg>
   <div class="wrap">
     <div class="htop">
-      <p class="brand"><svg id="brandsym" viewBox="0 0 100 100" role="img" aria-label="RAIA"><rect width="100" height="100" rx="23" fill="#fff"/><g fill="none" stroke="#2147E0" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FF4F6E"/></svg><span id="brandwm" class="wm" aria-hidden="true">RAIA</span></p>
+      <p class="brand"><svg id="brandsym" viewBox="0 0 100 100" role="img" aria-label="RAIA"><rect width="100" height="100" rx="23" fill="#FF6A13"/><g fill="none" stroke="#140F0B" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FFFFFF"/></svg><span id="brandwm" class="wm" aria-hidden="true">RAIA</span></p>
       <div class="hctl">
         <button id="b-som" class="icob" type="button" aria-pressed="true" aria-label="Desligar som e vibração"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h3.3L11.5 5.5v13l-4.7-4H3.5z" fill="currentColor" stroke="none"/><g class="ondas"><path d="M15 9.2a4 4 0 0 1 0 5.6"/><path d="M17.8 6.6a7.6 7.6 0 0 1 0 10.8"/></g><path class="corte" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg></button>
         <div class="modo" role="group" aria-label="Tema">
@@ -405,7 +405,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 <main class="wrap">
   <section id="v-semana" class="view">
     <div id="instalar" class="card inst" hidden>
-      <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2147E0"/><g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FF4F6E"/></svg>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#140F0B"/><g fill="none" stroke="#FF6A13" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FFFFFF"/></svg>
       <div><p class="h3">Instale o RAIA</p><p class="muted small">Abre em tela cheia, direto da tela inicial.</p></div>
       <button id="btn-inst" class="btnr" type="button">Instalar</button>
     </div>
@@ -441,7 +441,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='2.2';
+const VERSAO='2.3';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -912,6 +912,7 @@ function aplicar(d){
   S.err='';
   renderAll();
   if(S.aoDados){const f=S.aoDados;S.aoDados=null;f()}
+  if(S.pronto&&!S.correu)requestAnimationFrame(()=>requestAnimationFrame(corre));
 }
 function ocupado(on){
   const c=$('hsync');c.classList.toggle('busy',on);
