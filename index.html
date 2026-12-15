@@ -369,7 +369,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 </head>
 <body>
 <div id="splash" aria-hidden="true">
-  <svg class="sp-sym" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="#FF6A13"/><g fill="none" stroke="#140F0B" stroke-width="8" stroke-linecap="round"><path class="sp-l" pathLength="1" d="M16 77V61A38 38 0 0 1 54 23H84"/><path class="sp-l" pathLength="1" d="M28 77V61A26 26 0 0 1 54 35H84"/><path class="sp-l" pathLength="1" d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle class="sp-dot" cx="83" cy="47" r="7" fill="#FFFFFF"/></svg>
+  <svg class="sp-sym" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="#0E0C0B"/><g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"><path class="sp-l" pathLength="1" d="M16 77V61A38 38 0 0 1 54 23H84"/><path class="sp-l" pathLength="1" d="M28 77V61A26 26 0 0 1 54 35H84"/><path class="sp-l" pathLength="1" d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle class="sp-dot" cx="83" cy="47" r="7" fill="#FF6A13"/></svg>
   <p class="sp-wm wm">RAIA</p>
   <p class="sp-tag">Rumo aos 3.000</p>
 </div>
@@ -379,7 +379,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
   <svg class="lanes" viewBox="0 0 330 230" aria-hidden="true"><g fill="none" stroke="#FF6A13" stroke-width="2"><path d="M20 230A200 200 0 0 1 220 30H330"/><path d="M46 230A174 174 0 0 1 220 56H330"/><path d="M72 230A148 148 0 0 1 220 82H330"/><path d="M98 230A122 122 0 0 1 220 108H330"/><path d="M124 230A96 96 0 0 1 220 134H330"/></g></svg>
   <div class="wrap">
     <div class="htop">
-      <p class="brand"><svg id="brandsym" viewBox="0 0 100 100" role="img" aria-label="RAIA"><rect width="100" height="100" rx="23" fill="#FF6A13"/><g fill="none" stroke="#140F0B" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FFFFFF"/></svg><span id="brandwm" class="wm" aria-hidden="true">RAIA</span></p>
+      <p class="brand"><svg id="brandsym" viewBox="0 0 100 100" role="img" aria-label="RAIA"><rect width="100" height="100" rx="23" fill="#0E0C0B"/><g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FF6A13"/></svg><span id="brandwm" class="wm" aria-hidden="true">RAIA</span></p>
       <div class="hctl">
         <button id="b-som" class="icob" type="button" aria-pressed="true" aria-label="Desligar som e vibração"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h3.3L11.5 5.5v13l-4.7-4H3.5z" fill="currentColor" stroke="none"/><g class="ondas"><path d="M15 9.2a4 4 0 0 1 0 5.6"/><path d="M17.8 6.6a7.6 7.6 0 0 1 0 10.8"/></g><path class="corte" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg></button>
         <div class="modo" role="group" aria-label="Tema">
@@ -405,7 +405,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 <main class="wrap">
   <section id="v-semana" class="view">
     <div id="instalar" class="card inst" hidden>
-      <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#140F0B"/><g fill="none" stroke="#FF6A13" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FFFFFF"/></svg>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#0E0C0B"/><g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"><path d="M16 77V61A38 38 0 0 1 54 23H84"/><path d="M28 77V61A26 26 0 0 1 54 35H84"/><path d="M40 77V61A14 14 0 0 1 54 47H70"/></g><circle cx="83" cy="47" r="7" fill="#FF6A13"/></svg>
       <div><p class="h3">Instale o RAIA</p><p class="muted small">Abre em tela cheia, direto da tela inicial.</p></div>
       <button id="btn-inst" class="btnr" type="button">Instalar</button>
     </div>
@@ -441,7 +441,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='2.3';
+const VERSAO='2.4';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
