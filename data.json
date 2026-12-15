@@ -166,7 +166,65 @@
    "data": "2026-11-19",
    "distancia": 2800,
    "rotulo": "TAF nov"
-  }
+  },
+  "sono": [
+   {
+    "data": "2026-12-02",
+    "horas": 6.92
+   },
+   {
+    "data": "2026-12-03",
+    "horas": 6.85
+   },
+   {
+    "data": "2026-12-04",
+    "horas": 6.47
+   },
+   {
+    "data": "2026-12-05",
+    "horas": 7.2
+   },
+   {
+    "data": "2026-12-06",
+    "horas": 6.6
+   },
+   {
+    "data": "2026-12-07",
+    "horas": 5.63
+   },
+   {
+    "data": "2026-12-08",
+    "horas": 7.8
+   },
+   {
+    "data": "2026-12-09",
+    "horas": 7.78
+   },
+   {
+    "data": "2026-12-10",
+    "horas": 4.3
+   },
+   {
+    "data": "2026-12-11",
+    "horas": 6.45
+   },
+   {
+    "data": "2026-12-12",
+    "horas": 6.45
+   },
+   {
+    "data": "2026-12-13",
+    "horas": 8.27
+   },
+   {
+    "data": "2026-12-14",
+    "horas": 6.37
+   },
+   {
+    "data": "2026-12-15",
+    "horas": 4.97
+   }
+  ]
  },
  "semanas": [
   {
@@ -833,7 +891,8 @@
    "nota": "2.800 m oficiais na pista de 310 m, no calor. O GPS marcou 2,7 km.",
    "ritmo": "4'17",
    "rpe": "10",
-   "tipo": "teste"
+   "tipo": "teste",
+   "analise": "2.800 m, a 50 m da meta antiga de 2.850, num dia quente e numa pista de 310 m, que tem mais curvas. Em pista de 400 m e clima ameno o resultado tende a ser um pouco melhor. Foi o ponto de partida do ciclo rumo aos 3.000."
   },
   {
    "data": "2026-11-21",
@@ -849,7 +908,8 @@
    "nome": "Leve",
    "ritmo": "6'54",
    "rpe": "3",
-   "tipo": "leve"
+   "tipo": "leve",
+   "analise": "Primeira corrida depois do TAF. Leve como devia: esforço 3 e FC 159. Serviu para soltar as pernas."
   },
   {
    "data": "2026-11-25",
@@ -859,7 +919,8 @@
    "nome": "Atividade de campo",
    "nota": "Trilha em Franco da Rocha, com mochila e equipamento.",
    "rpe": "1",
-   "tipo": "campo"
+   "tipo": "campo",
+   "analise": "4h23 de trilha com mochila e equipamento. Carga grande nas pernas, mesmo com FC baixa. Por isso a semana seguinte começou só com leves."
   },
   {
    "data": "2026-12-02",
@@ -869,7 +930,8 @@
    "nome": "Rodagem 30 min",
    "ritmo": "6'52",
    "rpe": "2",
-   "tipo": "leve"
+   "tipo": "leve",
+   "analise": "Volta à corrida depois do campo. 30 min bem leves, FC 150 e esforço 2. Sem sinais de cansaço."
   },
   {
    "data": "2026-12-03",
@@ -885,7 +947,8 @@
    "nome": "Leve",
    "ritmo": "6'56",
    "rpe": "2",
-   "tipo": "leve"
+   "tipo": "leve",
+   "analise": "Leve de 40 min com esforço 2 e FC 156. Fácil demais para você, o que levou a subir o teto de FC dos leves para 165."
   },
   {
    "data": "2026-12-06",
@@ -895,7 +958,8 @@
    "nome": "Longão",
    "ritmo": "6'36",
    "rpe": "2",
-   "tipo": "longao"
+   "tipo": "longao",
+   "analise": "Primeiro longão do ciclo: 60 min a 6'36 com FC 152 e esforço 2. Ritmo mais rápido que nos leves da semana com FC mais baixa, bom sinal de base aeróbica."
   },
   {
    "data": "2026-12-06",
@@ -911,7 +975,8 @@
    "nome": "Leve + progressivo",
    "ritmo": "6'30",
    "rpe": "3",
-   "tipo": "leve"
+   "tipo": "leve",
+   "analise": "Progressivo bem executado: cada bloco saiu mais rápido que o anterior, com cerca de 4 min no moderado no fim. Esforço 3, mesmo dormindo 5h38."
   },
   {
    "data": "2026-12-08",
@@ -928,7 +993,8 @@
    "ritmo": "4'57",
    "rpe": "7",
    "tipo": "limiar",
-   "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes."
+   "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes.",
+   "analise": "Primeiro limiar desde o TAF. Os dois primeiros blocos ficaram na faixa (4'41 e 4'40) e o terceiro saiu rápido demais (4'32). Esforço 7 é o certo para limiar. Próximo passo: 4 × 6 min, segurando o último bloco na faixa."
   },
   {
    "data": "2026-12-09",
@@ -952,7 +1018,8 @@
    "ritmo": "6'13",
    "fc": 165,
    "rpe": "3",
-   "nota": "Ritmo médio inclui os tiros."
+   "nota": "Ritmo médio inclui os tiros.",
+   "analise": "Tiros de 1 min feitos com esforço 3: as pernas aceitaram bem a volta da velocidade. A FC média de 165 está mais alta porque inclui os tiros, não preocupa."
   },
   {
    "data": "2026-12-13",
@@ -962,7 +1029,8 @@
    "distanciaKm": 10.0,
    "ritmo": "6'57",
    "fc": 163,
-   "rpe": "2"
+   "rpe": "2",
+   "analise": "Maior longão do ciclo: 69 min e 10 km com esforço 2. A FC subiu para 163 por causa do calor (máxima de 31 °C), não por perda de condicionamento. No próximo dia quente, saia mais cedo."
   },
   {
    "data": "2026-12-14",
@@ -972,7 +1040,8 @@
    "distanciaKm": 6.1,
    "ritmo": "6'32",
    "fc": 158,
-   "rpe": "3"
+   "rpe": "3",
+   "analise": "Praticamente igual ao progressivo do dia 7 (6'30 e FC 158), mesmo um dia depois do longão. Sinal de que recuperou bem do domingo."
   }
  ]
 }
