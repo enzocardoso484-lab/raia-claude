@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-13T12:55:00-03:00",
+   "lidoEm": "2026-12-15T16:25:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-13",
-    "nome": "Longão",
-    "tipo": "longao",
-    "duracaoMin": 69,
-    "distanciaKm": 10.0,
-    "ritmo": "6'57",
-    "fc": 163
+    "data": "2026-12-14",
+    "nome": "Leve + progressivo",
+    "tipo": "leve",
+    "duracaoMin": 40,
+    "distanciaKm": 6.1,
+    "ritmo": "6'32",
+    "fc": 158
    }
   },
   "trajetoria": {
@@ -535,8 +535,9 @@
        "txt": "5'25"
       }
      ],
-     "status": "pendente",
-     "nota": "Dia seguinte ao longão: se as pernas estiverem pesadas, pule o progressivo e faça só leve."
+     "status": "feito",
+     "nota": "RPE 3. Cerca de 4 min no moderado, no progressivo. Noite de 6h22 de sono.",
+     "feito": "40 min · 6,1 km · 6'32/km · FC 158"
     },
     {
      "data": "2026-12-15",
@@ -544,7 +545,8 @@
      "titulo": "Folga",
      "linhas": [
       "Força liberada"
-     ]
+     ],
+     "nota": "Noite de 4h58 de sono."
     },
     {
      "data": "2026-12-16",
@@ -961,6 +963,16 @@
    "ritmo": "6'57",
    "fc": 163,
    "rpe": "2"
+  },
+  {
+   "data": "2026-12-14",
+   "nome": "Leve + progressivo",
+   "tipo": "leve",
+   "duracaoMin": 40,
+   "distanciaKm": 6.1,
+   "ritmo": "6'32",
+   "fc": 158,
+   "rpe": "3"
   }
  ]
 }
