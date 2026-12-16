@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-15T16:25:00-03:00",
+   "lidoEm": "2026-12-16T18:50:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-14",
-    "nome": "Leve + progressivo",
-    "tipo": "leve",
-    "duracaoMin": 40,
-    "distanciaKm": 6.1,
-    "ritmo": "6'32",
-    "fc": 158
+    "data": "2026-12-16",
+    "nome": "Limiar 4 × 6 min",
+    "tipo": "limiar",
+    "duracaoMin": 42,
+    "distanciaKm": 7.2,
+    "ritmo": "5'48",
+    "fc": 166
    }
   },
   "trajetoria": {
@@ -654,7 +654,8 @@
       }
      ],
      "nota": "Um bloco a mais que na semana 2. Se o 3 × 6 da semana 2 foi difícil, repita 3 × 6.",
-     "status": "pendente"
+     "status": "feito",
+     "feito": "4 × 6 min · blocos a 4'41 a 4'46/km · RPE 4"
     },
     {
      "data": "2026-12-17",
@@ -1042,6 +1043,18 @@
    "fc": 158,
    "rpe": "3",
    "analise": "Praticamente igual ao progressivo do dia 7 (6'30 e FC 158), mesmo um dia depois do longão. Sinal de que recuperou bem do domingo."
+  },
+  {
+   "data": "2026-12-16",
+   "nome": "Limiar 4 × 6 min",
+   "tipo": "limiar",
+   "duracaoMin": 42,
+   "distanciaKm": 7.2,
+   "ritmo": "4'44",
+   "fc": 180,
+   "rpe": "4",
+   "nota": "Ritmo e FC dos blocos (média de 5'48 e FC 166 na atividade inteira, com aquecimento e trotes).",
+   "analise": "Os 4 blocos saíram todos entre 4'41 e 4'46, bem no meio da faixa, sem acelerar no fim como no limiar do dia 9 (que terminou a 4'32). FC de 174 a 188 nos blocos, perto do limiar, como devia. Fez 33% mais tempo de limiar que na semana passada e ainda achou mais leve: esforço 4 contra 7. Isso mesmo depois de dormir 4h58. Ótimo sinal de evolução."
   }
  ]
 }
