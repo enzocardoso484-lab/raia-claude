@@ -433,7 +433,6 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
       <button id="btn-inst" class="btnr" type="button">Instalar</button>
     </div>
     <div id="proximo"></div>
-    <div id="sono" class="view" style="gap:10px"></div>
     <div id="wkbloco" class="wkbloco" hidden>
       <div class="wk">
         <button id="prev" class="nav" type="button" aria-label="Semana anterior" disabled><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -465,7 +464,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='2.7';
+const VERSAO='2.8';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -748,6 +747,7 @@ function renderHist(){
   const desde=S.estado?.inicioCiclo||lista[lista.length-1].data;
   const kmT=runs.reduce((s,a)=>s+(+a.distanciaKm||0),0),minT=runs.reduce((s,a)=>s+(+a.duracaoMin||0),0);
   let h=`<section class="card pad stats"><div><b data-n="${runs.length}">${runs.length}</b><span>${runs.length===1?'corrida':'corridas'}</span></div><div><b data-km="${kmT}">${km(kmT)}</b><span>km</span></div><div><b data-min="${minT}">${dur(minT)}</b><span>correndo</span></div><p class="muted">Desde o TAF de ${esc(dm(desde))}</p></section>`;
+  h=seteHTML()+sonoHTML()+h;
   h+=volumeHTML(lista);
   for(const [k,list] of groups){
     const r=list.filter(isRun);
@@ -846,7 +846,7 @@ function corre(){
   $('pista').style.setProperty('--p',S.heroP.toFixed(4));
   conta($('pl1n'),S.heroN,{ms:1300,de:1});
 }
-function renderAll(){renderHero();renderProximo();$('sono').innerHTML=S.estado?seteHTML()+sonoHTML():'';renderSemana();renderHist();renderPlano();renderSync()}
+function renderAll(){renderHero();renderProximo();renderSemana();renderHist();renderPlano();renderSync()}
 
 /* ---------- navegação ---------- */
 const VIEWS=['semana','historico','plano','sync'];
