@@ -224,8 +224,7 @@
     "data": "2026-12-15",
     "horas": 4.97
    }
-  ],
-  "semanaDomingoDesde": "2026-12-20"
+  ]
  },
  "semanas": [
   {
@@ -546,7 +545,7 @@
   {
    "titulo": "Semana 3 da base",
    "inicio": "2026-12-14",
-   "fim": "2026-12-19",
+   "fim": "2026-12-20",
    "fase": "Base 1",
    "regras": [
     "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
@@ -739,15 +738,7 @@
      ],
      "nota": "Leve água. De manhã, se estiver quente. Se as pernas estiverem pesadas por causa dos tiros, faça 60 min.",
      "status": "pendente"
-    }
-   ]
-  },
-  {
-   "titulo": "Semana 1 das férias",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-26",
-   "fase": "Base 2",
-   "dias": [
+    },
     {
      "data": "2026-12-20",
      "tipo": "folga",
@@ -755,7 +746,15 @@
      "linhas": [
       "Dia seguinte ao longão"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "titulo": "Semana 1 das férias",
+   "inicio": "2026-12-21",
+   "fim": "2026-12-27",
+   "fase": "Base 2",
+   "dias": [
     {
      "data": "2026-12-21",
      "tipo": "leve",
@@ -942,10 +941,17 @@
      ],
      "nota": "Leve água. De manhã, se estiver quente.",
      "status": "pendente"
+    },
+    {
+     "data": "2026-12-27",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Dia seguinte ao longão"
+     ]
     }
    ],
    "regras": [
-    "Semana de domingo a sábado, como no Garmin.",
     "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
     "Tiros: se não segurar 4'30, encerre a série ali.",
     "Dor que muda a passada: pare e avise.",
@@ -1261,7 +1267,9 @@
    "fc": 178,
    "rpe": "6 a 7",
    "nota": "Ritmo e FC só da parte comparável: 3 blocos + 2 trotes de 2 min (22 min), igual à atividade do dia 9. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
-   "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos."
+   "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
+   "distanciaTotalKm": 7.2,
+   "duracaoTotalMin": 42
   }
  ]
 }

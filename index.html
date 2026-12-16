@@ -433,7 +433,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
       <button id="btn-inst" class="btnr" type="button">Instalar</button>
     </div>
     <div id="proximo"></div>
-    <div id="sono"></div>
+    <div id="sono" class="view" style="gap:10px"></div>
     <div id="wkbloco" class="wkbloco" hidden>
       <div class="wk">
         <button id="prev" class="nav" type="button" aria-label="Semana anterior" disabled><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -465,7 +465,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='2.6';
+const VERSAO='2.7';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -717,6 +717,11 @@ function actHTML(a){
   const k=a.data+'|'+(a.nome||''),ab=S.abertosAt.has(k);
   return `<li class="act tem${ab?' open':''}" data-k="${esc(k)}" style="--bar:var(--${t.cls})"><button class="ahead" type="button" aria-expanded="${ab}">${badge(a.data,true)}${corpo}${CHEV}</button><div class="dbody"><div class="dbin"><div>${extra}</div></div></div></li>`;
 }
+function seteHTML(){
+  const ini=addDays(today(),-6),L=S.ativ.filter(a=>isRun(a)&&a.data>=ini&&a.data<=today());
+  const k=L.reduce((s,a)=>s+(+(a.distanciaTotalKm??a.distanciaKm)||0),0),m=L.reduce((s,a)=>s+(+(a.duracaoTotalMin??a.duracaoMin)||0),0);
+  return `<section class="card sono" aria-label="Últimos 7 dias"><div class="sx"><p class="st">Últimos 7 dias, de ${esc(dm(ini))} a ${esc(dm(today()))}</p><p class="sv">${km(k)} km<small>${L.length} ${L.length===1?'corrida':'corridas'}, ${esc(dur(m))}</small></p></div></section>`;
+}
 function sonoHTML(){
   const L=(S.estado&&S.estado.sono||[]).slice().sort((a,b)=>a.data<b.data?-1:1).slice(-7);
   if(!L.length)return '';
@@ -841,7 +846,7 @@ function corre(){
   $('pista').style.setProperty('--p',S.heroP.toFixed(4));
   conta($('pl1n'),S.heroN,{ms:1300,de:1});
 }
-function renderAll(){renderHero();renderProximo();$('sono').innerHTML=S.estado?sonoHTML():'';renderSemana();renderHist();renderPlano();renderSync()}
+function renderAll(){renderHero();renderProximo();$('sono').innerHTML=S.estado?seteHTML()+sonoHTML():'';renderSemana();renderHist();renderPlano();renderSync()}
 
 /* ---------- navegação ---------- */
 const VIEWS=['semana','historico','plano','sync'];
