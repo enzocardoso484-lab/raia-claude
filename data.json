@@ -224,7 +224,8 @@
     "data": "2026-12-15",
     "horas": 4.97
    }
-  ]
+  ],
+  "semanaDomingoDesde": "2026-12-20"
  },
  "semanas": [
   {
@@ -545,7 +546,7 @@
   {
    "titulo": "Semana 3 da base",
    "inicio": "2026-12-14",
-   "fim": "2026-12-20",
+   "fim": "2026-12-19",
    "fase": "Base 1",
    "regras": [
     "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
@@ -738,12 +739,218 @@
      ],
      "nota": "Leve água. De manhã, se estiver quente. Se as pernas estiverem pesadas por causa dos tiros, faça 60 min.",
      "status": "pendente"
-    },
+    }
+   ]
+  },
+  {
+   "titulo": "Semana 1 das férias",
+   "inicio": "2026-12-20",
+   "fim": "2026-12-26",
+   "fase": "Base 2",
+   "dias": [
     {
      "data": "2026-12-20",
      "tipo": "folga",
-     "titulo": "Folga"
+     "titulo": "Folga",
+     "linhas": [
+      "Dia seguinte ao longão"
+     ]
+    },
+    {
+     "data": "2026-12-21",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "45 min",
+     "linhas": [
+      "FC até 165 (até 160 acima de 27 °C)"
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-22",
+     "tipo": "limiar",
+     "titulo": "Limiar",
+     "principal": "4 × 6 min",
+     "linhas": [
+      "4'40 a 5'00 por km",
+      "2 min de trote entre os blocos",
+      "10 min leves antes e 10 depois"
+     ],
+     "nota": "Confira no relógio que o treino está com 4 repetições.",
+     "blocos": [
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-23",
+     "tipo": "leve",
+     "titulo": "Leve + progressivo",
+     "principal": "40 min",
+     "linhas": [
+      "32 min com FC até 165",
+      "Últimos 8 min progressivo, 2 min cada: 6'10 a 6'30, 5'50 a 6'10, 5'30 a 5'50 e 5'15 a 5'35"
+     ],
+     "blocos": [
+      {
+       "min": 32,
+       "tipo": "leve",
+       "txt": "FC até 165"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": ""
+      },
+      {
+       "min": 2,
+       "tipo": "mod",
+       "txt": ""
+      },
+      {
+       "min": 2,
+       "tipo": "mod",
+       "txt": ""
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-24",
+     "tipo": "tiros",
+     "titulo": "Tiros de VO2",
+     "principal": "6 × 3 min",
+     "linhas": [
+      "4'05 a 4'30 por km",
+      "2 min de trote entre os tiros",
+      "15 min leves antes e 10 depois"
+     ],
+     "nota": "Pode ajustar depois dos tiros de sexta (18/12).",
+     "blocos": [
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-25",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Natal"
+     ]
+    },
+    {
+     "data": "2026-12-26",
+     "tipo": "longao",
+     "titulo": "Longão",
+     "principal": "80 min",
+     "linhas": [
+      "FC até 165 (até 160 acima de 27 °C)"
+     ],
+     "nota": "Leve água. De manhã, se estiver quente.",
+     "status": "pendente"
     }
+   ],
+   "regras": [
+    "Semana de domingo a sábado, como no Garmin.",
+    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Tiros: se não segurar 4'30, encerre a série ali.",
+    "Dor que muda a passada: pare e avise.",
+    "Dormiu menos de 6h: encurte para 30 a 40 min.",
+    "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
    ]
   }
  ],
