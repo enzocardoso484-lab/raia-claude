@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-16T18:50:00-03:00",
+   "lidoEm": "2026-12-17T19:20:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-16",
-    "nome": "Limiar 3 × 6 min",
-    "tipo": "limiar",
-    "duracaoMin": 42,
-    "distanciaKm": 7.2,
-    "ritmo": "5'48",
-    "fc": 166
+    "data": "2026-12-17",
+    "nome": "Leve",
+    "tipo": "leve",
+    "duracaoMin": 45,
+    "distanciaKm": 6.6,
+    "ritmo": "6'46",
+    "fc": 155
    }
   },
   "trajetoria": {
@@ -223,6 +223,10 @@
    {
     "data": "2026-12-15",
     "horas": 4.97
+   },
+   {
+    "data": "2026-12-17",
+    "horas": 6.4
    }
   ]
  },
@@ -665,8 +669,9 @@
      "linhas": [
       "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Primeiro dia de férias.",
-     "status": "pendente"
+     "nota": "RPE 2.",
+     "status": "feito",
+     "feito": "45 min · 6,6 km · 6'46/km · FC 155"
     },
     {
      "data": "2026-12-18",
@@ -1270,6 +1275,17 @@
    "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
    "distanciaTotalKm": 7.2,
    "duracaoTotalMin": 42
+  },
+  {
+   "data": "2026-12-17",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 45,
+   "distanciaKm": 6.6,
+   "ritmo": "6'46",
+   "fc": 155,
+   "rpe": "2",
+   "analise": "Leve no ponto: FC 155, abaixo do teto de 165, e esforço 2 no dia seguinte ao limiar. Ritmo e FC parecidos com os leves de antes, então o limiar não deixou cansaço. Pernas prontas para os tiros de amanhã."
   }
  ]
 }
