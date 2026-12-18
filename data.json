@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-17T19:20:00-03:00",
+   "lidoEm": "2026-12-18T18:55:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-17",
-    "nome": "Leve",
-    "tipo": "leve",
-    "duracaoMin": 45,
-    "distanciaKm": 6.6,
-    "ritmo": "6'46",
-    "fc": 155
+    "data": "2026-12-18",
+    "nome": "Tiros de VO2 5 × 3 min",
+    "tipo": "tiros",
+    "duracaoMin": 50,
+    "distanciaKm": 8.3,
+    "ritmo": "5'59",
+    "fc": 168
    }
   },
   "trajetoria": {
@@ -227,6 +227,10 @@
    {
     "data": "2026-12-17",
     "horas": 6.4
+   },
+   {
+    "data": "2026-12-18",
+    "horas": 5.58
    }
   ]
  },
@@ -683,7 +687,7 @@
       "2 min de trote entre os tiros",
       "15 min leves antes e 10 depois"
      ],
-     "nota": "Primeiro treino de VO2 desde o TAF. Forte, mas sem ir ao máximo: o último tiro tem que sair no mesmo ritmo do primeiro.",
+     "nota": "Noite de 5h35 de sono.",
      "blocos": [
       {
        "min": 3,
@@ -731,7 +735,8 @@
        "txt": "tiro"
       }
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "5 × 3 min · tiros a 4'07 a 4'13/km · FC 177 a 189 · RPE 8"
     },
     {
      "data": "2026-12-19",
@@ -1286,6 +1291,20 @@
    "fc": 155,
    "rpe": "2",
    "analise": "Leve no ponto: FC 155, abaixo do teto de 165, e esforço 2 no dia seguinte ao limiar. Ritmo e FC parecidos com os leves de antes, então o limiar não deixou cansaço. Pernas prontas para os tiros de amanhã."
+  },
+  {
+   "data": "2026-12-18",
+   "nome": "Tiros de VO2 5 × 3 min",
+   "tipo": "tiros",
+   "duracaoMin": 15,
+   "distanciaKm": 3.6,
+   "ritmo": "4'11",
+   "fc": 184,
+   "distanciaTotalKm": 8.3,
+   "duracaoTotalMin": 50,
+   "rpe": "8",
+   "nota": "Ritmo e FC só dos 5 tiros. Atividade inteira: 50 min, 8,3 km, 5'59/km, FC 168.",
+   "analise": "Primeiro treino de VO2 desde o TAF, e muito bem feito. Os 5 tiros saíram entre 4'07 e 4'13, todos no lado rápido da faixa e sem cair no fim: o último foi o mais rápido. A FC subiu de 177 para 189 ao longo dos tiros, cerca de 94% da máxima, a zona certa para VO2. Para comparar: 4'11 de média é mais rápido que o seu ritmo no TAF (4'17), em tiros de 3 min. Esforço 8 é o esperado. Próximo: 6 × 3 min na mesma faixa."
   }
  ]
 }
