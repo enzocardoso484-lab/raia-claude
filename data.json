@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-18T18:55:00-03:00",
+   "lidoEm": "2026-12-19T21:35:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-18",
-    "nome": "Tiros de VO2 5 × 3 min",
-    "tipo": "tiros",
-    "duracaoMin": 50,
-    "distanciaKm": 8.3,
-    "ritmo": "5'59",
-    "fc": 168
+    "data": "2026-12-19",
+    "nome": "Longão",
+    "tipo": "longao",
+    "duracaoMin": 69,
+    "distanciaKm": 10.0,
+    "ritmo": "6'31",
+    "fc": 157
    }
   },
   "trajetoria": {
@@ -746,8 +746,9 @@
      "linhas": [
       "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Leve água. De manhã, se estiver quente. Se as pernas estiverem pesadas por causa dos tiros, faça 60 min.",
-     "status": "pendente"
+     "nota": "RPE 2. Dia seguinte aos tiros.",
+     "status": "feito",
+     "feito": "69 min · 10 km · 6'31/km · FC 157"
     },
     {
      "data": "2026-12-20",
@@ -1305,6 +1306,17 @@
    "rpe": "8",
    "nota": "Ritmo e FC só dos 5 tiros. Atividade inteira: 50 min, 8,3 km, 5'59/km, FC 168.",
    "analise": "Primeiro treino de VO2 desde o TAF, e muito bem feito. Os 5 tiros saíram entre 4'07 e 4'13, todos no lado rápido da faixa e sem cair no fim: o último foi o mais rápido. A FC subiu de 177 para 189 ao longo dos tiros, cerca de 94% da máxima, a zona certa para VO2. Para comparar: 4'11 de média é mais rápido que o seu ritmo no TAF (4'17), em tiros de 3 min. Esforço 8 é o esperado. Próximo: 6 × 3 min na mesma faixa."
+  },
+  {
+   "data": "2026-12-19",
+   "nome": "Longão",
+   "tipo": "longao",
+   "duracaoMin": 69,
+   "distanciaKm": 10.0,
+   "ritmo": "6'31",
+   "fc": 157,
+   "rpe": "2",
+   "analise": "Comparado com o longão do dia 13 (mesmos 10 km): 26 s/km mais rápido e FC 6 batimentos mais baixa, com esforço 2, no dia seguinte aos tiros de VO2. É o sinal mais claro até agora de ganho de base aeróbica. Fechou a semana com 39 km, a maior desde o TAF."
   }
  ]
 }
