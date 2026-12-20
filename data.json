@@ -127,9 +127,9 @@
     "data": "2026-12-19",
     "nome": "Longão",
     "tipo": "longao",
-    "duracaoMin": 69,
-    "distanciaKm": 10.0,
-    "ritmo": "6'31",
+    "duracaoMin": 70,
+    "distanciaKm": 10.7,
+    "ritmo": "6'33",
     "fc": 157
    }
   },
@@ -748,7 +748,7 @@
      ],
      "nota": "RPE 2. Dia seguinte aos tiros.",
      "status": "feito",
-     "feito": "69 min · 10 km · 6'31/km · FC 157"
+     "feito": "70 min · 10,7 km · 6'33/km · FC 157"
     },
     {
      "data": "2026-12-20",
@@ -1311,12 +1311,13 @@
    "data": "2026-12-19",
    "nome": "Longão",
    "tipo": "longao",
-   "duracaoMin": 69,
-   "distanciaKm": 10.0,
-   "ritmo": "6'31",
+   "duracaoMin": 70,
+   "distanciaKm": 10.7,
+   "ritmo": "6'33",
    "fc": 157,
    "rpe": "2",
-   "analise": "Comparado com o longão do dia 13 (mesmos 10 km): 26 s/km mais rápido e FC 6 batimentos mais baixa, com esforço 2, no dia seguinte aos tiros de VO2. É o sinal mais claro até agora de ganho de base aeróbica. Fechou a semana com 39 km, a maior desde o TAF."
+   "analise": "Comparado com o longão do dia 13: 0,7 km a mais, 24 s/km mais rápido e FC 6 batimentos mais baixa, com esforço 2, no dia seguinte aos tiros de VO2. É o sinal mais claro até agora de ganho de base aeróbica. Fechou a semana com uns 40 km, a maior desde o TAF.",
+   "nota": "Distância e tempo corrigidos pelo Enzo: 10,7 km em 1h10min07s (o intervals mostra 10 km em 1h09)."
   }
  ]
 }
