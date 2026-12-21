@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-19T21:35:00-03:00",
+   "lidoEm": "2026-12-21T12:15:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-19",
-    "nome": "Longão",
-    "tipo": "longao",
-    "duracaoMin": 70,
-    "distanciaKm": 10.7,
-    "ritmo": "6'33",
-    "fc": 157
+    "data": "2026-12-21",
+    "nome": "Leve",
+    "tipo": "leve",
+    "duracaoMin": 45,
+    "distanciaKm": 6.4,
+    "ritmo": "7'02",
+    "fc": 161
    }
   },
   "trajetoria": {
@@ -231,6 +231,10 @@
    {
     "data": "2026-12-18",
     "horas": 5.58
+   },
+   {
+    "data": "2026-12-21",
+    "horas": 7.65
    }
   ]
  },
@@ -774,7 +778,9 @@
      "linhas": [
       "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "45 min · 6,4 km · 7'02/km · FC 161",
+     "nota": "RPE 2. Calor de 31 °C."
     },
     {
      "data": "2026-12-22",
@@ -786,7 +792,7 @@
       "2 min de trote entre os blocos",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "Confira no relógio que o treino está com 4 repetições.",
+     "nota": "Confira no relógio que o treino está com 4 repetições. Previsão de 33 °C: corra até as 8h. Se for mais tarde, aceite blocos até 5'05.",
      "blocos": [
       {
        "min": 6,
@@ -1318,6 +1324,17 @@
    "rpe": "2",
    "analise": "Comparado com o longão do dia 13: 0,7 km a mais, 24 s/km mais rápido e FC 6 batimentos mais baixa, com esforço 2, no dia seguinte aos tiros de VO2. É o sinal mais claro até agora de ganho de base aeróbica. Fechou a semana com uns 40 km, a maior desde o TAF.",
    "nota": "Distância e tempo corrigidos pelo Enzo: 10,7 km em 1h10min07s (o intervals mostra 10 km em 1h09)."
+  },
+  {
+   "data": "2026-12-21",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 45,
+   "distanciaKm": 6.4,
+   "ritmo": "7'02",
+   "fc": 161,
+   "rpe": "2",
+   "analise": "Leve certo para um dia de 31 °C: o ritmo caiu para 7'02 porque a FC (161) ficou no teto de calor (160), que é o que manda nos leves. O mais lento não é perda de forma: no calor o coração bate mais para resfriar o corpo. Esforço 2 e a melhor noite de sono em semanas (7h39)."
   }
  ]
 }
