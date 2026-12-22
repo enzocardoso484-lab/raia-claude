@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-21T12:15:00-03:00",
+   "lidoEm": "2026-12-22T15:50:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-21",
-    "nome": "Leve",
-    "tipo": "leve",
-    "duracaoMin": 45,
-    "distanciaKm": 6.4,
-    "ritmo": "7'02",
-    "fc": 161
+    "data": "2026-12-22",
+    "nome": "Limiar 4 × 6 min",
+    "tipo": "limiar",
+    "duracaoMin": 49,
+    "distanciaKm": 8.4,
+    "ritmo": "5'56",
+    "fc": 177
    }
   },
   "trajetoria": {
@@ -233,8 +233,20 @@
     "horas": 5.58
    },
    {
+    "data": "2026-12-19",
+    "horas": 5.22
+   },
+   {
+    "data": "2026-12-20",
+    "horas": 7.08
+   },
+   {
     "data": "2026-12-21",
     "horas": 7.65
+   },
+   {
+    "data": "2026-12-22",
+    "horas": 6.33
    }
   ]
  },
@@ -792,7 +804,7 @@
       "2 min de trote entre os blocos",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "Confira no relógio que o treino está com 4 repetições. Previsão de 33 °C: corra até as 8h. Se for mais tarde, aceite blocos até 5'05.",
+     "nota": "Feito às 11h47 com 32 °C.",
      "blocos": [
       {
        "min": 6,
@@ -830,44 +842,19 @@
        "txt": "limiar"
       }
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "4 × 6 min · blocos perto de 4'55 a 5'00/km · FC chegando a 191-197 · RPE 7"
     },
     {
      "data": "2026-12-23",
      "tipo": "leve",
-     "titulo": "Leve + progressivo",
+     "titulo": "Leve",
      "principal": "40 min",
      "linhas": [
-      "32 min com FC até 165",
-      "Últimos 8 min progressivo, 2 min cada: 6'10 a 6'30, 5'50 a 6'10, 5'30 a 5'50 e 5'15 a 5'35"
+      "FC até 165 (até 160 acima de 27 °C)",
+      "De manhã cedo, antes das 8h"
      ],
-     "blocos": [
-      {
-       "min": 32,
-       "tipo": "leve",
-       "txt": "FC até 165"
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 2,
-       "tipo": "leve",
-       "txt": ""
-      },
-      {
-       "min": 2,
-       "tipo": "mod",
-       "txt": ""
-      },
-      {
-       "min": 2,
-       "tipo": "mod",
-       "txt": ""
-      }
-     ],
+     "nota": "Era leve + progressivo. Ficou só leve por causa do limiar pesado no calor.",
      "status": "pendente"
     },
     {
@@ -880,7 +867,7 @@
       "2 min de trote entre os tiros",
       "15 min leves antes e 10 depois"
      ],
-     "nota": "Pode ajustar depois dos tiros de sexta (18/12).",
+     "nota": "Corra antes das 8h (previsão de 36 °C). Se só der mais tarde, faça 5 × 3 min em vez de 6, aceitando até 4'35.",
      "blocos": [
       {
        "min": 3,
@@ -1326,6 +1313,12 @@
    "nota": "Distância e tempo corrigidos pelo Enzo: 10,7 km em 1h10min07s (o intervals mostra 10 km em 1h09)."
   },
   {
+   "data": "2026-12-20",
+   "nome": "Força",
+   "tipo": "forca",
+   "duracaoMin": 76
+  },
+  {
    "data": "2026-12-21",
    "nome": "Leve",
    "tipo": "leve",
@@ -1335,6 +1328,26 @@
    "fc": 161,
    "rpe": "2",
    "analise": "Leve certo para um dia de 31 °C: o ritmo caiu para 7'02 porque a FC (161) ficou no teto de calor (160), que é o que manda nos leves. O mais lento não é perda de forma: no calor o coração bate mais para resfriar o corpo. Esforço 2 e a melhor noite de sono em semanas (7h39)."
+  },
+  {
+   "data": "2026-12-21",
+   "nome": "Força",
+   "tipo": "forca",
+   "duracaoMin": 63
+  },
+  {
+   "data": "2026-12-22",
+   "nome": "Limiar 4 × 6 min",
+   "tipo": "limiar",
+   "duracaoMin": 32,
+   "distanciaKm": 5.5,
+   "ritmo": "5'21",
+   "fc": 187,
+   "distanciaTotalKm": 8.4,
+   "duracaoTotalMin": 49,
+   "rpe": "7",
+   "nota": "Ritmo e FC só dos 4 blocos e trotes (32 min). Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
+   "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h."
   }
  ]
 }
