@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-23T21:20:00-03:00",
+   "lidoEm": "2026-12-24T11:25:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-23",
-    "nome": "Leve",
-    "tipo": "leve",
-    "duracaoMin": 40,
-    "distanciaKm": 6.0,
-    "ritmo": "6'44",
-    "fc": 153
+    "data": "2026-12-24",
+    "nome": "Tiros de VO2 6 × 3 min",
+    "tipo": "tiros",
+    "duracaoMin": 48,
+    "distanciaKm": 8.0,
+    "ritmo": "5'56",
+    "fc": 175
    }
   },
   "trajetoria": {
@@ -251,6 +251,10 @@
    {
     "data": "2026-12-23",
     "horas": 6.1
+   },
+   {
+    "data": "2026-12-24",
+    "horas": 6.9
    }
   ],
   "semana1": "2026-11-23"
@@ -986,7 +990,8 @@
        "txt": "tiro"
       }
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "6 × 3 min · 4'11 a 4'21/km, média 4'17 · FC 186 a 189 · RPE 9 · feito às 9h40 no sol"
     },
     {
      "data": "2026-12-25",
@@ -1004,7 +1009,7 @@
      "linhas": [
       "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Leve água. Corra cedo se estiver quente.",
+     "nota": "Previsão de 36 °C: saia antes das 8h e leve água. Acima de 27 °C a FC vai até 160. Se ela não baixar nem trotando devagar, pare em 70 min.",
      "status": "pendente"
     },
     {
@@ -1027,241 +1032,157 @@
  ],
  "atividades": [
   {
-   "data": "2026-10-13",
-   "distanciaKm": 6.84,
-   "duracaoMin": 48,
-   "fc": 167,
-   "nome": "3 × 10 min",
-   "nota": "Entrou no lugar dos tiros.",
-   "rpe": "9",
-   "tipo": "aula"
-  },
-  {
-   "data": "2026-10-14",
-   "distanciaKm": 5.43,
-   "duracaoMin": 40,
-   "fc": 154,
-   "nome": "Regenerativo",
-   "ritmo": "7'22",
-   "rpe": "1",
-   "tipo": "regenerativo"
-  },
-  {
-   "data": "2026-10-15",
-   "distanciaKm": 4.46,
-   "duracaoMin": 23,
-   "fc": 179,
-   "nome": "Fartlek",
-   "nota": "Fortes a 4'37 e 4'22.",
-   "ritmo": "5'10",
-   "rpe": "8",
-   "tipo": "fartlek"
-  },
-  {
-   "data": "2026-10-17",
-   "distanciaKm": 10.03,
-   "duracaoMin": 57,
-   "fc": 172,
-   "nome": "Longão 10 km",
-   "nota": "Final acelerado: 5'13 e 4'40.",
-   "ritmo": "5'41",
-   "rpe": "8",
-   "tipo": "longao"
-  },
-  {
-   "data": "2026-10-19",
-   "distanciaKm": 6.66,
-   "duracaoMin": 40,
-   "fc": 170,
-   "nome": "4 × 4 min",
-   "nota": "Fortes a 4'12/km.",
-   "ritmo": "6'01",
-   "rpe": "9 a 10",
-   "tipo": "aula"
-  },
-  {
-   "data": "2026-10-20",
-   "distanciaKm": 5.73,
-   "duracaoMin": 40,
-   "fc": 149,
-   "nome": "Regenerativo",
-   "ritmo": "6'59",
-   "tipo": "regenerativo"
-  },
-  {
-   "data": "2026-10-22",
-   "distanciaKm": 4.49,
-   "duracaoMin": 23,
-   "fc": 177,
-   "nome": "Fartlek",
-   "nota": "Fortes a 4'35 e 4'22.",
-   "ritmo": "5'08",
-   "tipo": "fartlek"
-  },
-  {
-   "data": "2026-10-24",
-   "distanciaKm": 10.03,
-   "duracaoMin": 66,
-   "fc": 169,
-   "nome": "Longão 10 km",
-   "ritmo": "6'34",
-   "tipo": "longao"
-  },
-  {
-   "data": "2026-10-26",
-   "distanciaKm": 4,
-   "duracaoMin": 21,
-   "fc": 152,
-   "nome": "Tiros",
-   "ritmo": "5'20",
-   "rpe": "8",
-   "tipo": "tiros"
-  },
-  {
-   "data": "2026-10-28",
-   "duracaoMin": 30,
-   "fc": 133,
-   "nome": "HIIT",
-   "tipo": "forte"
-  },
-  {
-   "data": "2026-10-31",
-   "duracaoMin": 37,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-11-09",
-   "distanciaKm": 3,
-   "duracaoMin": 13,
-   "fc": 154,
-   "nome": "Corrida forte",
-   "nota": "Mais 340 m a 3'11 (RPE 10).",
-   "ritmo": "4'19",
-   "rpe": "8",
-   "tipo": "forte"
-  },
-  {
-   "data": "2026-11-12",
-   "distanciaKm": 5,
-   "duracaoMin": 24,
-   "fc": 185,
-   "nome": "Fartlek",
-   "ritmo": "4'55",
-   "rpe": "9",
-   "tipo": "fartlek"
-  },
-  {
-   "data": "2026-11-15",
-   "distanciaKm": 10,
-   "duracaoMin": 64,
-   "fc": 179,
-   "nome": "Corrida em esteira",
-   "ritmo": "6'28",
-   "rpe": "6",
-   "tipo": "moderado"
-  },
-  {
-   "data": "2026-11-19",
-   "distanciaKm": 2.8,
-   "duracaoMin": 12,
-   "fc": 194,
-   "nome": "TAF: Cooper de 12 min",
-   "nota": "2.800 m oficiais na pista de 310 m, no calor. O GPS marcou 2,7 km.",
+   "data": "2026-12-24",
+   "nome": "Tiros de VO2 6 × 3 min",
+   "tipo": "tiros",
+   "duracaoMin": 18,
+   "distanciaKm": 4.2,
    "ritmo": "4'17",
-   "rpe": "10",
-   "tipo": "teste",
-   "analise": "2.800 m, a 50 m da meta antiga de 2.850, num dia quente e numa pista de 310 m, que tem mais curvas. Em pista de 400 m e clima ameno o resultado tende a ser um pouco melhor. Foi o ponto de partida do ciclo rumo aos 3.000."
+   "fc": 187,
+   "distanciaTotalKm": 8.0,
+   "duracaoTotalMin": 48,
+   "rpe": "9",
+   "nota": "Ritmo e FC só dos 6 tiros. Atividade inteira: 48 min, 8,0 km, 5'56/km, FC 175. Feito às 9h40, com máxima de 35 °C prevista. Parte dos descansos foi caminhando.",
+   "analise": "Primeira vez com 6 tiros, e você fez todos dentro da faixa: 4'11, 4'19, 4'21, 4'17, 4'20 e 4'13, sem nenhum acima de 4'30. A média foi 4'17, igual ao ritmo do seu TAF, e a FC ficou em 186 a 189 em todos, a zona certa de VO2. Ficou 6 s/km mais lento que na semana passada, mas com um tiro a mais, sol forte às 9h40 e descansos caminhando: no calor isso é mais do que esperado. Foram 18 min perto do máximo, contra 15 na semana passada. Caminhar no descanso não estraga o treino, o que conta é o tempo nos tiros. O sol cobrou: esforço 9. Da próxima vez, saia antes das 8h. Próximo passo da progressão: 5 × 4 min."
   },
   {
-   "data": "2026-11-21",
-   "duracaoMin": 46,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-11-22",
-   "distanciaKm": 6.5,
-   "duracaoMin": 44,
-   "fc": 159,
+   "data": "2026-12-23",
    "nome": "Leve",
-   "ritmo": "6'54",
-   "rpe": "3",
    "tipo": "leve",
-   "analise": "Primeira corrida depois do TAF. Leve como devia: esforço 3 e FC 159. Serviu para soltar as pernas."
-  },
-  {
-   "data": "2026-11-25",
-   "distanciaKm": 11,
-   "duracaoMin": 263,
-   "fc": 90,
-   "nome": "Atividade de campo",
-   "nota": "Trilha em Franco da Rocha, com mochila e equipamento.",
-   "rpe": "1",
-   "tipo": "campo",
-   "analise": "4h23 de trilha com mochila e equipamento. Carga grande nas pernas, mesmo com FC baixa. Por isso a semana seguinte começou só com leves."
-  },
-  {
-   "data": "2026-12-02",
-   "distanciaKm": 4.3,
-   "duracaoMin": 30,
-   "fc": 150,
-   "nome": "Rodagem 30 min",
-   "ritmo": "6'52",
-   "rpe": "2",
-   "tipo": "leve",
-   "analise": "Volta à corrida depois do campo. 30 min bem leves, FC 150 e esforço 2. Sem sinais de cansaço."
-  },
-  {
-   "data": "2026-12-03",
-   "duracaoMin": 39,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-12-05",
-   "distanciaKm": 6,
-   "duracaoMin": 41,
-   "fc": 156,
-   "nome": "Leve",
-   "ritmo": "6'56",
-   "rpe": "2",
-   "tipo": "leve",
-   "analise": "Leve de 40 min com esforço 2 e FC 156. Fácil demais para você, o que levou a subir o teto de FC dos leves para 165."
-  },
-  {
-   "data": "2026-12-06",
-   "distanciaKm": 9.1,
-   "duracaoMin": 60,
-   "fc": 152,
-   "nome": "Longão",
-   "ritmo": "6'36",
-   "rpe": "2",
-   "tipo": "longao",
-   "analise": "Primeiro longão do ciclo: 60 min a 6'36 com FC 152 e esforço 2. Ritmo mais rápido que nos leves da semana com FC mais baixa, bom sinal de base aeróbica."
-  },
-  {
-   "data": "2026-12-06",
-   "duracaoMin": 54,
-   "nome": "Força",
-   "tipo": "forca"
-  },
-  {
-   "data": "2026-12-07",
-   "distanciaKm": 6.1,
    "duracaoMin": 40,
-   "fc": 158,
-   "nome": "Leve + progressivo",
-   "ritmo": "6'30",
-   "rpe": "3",
-   "tipo": "leve",
-   "analise": "Progressivo bem executado: cada bloco saiu mais rápido que o anterior, com cerca de 4 min no moderado no fim. Esforço 3, mesmo dormindo 5h38."
+   "distanciaKm": 6.0,
+   "ritmo": "6'44",
+   "fc": 153,
+   "rpe": "2",
+   "analise": "Recuperação certa depois do limiar pesado: FC 153 e esforço 2. Correr à noite fez diferença: contra o leve de segunda, no calor do meio-dia, foram 18 s/km mais rápido com FC 8 batimentos mais baixa."
   },
   {
-   "data": "2026-12-08",
-   "duracaoMin": 51,
+   "data": "2026-12-22",
+   "nome": "Limiar 4 × 6 min",
+   "tipo": "limiar",
+   "duracaoMin": 32,
+   "distanciaKm": 5.5,
+   "ritmo": "5'21",
+   "fc": 187,
+   "distanciaTotalKm": 8.4,
+   "duracaoTotalMin": 49,
+   "rpe": "7",
+   "nota": "Ritmo e FC só dos 4 blocos e trotes (32 min). Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
+   "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h."
+  },
+  {
+   "data": "2026-12-21",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 45,
+   "distanciaKm": 6.4,
+   "ritmo": "7'02",
+   "fc": 161,
+   "rpe": "2",
+   "analise": "Leve certo para um dia de 31 °C: o ritmo caiu para 7'02 porque a FC (161) ficou no teto de calor (160), que é o que manda nos leves. O mais lento não é perda de forma: no calor o coração bate mais para resfriar o corpo. Esforço 2 e a melhor noite de sono em semanas (7h39)."
+  },
+  {
+   "data": "2026-12-21",
    "nome": "Força",
-   "tipo": "forca"
+   "tipo": "forca",
+   "duracaoMin": 63
+  },
+  {
+   "data": "2026-12-20",
+   "nome": "Força",
+   "tipo": "forca",
+   "duracaoMin": 76
+  },
+  {
+   "data": "2026-12-19",
+   "nome": "Longão",
+   "tipo": "longao",
+   "duracaoMin": 70,
+   "distanciaKm": 10.7,
+   "ritmo": "6'33",
+   "fc": 157,
+   "rpe": "2",
+   "analise": "Comparado com o longão do dia 13: 0,7 km a mais, 24 s/km mais rápido e FC 6 batimentos mais baixa, com esforço 2, no dia seguinte aos tiros de VO2. É o sinal mais claro até agora de ganho de base aeróbica. Fechou a semana com uns 40 km, a maior desde o TAF.",
+   "nota": "Distância e tempo corrigidos pelo Enzo: 10,7 km em 1h10min07s (o intervals mostra 10 km em 1h09)."
+  },
+  {
+   "data": "2026-12-18",
+   "nome": "Tiros de VO2 5 × 3 min",
+   "tipo": "tiros",
+   "duracaoMin": 15,
+   "distanciaKm": 3.6,
+   "ritmo": "4'11",
+   "fc": 184,
+   "distanciaTotalKm": 8.3,
+   "duracaoTotalMin": 50,
+   "rpe": "8",
+   "nota": "Ritmo e FC só dos 5 tiros. Atividade inteira: 50 min, 8,3 km, 5'59/km, FC 168.",
+   "analise": "Primeiro treino de VO2 desde o TAF, e muito bem feito. Os 5 tiros saíram entre 4'07 e 4'13, todos no lado rápido da faixa e sem cair no fim: o último foi o mais rápido. A FC subiu de 177 para 189 ao longo dos tiros, cerca de 94% da máxima, a zona certa para VO2. Para comparar: 4'11 de média é mais rápido que o seu ritmo no TAF (4'17), em tiros de 3 min. Esforço 8 é o esperado. Próximo: 6 × 3 min na mesma faixa."
+  },
+  {
+   "data": "2026-12-17",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 45,
+   "distanciaKm": 6.6,
+   "ritmo": "6'46",
+   "fc": 155,
+   "rpe": "2",
+   "analise": "Leve no ponto: FC 155, abaixo do teto de 165, e esforço 2 no dia seguinte ao limiar. Ritmo e FC parecidos com os leves de antes, então o limiar não deixou cansaço. Pernas prontas para os tiros de amanhã."
+  },
+  {
+   "data": "2026-12-16",
+   "nome": "Limiar 3 × 6 min",
+   "tipo": "limiar",
+   "duracaoMin": 22,
+   "distanciaKm": 4.3,
+   "ritmo": "5'04",
+   "fc": 178,
+   "rpe": "6 a 7",
+   "nota": "Ritmo e FC só da parte comparável: 3 blocos + 2 trotes de 2 min (22 min), igual à atividade do dia 9. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
+   "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
+   "distanciaTotalKm": 7.2,
+   "duracaoTotalMin": 42
+  },
+  {
+   "data": "2026-12-14",
+   "nome": "Leve + progressivo",
+   "tipo": "leve",
+   "duracaoMin": 40,
+   "distanciaKm": 6.1,
+   "ritmo": "6'32",
+   "fc": 158,
+   "rpe": "3",
+   "analise": "Praticamente igual ao progressivo do dia 7 (6'30 e FC 158), mesmo um dia depois do longão. Sinal de que recuperou bem do domingo."
+  },
+  {
+   "data": "2026-12-13",
+   "nome": "Longão",
+   "tipo": "longao",
+   "duracaoMin": 69,
+   "distanciaKm": 10.0,
+   "ritmo": "6'57",
+   "fc": 163,
+   "rpe": "2",
+   "analise": "Maior longão do ciclo: 69 min e 10 km com esforço 2. A FC subiu para 163 por causa do calor (máxima de 31 °C), não por perda de condicionamento. No próximo dia quente, saia mais cedo."
+  },
+  {
+   "data": "2026-12-11",
+   "nome": "Leve + 6 tiros de 1 min",
+   "tipo": "leve",
+   "duracaoMin": 40,
+   "distanciaKm": 6.4,
+   "ritmo": "6'13",
+   "fc": 165,
+   "rpe": "3",
+   "nota": "Ritmo médio inclui os tiros.",
+   "analise": "Tiros de 1 min feitos com esforço 3: as pernas aceitaram bem a volta da velocidade. A FC média de 165 está mais alta porque inclui os tiros, não preocupa."
+  },
+  {
+   "data": "2026-12-10",
+   "nome": "Ombro",
+   "tipo": "forca",
+   "duracaoMin": 64
   },
   {
    "data": "2026-12-09",
@@ -1283,143 +1204,241 @@
    "duracaoMin": 33
   },
   {
-   "data": "2026-12-10",
-   "nome": "Ombro",
-   "tipo": "forca",
-   "duracaoMin": 64
+   "data": "2026-12-08",
+   "duracaoMin": 51,
+   "nome": "Força",
+   "tipo": "forca"
   },
   {
-   "data": "2026-12-11",
-   "nome": "Leve + 6 tiros de 1 min",
-   "tipo": "leve",
-   "duracaoMin": 40,
-   "distanciaKm": 6.4,
-   "ritmo": "6'13",
-   "fc": 165,
-   "rpe": "3",
-   "nota": "Ritmo médio inclui os tiros.",
-   "analise": "Tiros de 1 min feitos com esforço 3: as pernas aceitaram bem a volta da velocidade. A FC média de 165 está mais alta porque inclui os tiros, não preocupa."
-  },
-  {
-   "data": "2026-12-13",
-   "nome": "Longão",
-   "tipo": "longao",
-   "duracaoMin": 69,
-   "distanciaKm": 10.0,
-   "ritmo": "6'57",
-   "fc": 163,
-   "rpe": "2",
-   "analise": "Maior longão do ciclo: 69 min e 10 km com esforço 2. A FC subiu para 163 por causa do calor (máxima de 31 °C), não por perda de condicionamento. No próximo dia quente, saia mais cedo."
-  },
-  {
-   "data": "2026-12-14",
-   "nome": "Leve + progressivo",
-   "tipo": "leve",
-   "duracaoMin": 40,
+   "data": "2026-12-07",
    "distanciaKm": 6.1,
-   "ritmo": "6'32",
-   "fc": 158,
-   "rpe": "3",
-   "analise": "Praticamente igual ao progressivo do dia 7 (6'30 e FC 158), mesmo um dia depois do longão. Sinal de que recuperou bem do domingo."
-  },
-  {
-   "data": "2026-12-16",
-   "nome": "Limiar 3 × 6 min",
-   "tipo": "limiar",
-   "duracaoMin": 22,
-   "distanciaKm": 4.3,
-   "ritmo": "5'04",
-   "fc": 178,
-   "rpe": "6 a 7",
-   "nota": "Ritmo e FC só da parte comparável: 3 blocos + 2 trotes de 2 min (22 min), igual à atividade do dia 9. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
-   "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
-   "distanciaTotalKm": 7.2,
-   "duracaoTotalMin": 42
-  },
-  {
-   "data": "2026-12-17",
-   "nome": "Leve",
-   "tipo": "leve",
-   "duracaoMin": 45,
-   "distanciaKm": 6.6,
-   "ritmo": "6'46",
-   "fc": 155,
-   "rpe": "2",
-   "analise": "Leve no ponto: FC 155, abaixo do teto de 165, e esforço 2 no dia seguinte ao limiar. Ritmo e FC parecidos com os leves de antes, então o limiar não deixou cansaço. Pernas prontas para os tiros de amanhã."
-  },
-  {
-   "data": "2026-12-18",
-   "nome": "Tiros de VO2 5 × 3 min",
-   "tipo": "tiros",
-   "duracaoMin": 15,
-   "distanciaKm": 3.6,
-   "ritmo": "4'11",
-   "fc": 184,
-   "distanciaTotalKm": 8.3,
-   "duracaoTotalMin": 50,
-   "rpe": "8",
-   "nota": "Ritmo e FC só dos 5 tiros. Atividade inteira: 50 min, 8,3 km, 5'59/km, FC 168.",
-   "analise": "Primeiro treino de VO2 desde o TAF, e muito bem feito. Os 5 tiros saíram entre 4'07 e 4'13, todos no lado rápido da faixa e sem cair no fim: o último foi o mais rápido. A FC subiu de 177 para 189 ao longo dos tiros, cerca de 94% da máxima, a zona certa para VO2. Para comparar: 4'11 de média é mais rápido que o seu ritmo no TAF (4'17), em tiros de 3 min. Esforço 8 é o esperado. Próximo: 6 × 3 min na mesma faixa."
-  },
-  {
-   "data": "2026-12-19",
-   "nome": "Longão",
-   "tipo": "longao",
-   "duracaoMin": 70,
-   "distanciaKm": 10.7,
-   "ritmo": "6'33",
-   "fc": 157,
-   "rpe": "2",
-   "analise": "Comparado com o longão do dia 13: 0,7 km a mais, 24 s/km mais rápido e FC 6 batimentos mais baixa, com esforço 2, no dia seguinte aos tiros de VO2. É o sinal mais claro até agora de ganho de base aeróbica. Fechou a semana com uns 40 km, a maior desde o TAF.",
-   "nota": "Distância e tempo corrigidos pelo Enzo: 10,7 km em 1h10min07s (o intervals mostra 10 km em 1h09)."
-  },
-  {
-   "data": "2026-12-20",
-   "nome": "Força",
-   "tipo": "forca",
-   "duracaoMin": 76
-  },
-  {
-   "data": "2026-12-21",
-   "nome": "Leve",
-   "tipo": "leve",
-   "duracaoMin": 45,
-   "distanciaKm": 6.4,
-   "ritmo": "7'02",
-   "fc": 161,
-   "rpe": "2",
-   "analise": "Leve certo para um dia de 31 °C: o ritmo caiu para 7'02 porque a FC (161) ficou no teto de calor (160), que é o que manda nos leves. O mais lento não é perda de forma: no calor o coração bate mais para resfriar o corpo. Esforço 2 e a melhor noite de sono em semanas (7h39)."
-  },
-  {
-   "data": "2026-12-21",
-   "nome": "Força",
-   "tipo": "forca",
-   "duracaoMin": 63
-  },
-  {
-   "data": "2026-12-22",
-   "nome": "Limiar 4 × 6 min",
-   "tipo": "limiar",
-   "duracaoMin": 32,
-   "distanciaKm": 5.5,
-   "ritmo": "5'21",
-   "fc": 187,
-   "distanciaTotalKm": 8.4,
-   "duracaoTotalMin": 49,
-   "rpe": "7",
-   "nota": "Ritmo e FC só dos 4 blocos e trotes (32 min). Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
-   "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h."
-  },
-  {
-   "data": "2026-12-23",
-   "nome": "Leve",
-   "tipo": "leve",
    "duracaoMin": 40,
-   "distanciaKm": 6.0,
-   "ritmo": "6'44",
-   "fc": 153,
+   "fc": 158,
+   "nome": "Leve + progressivo",
+   "ritmo": "6'30",
+   "rpe": "3",
+   "tipo": "leve",
+   "analise": "Progressivo bem executado: cada bloco saiu mais rápido que o anterior, com cerca de 4 min no moderado no fim. Esforço 3, mesmo dormindo 5h38."
+  },
+  {
+   "data": "2026-12-06",
+   "distanciaKm": 9.1,
+   "duracaoMin": 60,
+   "fc": 152,
+   "nome": "Longão",
+   "ritmo": "6'36",
    "rpe": "2",
-   "analise": "Recuperação certa depois do limiar pesado: FC 153 e esforço 2. Correr à noite fez diferença: contra o leve de segunda, no calor do meio-dia, foram 18 s/km mais rápido com FC 8 batimentos mais baixa."
+   "tipo": "longao",
+   "analise": "Primeiro longão do ciclo: 60 min a 6'36 com FC 152 e esforço 2. Ritmo mais rápido que nos leves da semana com FC mais baixa, bom sinal de base aeróbica."
+  },
+  {
+   "data": "2026-12-06",
+   "duracaoMin": 54,
+   "nome": "Força",
+   "tipo": "forca"
+  },
+  {
+   "data": "2026-12-05",
+   "distanciaKm": 6,
+   "duracaoMin": 41,
+   "fc": 156,
+   "nome": "Leve",
+   "ritmo": "6'56",
+   "rpe": "2",
+   "tipo": "leve",
+   "analise": "Leve de 40 min com esforço 2 e FC 156. Fácil demais para você, o que levou a subir o teto de FC dos leves para 165."
+  },
+  {
+   "data": "2026-12-03",
+   "duracaoMin": 39,
+   "nome": "Força",
+   "tipo": "forca"
+  },
+  {
+   "data": "2026-12-02",
+   "distanciaKm": 4.3,
+   "duracaoMin": 30,
+   "fc": 150,
+   "nome": "Rodagem 30 min",
+   "ritmo": "6'52",
+   "rpe": "2",
+   "tipo": "leve",
+   "analise": "Volta à corrida depois do campo. 30 min bem leves, FC 150 e esforço 2. Sem sinais de cansaço."
+  },
+  {
+   "data": "2026-11-25",
+   "distanciaKm": 11,
+   "duracaoMin": 263,
+   "fc": 90,
+   "nome": "Atividade de campo",
+   "nota": "Trilha em Franco da Rocha, com mochila e equipamento.",
+   "rpe": "1",
+   "tipo": "campo",
+   "analise": "4h23 de trilha com mochila e equipamento. Carga grande nas pernas, mesmo com FC baixa. Por isso a semana seguinte começou só com leves."
+  },
+  {
+   "data": "2026-11-22",
+   "distanciaKm": 6.5,
+   "duracaoMin": 44,
+   "fc": 159,
+   "nome": "Leve",
+   "ritmo": "6'54",
+   "rpe": "3",
+   "tipo": "leve",
+   "analise": "Primeira corrida depois do TAF. Leve como devia: esforço 3 e FC 159. Serviu para soltar as pernas."
+  },
+  {
+   "data": "2026-11-21",
+   "duracaoMin": 46,
+   "nome": "Força",
+   "tipo": "forca"
+  },
+  {
+   "data": "2026-11-19",
+   "distanciaKm": 2.8,
+   "duracaoMin": 12,
+   "fc": 194,
+   "nome": "TAF: Cooper de 12 min",
+   "nota": "2.800 m oficiais na pista de 310 m, no calor. O GPS marcou 2,7 km.",
+   "ritmo": "4'17",
+   "rpe": "10",
+   "tipo": "teste",
+   "analise": "2.800 m, a 50 m da meta antiga de 2.850, num dia quente e numa pista de 310 m, que tem mais curvas. Em pista de 400 m e clima ameno o resultado tende a ser um pouco melhor. Foi o ponto de partida do ciclo rumo aos 3.000."
+  },
+  {
+   "data": "2026-11-15",
+   "distanciaKm": 10,
+   "duracaoMin": 64,
+   "fc": 179,
+   "nome": "Corrida em esteira",
+   "ritmo": "6'28",
+   "rpe": "6",
+   "tipo": "moderado"
+  },
+  {
+   "data": "2026-11-12",
+   "distanciaKm": 5,
+   "duracaoMin": 24,
+   "fc": 185,
+   "nome": "Fartlek",
+   "ritmo": "4'55",
+   "rpe": "9",
+   "tipo": "fartlek"
+  },
+  {
+   "data": "2026-11-09",
+   "distanciaKm": 3,
+   "duracaoMin": 13,
+   "fc": 154,
+   "nome": "Corrida forte",
+   "nota": "Mais 340 m a 3'11 (RPE 10).",
+   "ritmo": "4'19",
+   "rpe": "8",
+   "tipo": "forte"
+  },
+  {
+   "data": "2026-10-31",
+   "duracaoMin": 37,
+   "nome": "Força",
+   "tipo": "forca"
+  },
+  {
+   "data": "2026-10-28",
+   "duracaoMin": 30,
+   "fc": 133,
+   "nome": "HIIT",
+   "tipo": "forte"
+  },
+  {
+   "data": "2026-10-26",
+   "distanciaKm": 4,
+   "duracaoMin": 21,
+   "fc": 152,
+   "nome": "Tiros",
+   "ritmo": "5'20",
+   "rpe": "8",
+   "tipo": "tiros"
+  },
+  {
+   "data": "2026-10-24",
+   "distanciaKm": 10.03,
+   "duracaoMin": 66,
+   "fc": 169,
+   "nome": "Longão 10 km",
+   "ritmo": "6'34",
+   "tipo": "longao"
+  },
+  {
+   "data": "2026-10-22",
+   "distanciaKm": 4.49,
+   "duracaoMin": 23,
+   "fc": 177,
+   "nome": "Fartlek",
+   "nota": "Fortes a 4'35 e 4'22.",
+   "ritmo": "5'08",
+   "tipo": "fartlek"
+  },
+  {
+   "data": "2026-10-20",
+   "distanciaKm": 5.73,
+   "duracaoMin": 40,
+   "fc": 149,
+   "nome": "Regenerativo",
+   "ritmo": "6'59",
+   "tipo": "regenerativo"
+  },
+  {
+   "data": "2026-10-19",
+   "distanciaKm": 6.66,
+   "duracaoMin": 40,
+   "fc": 170,
+   "nome": "4 × 4 min",
+   "nota": "Fortes a 4'12/km.",
+   "ritmo": "6'01",
+   "rpe": "9 a 10",
+   "tipo": "aula"
+  },
+  {
+   "data": "2026-10-17",
+   "distanciaKm": 10.03,
+   "duracaoMin": 57,
+   "fc": 172,
+   "nome": "Longão 10 km",
+   "nota": "Final acelerado: 5'13 e 4'40.",
+   "ritmo": "5'41",
+   "rpe": "8",
+   "tipo": "longao"
+  },
+  {
+   "data": "2026-10-15",
+   "distanciaKm": 4.46,
+   "duracaoMin": 23,
+   "fc": 179,
+   "nome": "Fartlek",
+   "nota": "Fortes a 4'37 e 4'22.",
+   "ritmo": "5'10",
+   "rpe": "8",
+   "tipo": "fartlek"
+  },
+  {
+   "data": "2026-10-14",
+   "distanciaKm": 5.43,
+   "duracaoMin": 40,
+   "fc": 154,
+   "nome": "Regenerativo",
+   "ritmo": "7'22",
+   "rpe": "1",
+   "tipo": "regenerativo"
+  },
+  {
+   "data": "2026-10-13",
+   "distanciaKm": 6.84,
+   "duracaoMin": 48,
+   "fc": 167,
+   "nome": "3 × 10 min",
+   "nota": "Entrou no lugar dos tiros.",
+   "rpe": "9",
+   "tipo": "aula"
   }
  ]
 }
