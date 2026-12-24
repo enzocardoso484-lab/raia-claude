@@ -928,14 +928,6 @@
     },
     {
      "data": "2026-12-25",
-     "tipo": "folga",
-     "titulo": "Folga",
-     "linhas": [
-      "Natal"
-     ]
-    },
-    {
-     "data": "2026-12-26",
      "tipo": "tiros",
      "titulo": "Tiros de VO2",
      "principal": "6 × 3 min",
@@ -944,7 +936,7 @@
       "2 min de trote entre os tiros",
       "15 min leves antes e 10 depois"
      ],
-     "nota": "Movido de quinta para sábado. Você chega com 2 dias de descanso. Corra antes das 8h. Se estiver muito quente, faça 5 × 3 min, aceitando até 4'35.",
+     "nota": "Movido de quinta para sexta. Corra cedo, antes das 8h, ou à noite depois das 20h. Se dormiu pouco por causa da ceia ou estiver muito quente, faça 5 × 3 min, aceitando até 4'35.",
      "blocos": [
       {
        "min": 3,
@@ -1005,15 +997,22 @@
      "status": "pendente"
     },
     {
+     "data": "2026-12-26",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Recuperação entre os tiros e o longão"
+     ]
+    },
+    {
      "data": "2026-12-27",
      "tipo": "longao",
      "titulo": "Longão",
-     "principal": "70 min",
+     "principal": "80 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)",
-      "Ritmo livre, pode sair mais lento que o normal"
+      "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Encurtado de 80 para 70 min porque vem um dia depois dos tiros. Se a FC passar do teto mesmo trotando devagar, pare em 60 min. Corra cedo e leve água.",
+     "nota": "Leve água. Corra cedo se estiver quente.",
      "status": "pendente"
     }
    ],
