@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-22T15:50:00-03:00",
+   "lidoEm": "2026-12-23T21:20:00-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-22",
-    "nome": "Limiar 4 × 6 min",
-    "tipo": "limiar",
-    "duracaoMin": 49,
-    "distanciaKm": 8.4,
-    "ritmo": "5'56",
-    "fc": 177
+    "data": "2026-12-23",
+    "nome": "Leve",
+    "tipo": "leve",
+    "duracaoMin": 40,
+    "distanciaKm": 6.0,
+    "ritmo": "6'44",
+    "fc": 153
    }
   },
   "trajetoria": {
@@ -247,6 +247,10 @@
    {
     "data": "2026-12-22",
     "horas": 6.33
+   },
+   {
+    "data": "2026-12-23",
+    "horas": 6.1
    }
   ]
  },
@@ -854,8 +858,9 @@
       "FC até 165 (até 160 acima de 27 °C)",
       "De manhã cedo, antes das 8h"
      ],
-     "nota": "Era leve + progressivo. Ficou só leve por causa do limiar pesado no calor.",
-     "status": "pendente"
+     "nota": "RPE 2. Feito à noite, mais fresco.",
+     "status": "feito",
+     "feito": "40 min · 6,0 km · 6'44/km · FC 153"
     },
     {
      "data": "2026-12-24",
@@ -867,7 +872,7 @@
       "2 min de trote entre os tiros",
       "15 min leves antes e 10 depois"
      ],
-     "nota": "Corra antes das 8h (previsão de 36 °C). Se só der mais tarde, faça 5 × 3 min em vez de 6, aceitando até 4'35.",
+     "nota": "Previsão de 38 °C: corra cedo, antes das 8h, ou à noite depois das 20h. Se for no calor, faça 5 × 3 min, aceitando até 4'35.",
      "blocos": [
       {
        "min": 3,
@@ -1348,6 +1353,17 @@
    "rpe": "7",
    "nota": "Ritmo e FC só dos 4 blocos e trotes (32 min). Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
    "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h."
+  },
+  {
+   "data": "2026-12-23",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 40,
+   "distanciaKm": 6.0,
+   "ritmo": "6'44",
+   "fc": 153,
+   "rpe": "2",
+   "analise": "Recuperação certa depois do limiar pesado: FC 153 e esforço 2. Correr à noite fez diferença: contra o leve de segunda, no calor do meio-dia, foram 18 s/km mais rápido com FC 8 batimentos mais baixa."
   }
  ]
 }
