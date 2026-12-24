@@ -1,7 +1,7 @@
 {
  "estado": {
   "atleta": "Enzo",
-  "faseAtual": "Base 1",
+  "faseAtual": "Base 2",
   "fases": [
    {
     "ate": "2026-11-22",
@@ -19,7 +19,7 @@
     "foco": "4 corridas por semana, volume de cerca de 20 para 30 km, 1 limiar por semana e volta dos tiros curtos",
     "nome": "Base 1",
     "periodo": "23/11 a 16/12",
-    "status": "atual"
+    "status": "feito"
    },
    {
     "ate": "2027-01-15",
@@ -28,7 +28,7 @@
     "foco": "5 corridas por semana com 2 treinos fortes: limiar e tiros de VO2 (3 a 4 min, depois 1.000 m). Volume até cerca de 40 km, longão até 80 min",
     "nome": "Base 2",
     "periodo": "Férias, 17/12 a 15/01",
-    "status": "proxima"
+    "status": "atual"
    },
    {
     "ate": "2027-01-31",
@@ -252,9 +252,65 @@
     "data": "2026-12-23",
     "horas": 6.1
    }
-  ]
+  ],
+  "semana1": "2026-11-23"
  },
  "semanas": [
+  {
+   "titulo": "Recuperação",
+   "inicio": "2026-11-23",
+   "fim": "2026-11-29",
+   "fase": "Recuperação",
+   "dias": [
+    {
+     "data": "2026-11-23",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Recuperação do TAF"
+     ]
+    },
+    {
+     "data": "2026-11-24",
+     "tipo": "folga",
+     "titulo": "Folga"
+    },
+    {
+     "data": "2026-11-25",
+     "tipo": "campo",
+     "titulo": "Atividade de campo",
+     "principal": "4h23",
+     "status": "feito",
+     "feito": "11 km · 4h23 · com mochila e equipamento"
+    },
+    {
+     "data": "2026-11-26",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Recuperação do campo"
+     ]
+    },
+    {
+     "data": "2026-11-27",
+     "tipo": "folga",
+     "titulo": "Folga"
+    },
+    {
+     "data": "2026-11-28",
+     "tipo": "folga",
+     "titulo": "Folga"
+    },
+    {
+     "data": "2026-11-29",
+     "tipo": "folga",
+     "titulo": "Folga"
+    }
+   ],
+   "regras": [
+    "Semana de recuperação do TAF e da atividade de campo."
+   ]
+  },
   {
    "dias": [
     {

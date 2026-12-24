@@ -261,6 +261,23 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 .hwh b{font-size:17px;font-weight:800}
 .hwh span{font-size:12.5px;color:var(--muted);text-align:right;font-weight:700}
 .acts{list-style:none;padding:6px}
+.sech{font-size:13px;font-weight:800;color:var(--muted);margin:6px 4px -4px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:10px}
+.duo .sono{flex-direction:column;align-items:flex-start;gap:8px;height:100%}
+.duo .sono .sv{font-size:20px}
+.duo .sv small{display:block;margin:2px 0 0}
+.duo .sbars{height:38px}
+.vcard{margin:0}
+.wgrp .whead{width:100%;display:flex;align-items:center;gap:10px;padding:14px 16px;border:0;background:none;color:inherit;text-align:left;cursor:pointer}
+.wn{flex:1;display:flex;flex-direction:column}
+.wn b{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:17px}
+.wn small{font-size:12.5px;color:var(--muted);font-weight:700}
+.wst{display:flex;flex-direction:column;align-items:flex-end;font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.35}
+.wst span:first-child{color:var(--ink);font-weight:800}
+.open>.whead .chev{transform:rotate(180deg)}
+.wgrp .dbin>div{padding:0 0 10px}
+.frc{margin:2px 16px 6px;padding:8px 12px;border-radius:12px;background:var(--forca-bg);color:var(--forca-ink);font-size:13px;font-weight:600}
+.frc b{margin-right:4px}
 .act.tem{display:block;padding:0}
 .ahead{width:100%;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:2px 12px;padding:10px;border:0;border-radius:16px;background:none;text-align:left;color:inherit;cursor:pointer;align-items:start;transition:transform .35s var(--spring)}
 .ahead:active{transform:scale(.985);transition-duration:.08s}
@@ -464,7 +481,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='2.8';
+const VERSAO='2.9';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -479,6 +496,8 @@ const monday=s=>{const d=parse(s);d.setDate(d.getDate()-((d.getDay()+6)%7));retu
 const domDesde=()=>(S&&S.estado&&S.estado.semanaDomingoDesde)||'9999-12-31';
 const semanaDe=s=>{if(s>=domDesde()){const d=parse(s);d.setDate(d.getDate()-d.getDay());const k=ymd(d);return k<domDesde()?domDesde():k}return monday(s)};
 const fimDe=k=>addDays(semanaDe(addDays(k,7)),-1);
+const numSem=k=>{const s1=S&&S.estado&&S.estado.semana1;if(!s1)return null;return Math.floor(daysBetween(s1,k)/7)+1};
+const nomeSem=k=>{const n=numSem(k);return n==null?'Semana':n>=1?`Semana ${n}`:'Semana do TAF'};
 const DOW=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
 const DOWL=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 const INI=['D','S','T','Q','Q','S','S'];
@@ -497,7 +516,7 @@ const tp=t=>{const x=TIPOS[t]||[t||'Treino','leve'];return {label:x[0],cls:x[1]}
 const isRun=a=>!['forca','campo','folga'].includes(a.tipo);
 const same=(a,b)=>String(a||b||'').toLowerCase().startsWith(String(b||'').toLowerCase());
 const CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-const S={estado:null,semanas:[],ativ:[],wi:null,view:null,abertos:new Set(),abertosAt:new Set(),fechados:new Set(),regras:{},carregando:null,offline:false,err:'',texto:null,tok:0,vistos:new Set(),pronto:false,correu:false,nextKey:null,ultArrasto:0,ultimaBusca:0,trocando:false,avisou:false,aoDados:null,heroN:1,heroP:0};
+const S={estado:null,semanas:[],ativ:[],wi:null,view:null,abertos:new Set(),abertosAt:new Set(),wkAbertas:new Set(),wkFechadas:new Set(),fechados:new Set(),regras:{},carregando:null,offline:false,err:'',texto:null,tok:0,vistos:new Set(),pronto:false,correu:false,nextKey:null,ultArrasto:0,ultimaBusca:0,trocando:false,avisou:false,aoDados:null,heroN:1,heroP:0};
 const ciclo=()=>{const i=S.estado?.inicioCiclo;return i?S.ativ.filter(a=>a.data>=i):S.ativ};
 
 /* ---------- som e vibração ---------- */
@@ -685,7 +704,7 @@ function renderSemana(){
   if(!W.length)return;
   if(S.wi==null||S.wi>=W.length)S.wi=curIdx();
   const w=W[S.wi];
-  $('wktitle').textContent=w.titulo||'Semana';
+  $('wktitle').textContent=S.estado&&S.estado.semana1?nomeSem(w.inicio):(w.titulo||'Semana');
   $('wksub').textContent=faixa(w.inicio,w.fim)+(w.fase?`, fase ${w.fase}`:'');
   $('strip').innerHTML=stripHTML(w);
   const r=resumoSemana(w);$('wsum').innerHTML=r;$('wsum').hidden=!r;
@@ -710,8 +729,8 @@ const cmtHTML=t=>t?`<div class="cmt"><b>Comentário do treinador</b><p>${esc(t)}
 function actHTML(a){
   const t=tp(a.tipo);
   const m=[a.duracaoMin!=null?dur(a.duracaoMin):'',a.distanciaKm!=null?`${km(a.distanciaKm)} km`:'',a.ritmo?`${a.ritmo}/km`:'',a.fc?`FC ${a.fc}`:'',a.rpe?`RPE ${a.rpe}`:''].filter(Boolean);
-  const corpo=`<div class="dc"><p class="nm">${esc(a.nome||t.label)}${same(a.nome,t.label)?'':`<span class="pill ${t.cls}">${esc(t.label)}</span>`}${a.analise?'<i class="tag-cmt" title="Tem comentário"></i>':''}</p><p class="mt">${m.map(x=>`<span>${esc(x)}</span>`).join('')}</p>${a.nota?`<p class="nt">${esc(a.nota)}</p>`:''}</div>`;
-  const extra=cmtHTML(a.analise)+compHTML(a);
+  const corpo=`<div class="dc"><p class="nm">${esc(a.nome||t.label)}${same(a.nome,t.label)?'':`<span class="pill ${t.cls}">${esc(t.label)}</span>`}${a.analise?'<i class="tag-cmt" title="Tem comentário"></i>':''}</p><p class="mt">${m.map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
+  const extra=cmtHTML(a.analise)+compHTML(a)+(a.nota?`<p class="nt" style="margin-top:8px">${esc(a.nota)}</p>`:'');
   if(!extra)return `<li class="act" style="--bar:var(--${t.cls})">${badge(a.data,true)}${corpo}</li>`;
   const k=a.data+'|'+(a.nome||''),ab=S.abertosAt.has(k);
   return `<li class="act tem${ab?' open':''}" data-k="${esc(k)}" style="--bar:var(--${t.cls})"><button class="ahead" type="button" aria-expanded="${ab}">${badge(a.data,true)}${corpo}${CHEV}</button><div class="dbody"><div class="dbin"><div>${extra}</div></div></div></li>`;
@@ -737,7 +756,7 @@ function volumeHTML(lista){
   const vals=ult.map(k=>lista.filter(a=>isRun(a)&&a.data>=k&&a.data<=fimDe(k)).reduce((s,a)=>s+(+a.distanciaKm||0),0));
   const max=Math.max(...vals,1);
   const rot=ult.map((k,i)=>`semana de ${dm(k)}: ${km(vals[i])} km`).join('; ');
-  return `<section class="card pad vcard"><h3>Quilômetros por semana</h3><div class="vol" role="img" aria-label="${esc(rot)}">${ult.map((k,i)=>`<div class="vcol${k===atual?' atual':''}${vals[i]?'':' zero'}" style="--i:${i}"><span class="vval">${km(vals[i])}</span><span class="vbar" style="height:${Math.max(4,Math.round(vals[i]/max*96))}px"></span><span class="vlbl">${esc(dm(k))}</span></div>`).join('')}</div></section>`;
+  return `<div class="vcard" style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)"><h3>Quilômetros por semana</h3><div class="vol" role="img" aria-label="${esc(rot)}">${ult.map((k,i)=>`<div class="vcol${k===atual?' atual':''}${vals[i]?'':' zero'}" style="--i:${i}"><span class="vval">${km(vals[i])}</span><span class="vbar" style="height:${Math.max(4,Math.round(vals[i]/max*96))}px"></span><span class="vlbl">${numSem(k)!=null&&numSem(k)>=1?'S'+numSem(k):esc(dm(k))}</span></div>`).join('')}</div></div>`;
 }
 function renderHist(){
   const box=$('v-historico'),lista=ciclo();
@@ -745,14 +764,18 @@ function renderHist(){
   const runs=lista.filter(isRun),groups=new Map();
   for(const a of lista){const k=semanaDe(a.data);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(a)}
   const desde=S.estado?.inicioCiclo||lista[lista.length-1].data;
-  const kmT=runs.reduce((s,a)=>s+(+a.distanciaKm||0),0),minT=runs.reduce((s,a)=>s+(+a.duracaoMin||0),0);
-  let h=`<section class="card pad stats"><div><b data-n="${runs.length}">${runs.length}</b><span>${runs.length===1?'corrida':'corridas'}</span></div><div><b data-km="${kmT}">${km(kmT)}</b><span>km</span></div><div><b data-min="${minT}">${dur(minT)}</b><span>correndo</span></div><p class="muted">Desde o TAF de ${esc(dm(desde))}</p></section>`;
-  h=seteHTML()+sonoHTML()+h;
-  h+=volumeHTML(lista);
+  const kmT=runs.reduce((s,a)=>s+(+(a.distanciaTotalKm??a.distanciaKm)||0),0),minT=runs.reduce((s,a)=>s+(+(a.duracaoTotalMin??a.duracaoMin)||0),0);
+  let h=`<h3 class="sech">Agora</h3><div class="duo">${seteHTML()}${sonoHTML()}</div>`;
+  h+=`<h3 class="sech">Desde o TAF de ${esc(dm(desde))}</h3><section class="card pad"><div class="stats"><div><b data-n="${runs.length}">${runs.length}</b><span>${runs.length===1?'corrida':'corridas'}</span></div><div><b data-km="${kmT}">${km(kmT)}</b><span>km</span></div><div><b data-min="${minT}">${dur(minT)}</b><span>correndo</span></div></div>${volumeHTML(lista)}</section>`;
+  h+=`<h3 class="sech">Semana a semana</h3>`;
+  const atual=semanaDe(today());
   for(const [k,list] of groups){
-    const r=list.filter(isRun);
+    const r=list.filter(isRun),f=list.filter(a=>!isRun(a)&&a.tipo==='forca'),o=list.filter(a=>!isRun(a)&&a.tipo!=='forca');
     const wk=S.semanas.find(x=>x.inicio===k),P=wk?pctSemana(wk):null;
-    h+=`<section class="card"><header class="hwh"><b>${esc(faixa(k,fimDe(k)))}</b><span>${P?`<span class="hpct">${P.pct}%</span>, `:''}${r.length} ${r.length===1?'corrida':'corridas'}, ${km(r.reduce((s,a)=>s+(+a.distanciaKm||0),0))} km</span></header><ul class="acts">${list.map(actHTML).join('')}</ul></section>`;
+    const kmS=r.reduce((s,a)=>s+(+(a.distanciaTotalKm??a.distanciaKm)||0),0);
+    const ab=S.wkAbertas.has(k)||(!S.wkFechadas.has(k)&&k===atual);
+    const forca=f.length?`<p class="frc"><b>Força</b> ${f.map(a=>`${esc(DOW[parse(a.data).getDay()].toLowerCase())} ${parse(a.data).getDate()}${a.duracaoMin?` (${esc(dur(a.duracaoMin))})`:''}`).join(', ')}</p>`:'';
+    h+=`<section class="card wgrp${ab?' open':''}" data-k="${esc(k)}"><button class="whead" type="button" aria-expanded="${ab}"><span class="wn"><b>${esc(nomeSem(k))}</b><small>${esc(faixa(k,fimDe(k)))}</small></span><span class="wst"><span>${km(kmS)} km</span><span>${r.length} ${r.length===1?'corrida':'corridas'}</span>${P?`<span class="hpct">${P.pct}%</span>`:''}</span>${CHEV}</button><div class="dbody"><div class="dbin"><div><ul class="acts">${[...r,...o].map(actHTML).join('')}</ul>${forca}</div></div></div></section>`;
   }
   box.innerHTML=h;
 }
@@ -896,6 +919,8 @@ $('dias').addEventListener('click',e=>{
   vib(5);
 });
 $('v-historico').addEventListener('click',e=>{
+  const wh=e.target.closest('button.whead');
+  if(wh){const c=wh.closest('.wgrp'),k=c.dataset.k,abre=!c.classList.contains('open');c.classList.toggle('open',abre);wh.setAttribute('aria-expanded',String(abre));if(abre){S.wkAbertas.add(k);S.wkFechadas.delete(k);Som.abre()}else{S.wkAbertas.delete(k);S.wkFechadas.add(k);Som.fecha()}vib(5);return}
   const b=e.target.closest('button.ahead');if(!b)return;
   const li=b.closest('.act'),k=li.dataset.k,abre=!li.classList.contains('open');
   li.classList.toggle('open',abre);b.setAttribute('aria-expanded',String(abre));
