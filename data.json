@@ -1043,7 +1043,33 @@
    "duracaoTotalMin": 48,
    "rpe": "9",
    "nota": "Ritmo e FC só dos 6 tiros. Atividade inteira: 48 min, 8,0 km, 5'56/km, FC 175. Feito às 9h40, com máxima de 35 °C prevista. Parte dos descansos foi caminhando.",
-   "analise": "Primeira vez com 6 tiros, e você fez todos dentro da faixa: 4'11, 4'19, 4'21, 4'17, 4'20 e 4'13, sem nenhum acima de 4'30. A média foi 4'17, igual ao ritmo do seu TAF, e a FC ficou em 186 a 189 em todos, a zona certa de VO2. Ficou 6 s/km mais lento que na semana passada, mas com um tiro a mais, sol forte às 9h40 e descansos caminhando: no calor isso é mais do que esperado. Foram 18 min perto do máximo, contra 15 na semana passada. Caminhar no descanso não estraga o treino, o que conta é o tempo nos tiros. O sol cobrou: esforço 9. Da próxima vez, saia antes das 8h. Próximo passo da progressão: 5 × 4 min."
+   "analise": "Primeira vez com 6 tiros, e você fez todos dentro da faixa: 4'11, 4'19, 4'21, 4'17, 4'20 e 4'13, sem nenhum acima de 4'30. A média foi 4'17, igual ao ritmo do seu TAF, e a FC ficou em 186 a 189 em todos, a zona certa de VO2. Ficou 6 s/km mais lento que na semana passada, mas com um tiro a mais, sol forte às 9h40 e descansos caminhando: no calor isso é mais do que esperado. Foram 18 min perto do máximo, contra 15 na semana passada. Caminhar no descanso não estraga o treino, o que conta é o tempo nos tiros. O sol cobrou: esforço 9. Da próxima vez, saia antes das 8h. Próximo passo da progressão: 5 × 4 min.",
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'11"
+    },
+    {
+     "min": 3,
+     "ritmo": "4'19"
+    },
+    {
+     "min": 3,
+     "ritmo": "4'21"
+    },
+    {
+     "min": 3,
+     "ritmo": "4'17"
+    },
+    {
+     "min": 3,
+     "ritmo": "4'20"
+    },
+    {
+     "min": 3,
+     "ritmo": "4'13"
+    }
+   ]
   },
   {
    "data": "2026-12-23",
@@ -1142,7 +1168,24 @@
    "nota": "Ritmo e FC só da parte comparável: 3 blocos + 2 trotes de 2 min (22 min), igual à atividade do dia 9. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
    "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
    "distanciaTotalKm": 7.2,
-   "duracaoTotalMin": 42
+   "duracaoTotalMin": 42,
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'48",
+     "fc": 176
+    },
+    {
+     "min": 6,
+     "ritmo": "4'44",
+     "fc": 180
+    },
+    {
+     "min": 6,
+     "ritmo": "4'41",
+     "fc": 183
+    }
+   ]
   },
   {
    "data": "2026-12-14",
@@ -1194,7 +1237,24 @@
    "rpe": "7",
    "tipo": "limiar",
    "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes.",
-   "analise": "Primeiro limiar desde o TAF. Os dois primeiros blocos ficaram na faixa (4'41 e 4'40) e o terceiro saiu rápido demais (4'32). Esforço 7 é o certo para limiar. Próximo passo: 4 × 6 min, segurando o último bloco na faixa."
+   "analise": "Primeiro limiar desde o TAF. Os dois primeiros blocos ficaram na faixa (4'41 e 4'40) e o terceiro saiu rápido demais (4'32). Esforço 7 é o certo para limiar. Próximo passo: 4 × 6 min, segurando o último bloco na faixa.",
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'41",
+     "fc": 183
+    },
+    {
+     "min": 6,
+     "ritmo": "4'40",
+     "fc": 194
+    },
+    {
+     "min": 6,
+     "ritmo": "4'32",
+     "fc": 199
+    }
+   ]
   },
   {
    "data": "2026-12-09",

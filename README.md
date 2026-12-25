@@ -13,6 +13,8 @@ App de treinos de corrida rumo aos 3.000 m no Cooper de 12 minutos. Instala no A
 ## Como publicar
 
 - Dados novos: editar só `data.json`, commit e push. O app busca os dados toda vez que abre e no botão "Buscar dados novos".
+- Pace de cada tiro: em treinos de tiros e de limiar, preencher `tiros` na atividade, na ordem em que foram feitos: `"tiros": [{"min": 3, "ritmo": "4'11", "fc": 186}]` (`fc` é opcional). O app monta a lista e a média.
+- Botão "Tirar dúvida": abre a página RAIA Dúvidas no claude.ai, que usa uma cópia do `data.json`. Atualizar essa cópia junto com os dados.
 - Versão nova do app: mudar `index.html`, subir `VERSAO` no script e o mesmo número em `versao.json`. Se mudar ícones ou o manifest, subir também `V` em `sw.js`.
 
 Publicado com GitHub Pages a partir da branch `main`, pasta raiz.
