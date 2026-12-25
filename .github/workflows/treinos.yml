@@ -1,0 +1,36 @@
+name: Buscar treinos
+
+on:
+  schedule:
+    # A cada 2 horas, das 6h17 às 23h17 (Brasília). O GitHub pode atrasar um pouco.
+    - cron: '17 9-23/2 * * *'
+    - cron: '17 0,2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [robo/**, .github/workflows/treinos.yml]
+
+permissions:
+  contents: write
+
+concurrency: buscar-treinos
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Ler o intervals.icu
+        env:
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+        run: python3 robo/buscar_treinos.py
+      - name: Salvar treinos.json
+        run: |
+          git add -A treinos.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Treinos novos do intervals.icu'
+          git pull --rebase origin main
+          git push origin HEAD:main
