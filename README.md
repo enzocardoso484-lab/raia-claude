@@ -16,3 +16,11 @@ App de treinos de corrida rumo aos 3.000 m no Cooper de 12 minutos. Instala no A
 - Versão nova do app: mudar `index.html`, subir `VERSAO` no script e o mesmo número em `versao.json`. Se mudar ícones ou o manifest, subir também `V` em `sw.js`.
 
 Publicado com GitHub Pages a partir da branch `main`, pasta raiz.
+
+## Treinos sem o PC
+
+O workflow "Buscar treinos" (`.github/workflows/treinos.yml`) roda a cada 2 horas, lê o intervals.icu e grava `treinos.json`, com o pace e a FC de cada volta e de cada tiro. Ele não mexe no `data.json`: o Claude lê o `treinos.json` e escreve a análise lá.
+
+- A chave da API fica só no segredo `INTERVALS_API_KEY` do repositório. Se trocar a chave no intervals.icu, atualizar o segredo.
+- `tiros` junta as voltas seguidas mais rápidas que 5'15/km. As voltas originais ficam em `voltas`, para conferir.
+- Sem mapa nem localização, porque o repositório é público.
