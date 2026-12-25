@@ -1094,7 +1094,29 @@
    "duracaoTotalMin": 49,
    "rpe": "7",
    "nota": "Ritmo e FC só dos 4 blocos e trotes (32 min). Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
-   "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h."
+   "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h.",
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'56",
+     "fc": 182
+    },
+    {
+     "min": 6,
+     "ritmo": "4'55",
+     "fc": 187
+    },
+    {
+     "min": 6,
+     "ritmo": "4'59",
+     "fc": 190
+    },
+    {
+     "min": 6,
+     "ritmo": "4'56",
+     "fc": 192
+    }
+   ]
   },
   {
    "data": "2026-12-21",
@@ -1143,7 +1165,34 @@
    "duracaoTotalMin": 50,
    "rpe": "8",
    "nota": "Ritmo e FC só dos 5 tiros. Atividade inteira: 50 min, 8,3 km, 5'59/km, FC 168.",
-   "analise": "Primeiro treino de VO2 desde o TAF, e muito bem feito. Os 5 tiros saíram entre 4'07 e 4'13, todos no lado rápido da faixa e sem cair no fim: o último foi o mais rápido. A FC subiu de 177 para 189 ao longo dos tiros, cerca de 94% da máxima, a zona certa para VO2. Para comparar: 4'11 de média é mais rápido que o seu ritmo no TAF (4'17), em tiros de 3 min. Esforço 8 é o esperado. Próximo: 6 × 3 min na mesma faixa."
+   "analise": "Primeiro treino de VO2 desde o TAF, e muito bem feito. Os 5 tiros saíram entre 4'07 e 4'13, todos no lado rápido da faixa e sem cair no fim: o último foi o mais rápido. A FC subiu de 177 para 189 ao longo dos tiros, cerca de 94% da máxima, a zona certa para VO2. Para comparar: 4'11 de média é mais rápido que o seu ritmo no TAF (4'17), em tiros de 3 min. Esforço 8 é o esperado. Próximo: 6 × 3 min na mesma faixa.",
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 177
+    },
+    {
+     "min": 3,
+     "ritmo": "4'12",
+     "fc": 184
+    },
+    {
+     "min": 3,
+     "ritmo": "4'12",
+     "fc": 185
+    },
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 187
+    },
+    {
+     "min": 3,
+     "ritmo": "4'07",
+     "fc": 189
+    }
+   ]
   },
   {
    "data": "2026-12-17",
@@ -1219,7 +1268,39 @@
    "fc": 165,
    "rpe": "3",
    "nota": "Ritmo médio inclui os tiros.",
-   "analise": "Tiros de 1 min feitos com esforço 3: as pernas aceitaram bem a volta da velocidade. A FC média de 165 está mais alta porque inclui os tiros, não preocupa."
+   "analise": "Tiros de 1 min feitos com esforço 3: as pernas aceitaram bem a volta da velocidade. A FC média de 165 está mais alta porque inclui os tiros, não preocupa.",
+   "tiros": [
+    {
+     "min": 1,
+     "ritmo": "4'00",
+     "fc": 175
+    },
+    {
+     "min": 1,
+     "ritmo": "3'49",
+     "fc": 180
+    },
+    {
+     "min": 1,
+     "ritmo": "4'02",
+     "fc": 181
+    },
+    {
+     "min": 1,
+     "ritmo": "3'59",
+     "fc": 186
+    },
+    {
+     "min": 1,
+     "ritmo": "3'55",
+     "fc": 185
+    },
+    {
+     "min": 1,
+     "ritmo": "3'59",
+     "fc": 188
+    }
+   ]
   },
   {
    "data": "2026-12-10",
