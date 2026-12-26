@@ -78,13 +78,13 @@
   "ritmos": [
    {
     "cls": "leve",
-    "controle": "FC até 165 (160 no calor)",
+    "controle": "FC até 165",
     "ritmo": "6'10 a 6'35",
     "tipo": "Leve"
    },
    {
     "cls": "leve",
-    "controle": "FC até 165 (160 no calor)",
+    "controle": "FC até 165",
     "ritmo": "6'15 a 6'45",
     "tipo": "Longão"
    },
@@ -119,7 +119,7 @@
     "tipo": "Meta de maio"
    }
   ],
-  "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
+  "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
    "lidoEm": "2026-12-26T10:05:45-03:00",
@@ -612,7 +612,7 @@
      "titulo": "Longão",
      "principal": "65 a 70 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "nota": "RPE 2. Dia quente (máxima de 31 °C): FC mais alta no mesmo ritmo.",
      "status": "feito",
@@ -623,7 +623,7 @@
    "fim": "2026-12-13",
    "inicio": "2026-12-07",
    "regras": [
-    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Leves e longão pela FC: até 165. Limiar e tiros pelo ritmo.",
     "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min."
@@ -636,7 +636,7 @@
    "fim": "2026-12-20",
    "fase": "Base 1",
    "regras": [
-    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Leves e longão pela FC: até 165. Limiar e tiros pelo ritmo.",
     "Aula de EF forte entra no lugar de um treino forte da semana, nunca soma.",
     "Tiros: se não segurar 4'30, encerre a série ali.",
     "Dor que muda a passada: pare e avise.",
@@ -751,7 +751,7 @@
      "titulo": "Leve",
      "principal": "45 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "nota": "RPE 2.",
      "status": "feito",
@@ -824,7 +824,7 @@
      "titulo": "Longão",
      "principal": "75 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "nota": "RPE 2. Dia seguinte aos tiros.",
      "status": "feito",
@@ -852,7 +852,7 @@
      "titulo": "Leve",
      "principal": "45 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "status": "feito",
      "feito": "45 min · 6,4 km · 7'02/km · FC 161",
@@ -915,7 +915,7 @@
      "titulo": "Leve",
      "principal": "40 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)",
+      "FC até 165",
       "De manhã cedo, antes das 8h"
      ],
      "nota": "RPE 2. Feito à noite, mais fresco.",
@@ -1008,7 +1008,7 @@
      "titulo": "Longão",
      "principal": "80 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "nota": "RPE 3. Saída às 8h37. FC subiu de 149 no primeiro km para 170 no final, com o ritmo estável.",
      "status": "feito",
@@ -1024,7 +1024,7 @@
     }
    ],
    "regras": [
-    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Leves e longão pela FC: até 165. Limiar e tiros pelo ritmo.",
     "Tiros: se não segurar 4'30, encerre a série ali.",
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
@@ -1079,7 +1079,7 @@
      "titulo": "Leve",
      "principal": "35 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "status": "pendente",
      "nota": "Semana mais leve: o volume cai para cerca de 36 km depois de duas semanas perto de 40."
@@ -1140,7 +1140,7 @@
      "titulo": "Leve",
      "principal": "35 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "status": "pendente"
     },
@@ -1218,7 +1218,7 @@
      "titulo": "Longão",
      "principal": "65 min",
      "linhas": [
-      "FC até 165 (até 160 acima de 27 °C)"
+      "FC até 165"
      ],
      "nota": "Antes das 8h e com água. Mais curto de propósito, para fechar a semana leve.",
      "status": "pendente"
@@ -1233,7 +1233,8 @@
     }
    ],
    "regras": [
-    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Leves e longão pela FC: até 165, em qualquer temperatura. Limiar e tiros pelo ritmo.",
+    "No calor, confira pelo esforço: até 4 de 10, conseguindo falar frases. Alguns batimentos acima de 165 no trecho final são aceitáveis.",
     "Tiros: se não segurar 4'30, encerre a série ali.",
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
@@ -1251,7 +1252,7 @@
    "ritmo": "6'53",
    "fc": 163,
    "rpe": "3",
-   "analise": "Maior corrida do ciclo: 12 km em 83 min, com esforço 3. O ritmo ficou estável do começo ao fim, mas a FC foi subindo: 149 no primeiro km, perto de 160 a 163 no meio e 170 no final, com pico de 176. Subir assim com o mesmo ritmo é típico de corrida longa, e calor e cansaço dos tiros de quinta podem ter somado. A média coube no teto de 165, mas passou do teto de 160 que vale acima de 27 °C. Contra o longão do dia 13, também no calor e com a mesma FC média de 163, foram 2 km a mais e 4 s/km mais rápido: bom sinal de resistência. No próximo, saia mais cedo e, quando a FC passar do teto, diminua ou caminhe 1 min."
+   "analise": "Maior corrida do ciclo: 12 km em 83 min, com esforço 3. O ritmo ficou estável do começo ao fim, mas a FC foi subindo: 149 no primeiro km, perto de 160 a 163 no meio e 170 no final, com pico de 176. Subir assim com o mesmo ritmo é típico de corrida longa, e calor e cansaço dos tiros de quinta podem ter somado. A média ficou dentro do teto de 165, e passar alguns batimentos no trecho final é aceitável com esforço baixo. Contra o longão do dia 13, também no calor e com a mesma FC média de 163, foram 2 km a mais e 4 s/km mais rápido: bom sinal de resistência. No próximo, saia mais cedo para pegar menos calor."
   },
   {
    "data": "2026-12-25",
@@ -1362,7 +1363,7 @@
    "ritmo": "7'02",
    "fc": 161,
    "rpe": "2",
-   "analise": "Leve certo para um dia de 31 °C: o ritmo caiu para 7'02 porque a FC (161) ficou no teto de calor (160), que é o que manda nos leves. O mais lento não é perda de forma: no calor o coração bate mais para resfriar o corpo. Esforço 2 e a melhor noite de sono em semanas (7h39)."
+   "analise": "Leve certo para um dia de 31 °C: o ritmo caiu para 7'02 para a FC (161) ficar dentro do teto de 165, que é o que manda nos leves. O mais lento não é perda de forma: no calor o coração bate mais para resfriar o corpo. Esforço 2 e a melhor noite de sono em semanas (7h39)."
   },
   {
    "data": "2026-12-21",
