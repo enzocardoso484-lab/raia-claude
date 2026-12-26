@@ -24,6 +24,7 @@ BRASILIA = timezone(timedelta(hours=-3))
 
 RITMO_FORTE = 315  # s/km (5'15): mais rápido que isso conta como tiro ou bloco
 DURACAO_MINIMA = 30  # s: descarta arrancadas curtas
+FRAGMENTO = 5  # s: restos de volta que o relógio cria não separam um bloco
 
 CAMPOS = ("id,name,type,start_date_local,distance,moving_time,elapsed_time,"
           "average_heartrate,max_heartrate,icu_rpe")
@@ -75,6 +76,8 @@ def achar_tiros(voltas):
     grupos, atual = [], []
     for v in voltas:
         s, m = segundos_de(v), v.get("distance") or 0
+        if s < FRAGMENTO:
+            continue
         if m and s * 1000 / m <= RITMO_FORTE:
             atual.append(v)
         elif atual:
