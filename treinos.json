@@ -1,0 +1,1975 @@
+{
+ "lidoEm": "2026-12-25T21:05:19-03:00",
+ "atividades": [
+  {
+   "id": "i227300762",
+   "data": "2026-12-24",
+   "hora": "09:40",
+   "nome": "Treino VO2",
+   "tipo": "Run",
+   "duracaoSeg": 2851,
+   "distanciaKm": 8.01,
+   "ritmo": "5'56",
+   "fc": 175,
+   "fcMax": 199,
+   "rpe": 9,
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'11",
+     "fc": 182
+    },
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 186
+    },
+    {
+     "min": 3,
+     "ritmo": "4'20",
+     "fc": 187
+    },
+    {
+     "min": 3,
+     "ritmo": "4'17",
+     "fc": 189
+    },
+    {
+     "min": 3,
+     "ritmo": "4'21",
+     "fc": 189
+    },
+    {
+     "min": 3,
+     "ritmo": "4'19",
+     "fc": 187
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 443,
+     "metros": 1003,
+     "ritmo": "7'22",
+     "fc": 151,
+     "fcMax": 161
+    },
+    {
+     "seg": 158,
+     "metros": 353,
+     "ritmo": "7'27",
+     "fc": 158,
+     "fcMax": 162
+    },
+    {
+     "seg": 181,
+     "metros": 722,
+     "ritmo": "4'11",
+     "fc": 182,
+     "fcMax": 190
+    },
+    {
+     "seg": 119,
+     "metros": 262,
+     "ritmo": "7'34",
+     "fc": 175,
+     "fcMax": 190
+    },
+    {
+     "seg": 180,
+     "metros": 711,
+     "ritmo": "4'13",
+     "fc": 186,
+     "fcMax": 194
+    },
+    {
+     "seg": 120,
+     "metros": 261,
+     "ritmo": "7'40",
+     "fc": 178,
+     "fcMax": 192
+    },
+    {
+     "seg": 180,
+     "metros": 693,
+     "ritmo": "4'20",
+     "fc": 187,
+     "fcMax": 192
+    },
+    {
+     "seg": 120,
+     "metros": 205,
+     "ritmo": "9'46",
+     "fc": 172,
+     "fcMax": 192
+    },
+    {
+     "seg": 180,
+     "metros": 700,
+     "ritmo": "4'17",
+     "fc": 189,
+     "fcMax": 196
+    },
+    {
+     "seg": 120,
+     "metros": 183,
+     "ritmo": "10'56",
+     "fc": 176,
+     "fcMax": 197
+    },
+    {
+     "seg": 180,
+     "metros": 688,
+     "ritmo": "4'21",
+     "fc": 189,
+     "fcMax": 194
+    },
+    {
+     "seg": 120,
+     "metros": 171,
+     "ritmo": "11'41",
+     "fc": 176,
+     "fcMax": 196
+    },
+    {
+     "seg": 180,
+     "metros": 695,
+     "ritmo": "4'19",
+     "fc": 187,
+     "fcMax": 196
+    },
+    {
+     "seg": 501,
+     "metros": 996,
+     "ritmo": "8'23",
+     "fc": 170,
+     "fcMax": 199
+    },
+    {
+     "seg": 99,
+     "metros": 254,
+     "ritmo": "6'30",
+     "fc": 176,
+     "fcMax": 180
+    },
+    {
+     "seg": 43,
+     "metros": 110,
+     "ritmo": "6'31",
+     "fc": 181,
+     "fcMax": 182
+    }
+   ]
+  },
+  {
+   "id": "i227057316",
+   "data": "2026-12-23",
+   "hora": "20:20",
+   "nome": "Rodagem 40min",
+   "tipo": "Run",
+   "duracaoSeg": 2427,
+   "distanciaKm": 6.01,
+   "ritmo": "6'44",
+   "fc": 153,
+   "fcMax": 162,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 407,
+     "metros": 1001,
+     "ritmo": "6'47",
+     "fc": 145,
+     "fcMax": 155
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "5'04",
+     "fc": 153,
+     "fcMax": 153
+    },
+    {
+     "seg": 405,
+     "metros": 1000,
+     "ritmo": "6'45",
+     "fc": 153,
+     "fcMax": 161
+    },
+    {
+     "seg": 419,
+     "metros": 998,
+     "ritmo": "7'00",
+     "fc": 153,
+     "fcMax": 158
+    },
+    {
+     "seg": 402,
+     "metros": 1001,
+     "ritmo": "6'42",
+     "fc": 154,
+     "fcMax": 159
+    },
+    {
+     "seg": 401,
+     "metros": 1000,
+     "ritmo": "6'41",
+     "fc": 156,
+     "fcMax": 161
+    },
+    {
+     "seg": 394,
+     "metros": 1002,
+     "ritmo": "6'33",
+     "fc": 157,
+     "fcMax": 162
+    },
+    {
+     "seg": 2,
+     "metros": 3,
+     "ritmo": "12'26",
+     "fc": 157,
+     "fcMax": 157
+    }
+   ]
+  },
+  {
+   "id": "i226420663",
+   "data": "2026-12-22",
+   "hora": "11:47",
+   "nome": "Limiar 4x 6min",
+   "tipo": "Run",
+   "duracaoSeg": 2997,
+   "distanciaKm": 8.41,
+   "ritmo": "5'56",
+   "fc": 177,
+   "fcMax": 198,
+   "rpe": 7,
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'56",
+     "fc": 182
+    },
+    {
+     "min": 6,
+     "ritmo": "4'55",
+     "fc": 187
+    },
+    {
+     "min": 6,
+     "ritmo": "4'59",
+     "fc": 190
+    },
+    {
+     "min": 6,
+     "ritmo": "4'56",
+     "fc": 192
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 423,
+     "metros": 1003,
+     "ritmo": "7'02",
+     "fc": 148,
+     "fcMax": 162
+    },
+    {
+     "seg": 178,
+     "metros": 443,
+     "ritmo": "6'42",
+     "fc": 162,
+     "fcMax": 165
+    },
+    {
+     "seg": 297,
+     "metros": 1004,
+     "ritmo": "4'56",
+     "fc": 181,
+     "fcMax": 187
+    },
+    {
+     "seg": 63,
+     "metros": 213,
+     "ritmo": "4'56",
+     "fc": 186,
+     "fcMax": 187
+    },
+    {
+     "seg": 121,
+     "metros": 277,
+     "ritmo": "7'17",
+     "fc": 175,
+     "fcMax": 189
+    },
+    {
+     "seg": 292,
+     "metros": 994,
+     "ritmo": "4'54",
+     "fc": 186,
+     "fcMax": 191
+    },
+    {
+     "seg": 67,
+     "metros": 222,
+     "ritmo": "5'02",
+     "fc": 191,
+     "fcMax": 192
+    },
+    {
+     "seg": 121,
+     "metros": 217,
+     "ritmo": "9'18",
+     "fc": 173,
+     "fcMax": 192
+    },
+    {
+     "seg": 297,
+     "metros": 995,
+     "ritmo": "4'59",
+     "fc": 189,
+     "fcMax": 196
+    },
+    {
+     "seg": 62,
+     "metros": 207,
+     "ritmo": "4'59",
+     "fc": 196,
+     "fcMax": 197
+    },
+    {
+     "seg": 121,
+     "metros": 216,
+     "ritmo": "9'21",
+     "fc": 177,
+     "fcMax": 197
+    },
+    {
+     "seg": 295,
+     "metros": 993,
+     "ritmo": "4'57",
+     "fc": 191,
+     "fcMax": 197
+    },
+    {
+     "seg": 64,
+     "metros": 222,
+     "ritmo": "4'49",
+     "fc": 197,
+     "fcMax": 198
+    },
+    {
+     "seg": 445,
+     "metros": 1001,
+     "ritmo": "7'25",
+     "fc": 177,
+     "fcMax": 198
+    },
+    {
+     "seg": 155,
+     "metros": 400,
+     "ritmo": "6'28",
+     "fc": 176,
+     "fcMax": 179
+    },
+    {
+     "seg": 3,
+     "metros": 5,
+     "ritmo": "10'34",
+     "fc": 179,
+     "fcMax": 180
+    }
+   ]
+  },
+  {
+   "id": "i226096505",
+   "data": "2026-12-21",
+   "hora": "18:07",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 3836,
+   "fc": 87,
+   "fcMax": 124
+  },
+  {
+   "id": "i225893369",
+   "data": "2026-12-21",
+   "hora": "11:18",
+   "nome": "Rodagem 45min",
+   "tipo": "Run",
+   "duracaoSeg": 2701,
+   "distanciaKm": 6.41,
+   "ritmo": "7'02",
+   "fc": 161,
+   "fcMax": 172,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 408,
+     "metros": 1002,
+     "ritmo": "6'47",
+     "fc": 149,
+     "fcMax": 161
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "6'02",
+     "fc": 159,
+     "fcMax": 159
+    },
+    {
+     "seg": 411,
+     "metros": 1001,
+     "ritmo": "6'51",
+     "fc": 159,
+     "fcMax": 163
+    },
+    {
+     "seg": 421,
+     "metros": 999,
+     "ritmo": "7'02",
+     "fc": 160,
+     "fcMax": 168
+    },
+    {
+     "seg": 423,
+     "metros": 1001,
+     "ritmo": "7'03",
+     "fc": 161,
+     "fcMax": 169
+    },
+    {
+     "seg": 430,
+     "metros": 999,
+     "ritmo": "7'10",
+     "fc": 163,
+     "fcMax": 169
+    },
+    {
+     "seg": 436,
+     "metros": 1002,
+     "ritmo": "7'15",
+     "fc": 166,
+     "fcMax": 172
+    },
+    {
+     "seg": 177,
+     "metros": 399,
+     "ritmo": "7'23",
+     "fc": 167,
+     "fcMax": 171
+    }
+   ]
+  },
+  {
+   "id": "i225621043",
+   "data": "2026-12-20",
+   "hora": "19:13",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 4597,
+   "fc": 90,
+   "fcMax": 124
+  },
+  {
+   "id": "i225102741",
+   "data": "2026-12-19",
+   "hora": "18:51",
+   "nome": "Corrida",
+   "tipo": "Run",
+   "duracaoSeg": 4187,
+   "distanciaKm": 10.7,
+   "ritmo": "6'31",
+   "fc": 157,
+   "fcMax": 167,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 403,
+     "metros": 1003,
+     "ritmo": "6'42",
+     "fc": 145,
+     "fcMax": 159
+    },
+    {
+     "seg": 404,
+     "metros": 1001,
+     "ritmo": "6'44",
+     "fc": 154,
+     "fcMax": 159
+    },
+    {
+     "seg": 401,
+     "metros": 1001,
+     "ritmo": "6'41",
+     "fc": 156,
+     "fcMax": 160
+    },
+    {
+     "seg": 393,
+     "metros": 1004,
+     "ritmo": "6'32",
+     "fc": 157,
+     "fcMax": 161
+    },
+    {
+     "seg": 384,
+     "metros": 996,
+     "ritmo": "6'26",
+     "fc": 158,
+     "fcMax": 165
+    },
+    {
+     "seg": 393,
+     "metros": 1002,
+     "ritmo": "6'32",
+     "fc": 157,
+     "fcMax": 165
+    },
+    {
+     "seg": 389,
+     "metros": 998,
+     "ritmo": "6'30",
+     "fc": 158,
+     "fcMax": 162
+    },
+    {
+     "seg": 396,
+     "metros": 1002,
+     "ritmo": "6'35",
+     "fc": 155,
+     "fcMax": 159
+    },
+    {
+     "seg": 399,
+     "metros": 999,
+     "ritmo": "6'39",
+     "fc": 160,
+     "fcMax": 166
+    },
+    {
+     "seg": 382,
+     "metros": 1000,
+     "ritmo": "6'22",
+     "fc": 161,
+     "fcMax": 167
+    },
+    {
+     "seg": 263,
+     "metros": 695,
+     "ritmo": "6'18",
+     "fc": 163,
+     "fcMax": 166
+    }
+   ]
+  },
+  {
+   "id": "i224634791",
+   "data": "2026-12-18",
+   "hora": "17:38",
+   "nome": "Treino VO2",
+   "tipo": "Run",
+   "duracaoSeg": 3000,
+   "distanciaKm": 8.35,
+   "ritmo": "5'59",
+   "fc": 168,
+   "fcMax": 198,
+   "rpe": 8,
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 177
+    },
+    {
+     "min": 3,
+     "ritmo": "4'12",
+     "fc": 184
+    },
+    {
+     "min": 3,
+     "ritmo": "4'12",
+     "fc": 185
+    },
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 187
+    },
+    {
+     "min": 3,
+     "ritmo": "4'07",
+     "fc": 189
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 400,
+     "metros": 1005,
+     "ritmo": "6'38",
+     "fc": 142,
+     "fcMax": 153
+    },
+    {
+     "seg": 416,
+     "metros": 1000,
+     "ritmo": "6'56",
+     "fc": 150,
+     "fcMax": 155
+    },
+    {
+     "seg": 85,
+     "metros": 196,
+     "ritmo": "7'15",
+     "fc": 152,
+     "fcMax": 155
+    },
+    {
+     "seg": 180,
+     "metros": 712,
+     "ritmo": "4'13",
+     "fc": 177,
+     "fcMax": 191
+    },
+    {
+     "seg": 119,
+     "metros": 248,
+     "ritmo": "8'00",
+     "fc": 174,
+     "fcMax": 191
+    },
+    {
+     "seg": 180,
+     "metros": 714,
+     "ritmo": "4'12",
+     "fc": 184,
+     "fcMax": 190
+    },
+    {
+     "seg": 120,
+     "metros": 210,
+     "ritmo": "9'32",
+     "fc": 169,
+     "fcMax": 192
+    },
+    {
+     "seg": 180,
+     "metros": 713,
+     "ritmo": "4'12",
+     "fc": 185,
+     "fcMax": 194
+    },
+    {
+     "seg": 120,
+     "metros": 237,
+     "ritmo": "8'26",
+     "fc": 177,
+     "fcMax": 194
+    },
+    {
+     "seg": 180,
+     "metros": 712,
+     "ritmo": "4'13",
+     "fc": 187,
+     "fcMax": 196
+    },
+    {
+     "seg": 120,
+     "metros": 225,
+     "ritmo": "8'52",
+     "fc": 180,
+     "fcMax": 196
+    },
+    {
+     "seg": 180,
+     "metros": 730,
+     "ritmo": "4'07",
+     "fc": 189,
+     "fcMax": 198
+    },
+    {
+     "seg": 443,
+     "metros": 993,
+     "ritmo": "7'26",
+     "fc": 170,
+     "fcMax": 198
+    },
+    {
+     "seg": 1,
+     "metros": 2,
+     "ritmo": "7'43",
+     "fc": 169,
+     "fcMax": 169
+    },
+    {
+     "seg": 157,
+     "metros": 356,
+     "ritmo": "7'21",
+     "fc": 168,
+     "fcMax": 173
+    },
+    {
+     "seg": 121,
+     "metros": 296,
+     "ritmo": "6'49",
+     "fc": 168,
+     "fcMax": 171
+    }
+   ]
+  },
+  {
+   "id": "i224190732",
+   "data": "2026-12-17",
+   "hora": "16:54",
+   "nome": "Regenerativo 45min",
+   "tipo": "Run",
+   "duracaoSeg": 2705,
+   "distanciaKm": 6.66,
+   "ritmo": "6'46",
+   "fc": 155,
+   "fcMax": 165,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 400,
+     "metros": 1006,
+     "ritmo": "6'38",
+     "fc": 146,
+     "fcMax": 158
+    },
+    {
+     "seg": 414,
+     "metros": 1003,
+     "ritmo": "6'53",
+     "fc": 152,
+     "fcMax": 155
+    },
+    {
+     "seg": 408,
+     "metros": 997,
+     "ritmo": "6'49",
+     "fc": 154,
+     "fcMax": 162
+    },
+    {
+     "seg": 408,
+     "metros": 999,
+     "ritmo": "6'48",
+     "fc": 155,
+     "fcMax": 160
+    },
+    {
+     "seg": 411,
+     "metros": 999,
+     "ritmo": "6'51",
+     "fc": 155,
+     "fcMax": 160
+    },
+    {
+     "seg": 402,
+     "metros": 1001,
+     "ritmo": "6'42",
+     "fc": 158,
+     "fcMax": 161
+    },
+    {
+     "seg": 258,
+     "metros": 639,
+     "ritmo": "6'43",
+     "fc": 161,
+     "fcMax": 165
+    },
+    {
+     "seg": 7,
+     "metros": 16,
+     "ritmo": "7'28",
+     "fc": 162,
+     "fcMax": 163
+    }
+   ]
+  },
+  {
+   "id": "i223698945",
+   "data": "2026-12-16",
+   "hora": "17:52",
+   "nome": "Limiar",
+   "tipo": "Run",
+   "duracaoSeg": 2518,
+   "distanciaKm": 7.23,
+   "ritmo": "5'48",
+   "fc": 166,
+   "fcMax": 190,
+   "rpe": 4,
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'48",
+     "fc": 176
+    },
+    {
+     "min": 6,
+     "ritmo": "4'43",
+     "fc": 180
+    },
+    {
+     "min": 6,
+     "ritmo": "4'41",
+     "fc": 183
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 427,
+     "metros": 1005,
+     "ritmo": "7'05",
+     "fc": 140,
+     "fcMax": 153
+    },
+    {
+     "seg": 174,
+     "metros": 396,
+     "ritmo": "7'19",
+     "fc": 142,
+     "fcMax": 149
+    },
+    {
+     "seg": 285,
+     "metros": 999,
+     "ritmo": "4'45",
+     "fc": 174,
+     "fcMax": 183
+    },
+    {
+     "seg": 75,
+     "metros": 251,
+     "ritmo": "4'59",
+     "fc": 182,
+     "fcMax": 186
+    },
+    {
+     "seg": 120,
+     "metros": 263,
+     "ritmo": "7'37",
+     "fc": 165,
+     "fcMax": 184
+    },
+    {
+     "seg": 280,
+     "metros": 991,
+     "ritmo": "4'43",
+     "fc": 179,
+     "fcMax": 185
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "5'00",
+     "fc": 185,
+     "fcMax": 185
+    },
+    {
+     "seg": 79,
+     "metros": 276,
+     "ritmo": "4'46",
+     "fc": 184,
+     "fcMax": 186
+    },
+    {
+     "seg": 120,
+     "metros": 281,
+     "ritmo": "7'07",
+     "fc": 171,
+     "fcMax": 183
+    },
+    {
+     "seg": 279,
+     "metros": 993,
+     "ritmo": "4'41",
+     "fc": 182,
+     "fcMax": 189
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "5'57",
+     "fc": 188,
+     "fcMax": 188
+    },
+    {
+     "seg": 80,
+     "metros": 283,
+     "ritmo": "4'42",
+     "fc": 188,
+     "fcMax": 190
+    },
+    {
+     "seg": 406,
+     "metros": 996,
+     "ritmo": "6'48",
+     "fc": 166,
+     "fcMax": 190
+    },
+    {
+     "seg": 194,
+     "metros": 476,
+     "ritmo": "6'48",
+     "fc": 162,
+     "fcMax": 166
+    },
+    {
+     "seg": 7,
+     "metros": 15,
+     "ritmo": "7'39",
+     "fc": 160,
+     "fcMax": 161
+    }
+   ]
+  },
+  {
+   "id": "i222793844",
+   "data": "2026-12-14",
+   "hora": "18:41",
+   "nome": "Progressivo 40min",
+   "tipo": "Run",
+   "duracaoSeg": 2401,
+   "distanciaKm": 6.12,
+   "ritmo": "6'32",
+   "fc": 158,
+   "fcMax": 182,
+   "rpe": 3,
+   "voltas": [
+    {
+     "seg": 412,
+     "metros": 1002,
+     "ritmo": "6'51",
+     "fc": 146,
+     "fcMax": 157
+    },
+    {
+     "seg": 1,
+     "metros": 2,
+     "ritmo": "8'28",
+     "fc": 154,
+     "fcMax": 154
+    },
+    {
+     "seg": 413,
+     "metros": 1002,
+     "ritmo": "6'52",
+     "fc": 155,
+     "fcMax": 158
+    },
+    {
+     "seg": 399,
+     "metros": 999,
+     "ritmo": "6'39",
+     "fc": 155,
+     "fcMax": 161
+    },
+    {
+     "seg": 406,
+     "metros": 1002,
+     "ritmo": "6'45",
+     "fc": 157,
+     "fcMax": 164
+    },
+    {
+     "seg": 291,
+     "metros": 710,
+     "ritmo": "6'50",
+     "fc": 156,
+     "fcMax": 161
+    },
+    {
+     "seg": 120,
+     "metros": 320,
+     "ritmo": "6'14",
+     "fc": 165,
+     "fcMax": 173
+    },
+    {
+     "seg": 119,
+     "metros": 341,
+     "ritmo": "5'49",
+     "fc": 170,
+     "fcMax": 174
+    },
+    {
+     "seg": 120,
+     "metros": 362,
+     "ritmo": "5'31",
+     "fc": 177,
+     "fcMax": 180
+    },
+    {
+     "seg": 120,
+     "metros": 378,
+     "ritmo": "5'17",
+     "fc": 180,
+     "fcMax": 182
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "5'16",
+     "fc": 180,
+     "fcMax": 180
+    },
+    {
+     "seg": 1,
+     "metros": 0,
+     "fc": 181,
+     "fcMax": 181
+    }
+   ]
+  },
+  {
+   "id": "i222120316",
+   "data": "2026-12-13",
+   "hora": "09:30",
+   "nome": "Rodagem 70min leve",
+   "tipo": "Run",
+   "duracaoSeg": 4196,
+   "distanciaKm": 10.06,
+   "ritmo": "6'57",
+   "fc": 163,
+   "fcMax": 174,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 393,
+     "metros": 1002,
+     "ritmo": "6'32",
+     "fc": 148,
+     "fcMax": 162
+    },
+    {
+     "seg": 1,
+     "metros": 2,
+     "ritmo": "6'52",
+     "fc": 161,
+     "fcMax": 161
+    },
+    {
+     "seg": 420,
+     "metros": 1001,
+     "ritmo": "7'00",
+     "fc": 158,
+     "fcMax": 166
+    },
+    {
+     "seg": 407,
+     "metros": 998,
+     "ritmo": "6'48",
+     "fc": 160,
+     "fcMax": 165
+    },
+    {
+     "seg": 407,
+     "metros": 1001,
+     "ritmo": "6'46",
+     "fc": 161,
+     "fcMax": 167
+    },
+    {
+     "seg": 398,
+     "metros": 1001,
+     "ritmo": "6'38",
+     "fc": 165,
+     "fcMax": 169
+    },
+    {
+     "seg": 417,
+     "metros": 998,
+     "ritmo": "6'58",
+     "fc": 165,
+     "fcMax": 169
+    },
+    {
+     "seg": 415,
+     "metros": 1000,
+     "ritmo": "6'55",
+     "fc": 166,
+     "fcMax": 174
+    },
+    {
+     "seg": 431,
+     "metros": 1000,
+     "ritmo": "7'11",
+     "fc": 166,
+     "fcMax": 171
+    },
+    {
+     "seg": 454,
+     "metros": 999,
+     "ritmo": "7'34",
+     "fc": 167,
+     "fcMax": 173
+    },
+    {
+     "seg": 435,
+     "metros": 1001,
+     "ritmo": "7'15",
+     "fc": 165,
+     "fcMax": 172
+    },
+    {
+     "seg": 24,
+     "metros": 55,
+     "ritmo": "7'18",
+     "fc": 168,
+     "fcMax": 170
+    }
+   ]
+  },
+  {
+   "id": "i221173880",
+   "data": "2026-12-11",
+   "hora": "05:10",
+   "nome": "Rodagem Leve + 6 tiros 1min",
+   "tipo": "Run",
+   "duracaoSeg": 2400,
+   "distanciaKm": 6.43,
+   "ritmo": "6'13",
+   "fc": 165,
+   "fcMax": 195,
+   "rpe": 3,
+   "tiros": [
+    {
+     "min": 1,
+     "ritmo": "4'00",
+     "fc": 175
+    },
+    {
+     "min": 1,
+     "ritmo": "3'49",
+     "fc": 180
+    },
+    {
+     "min": 1,
+     "ritmo": "4'02",
+     "fc": 181
+    },
+    {
+     "min": 1,
+     "ritmo": "3'59",
+     "fc": 186
+    },
+    {
+     "min": 1,
+     "ritmo": "3'55",
+     "fc": 185
+    },
+    {
+     "min": 1,
+     "ritmo": "3'59",
+     "fc": 188
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 410,
+     "metros": 1000,
+     "ritmo": "6'50",
+     "fc": 143,
+     "fcMax": 156
+    },
+    {
+     "seg": 414,
+     "metros": 1002,
+     "ritmo": "6'53",
+     "fc": 152,
+     "fcMax": 158
+    },
+    {
+     "seg": 77,
+     "metros": 186,
+     "ritmo": "6'54",
+     "fc": 155,
+     "fcMax": 158
+    },
+    {
+     "seg": 61,
+     "metros": 255,
+     "ritmo": "4'00",
+     "fc": 175,
+     "fcMax": 189
+    },
+    {
+     "seg": 59,
+     "metros": 124,
+     "ritmo": "7'55",
+     "fc": 178,
+     "fcMax": 187
+    },
+    {
+     "seg": 60,
+     "metros": 262,
+     "ritmo": "3'49",
+     "fc": 180,
+     "fcMax": 189
+    },
+    {
+     "seg": 60,
+     "metros": 120,
+     "ritmo": "8'19",
+     "fc": 180,
+     "fcMax": 190
+    },
+    {
+     "seg": 60,
+     "metros": 248,
+     "ritmo": "4'02",
+     "fc": 181,
+     "fcMax": 190
+    },
+    {
+     "seg": 60,
+     "metros": 126,
+     "ritmo": "7'56",
+     "fc": 182,
+     "fcMax": 190
+    },
+    {
+     "seg": 60,
+     "metros": 251,
+     "ritmo": "3'59",
+     "fc": 186,
+     "fcMax": 193
+    },
+    {
+     "seg": 60,
+     "metros": 128,
+     "ritmo": "7'51",
+     "fc": 184,
+     "fcMax": 194
+    },
+    {
+     "seg": 60,
+     "metros": 255,
+     "ritmo": "3'55",
+     "fc": 185,
+     "fcMax": 191
+    },
+    {
+     "seg": 60,
+     "metros": 133,
+     "ritmo": "7'31",
+     "fc": 186,
+     "fcMax": 193
+    },
+    {
+     "seg": 60,
+     "metros": 251,
+     "ritmo": "3'59",
+     "fc": 188,
+     "fcMax": 194
+    },
+    {
+     "seg": 60,
+     "metros": 123,
+     "ritmo": "8'07",
+     "fc": 185,
+     "fcMax": 195
+    },
+    {
+     "seg": 395,
+     "metros": 998,
+     "ritmo": "6'36",
+     "fc": 167,
+     "fcMax": 175
+    },
+    {
+     "seg": 385,
+     "metros": 964,
+     "ritmo": "6'40",
+     "fc": 164,
+     "fcMax": 170
+    },
+    {
+     "seg": 2,
+     "metros": 2,
+     "ritmo": "13'53",
+     "fc": 163,
+     "fcMax": 163
+    }
+   ]
+  },
+  {
+   "id": "i220961884",
+   "data": "2026-12-10",
+   "hora": "14:20",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 3865,
+   "fc": 103,
+   "fcMax": 152
+  },
+  {
+   "id": "i220608788",
+   "data": "2026-12-09",
+   "hora": "18:10",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 1989,
+   "fc": 100,
+   "fcMax": 139
+  },
+  {
+   "id": "i220344214",
+   "data": "2026-12-09",
+   "hora": "08:31",
+   "nome": "Limiar",
+   "tipo": "Run",
+   "duracaoSeg": 1321,
+   "distanciaKm": 4.45,
+   "ritmo": "4'57",
+   "fc": 191,
+   "fcMax": 205,
+   "rpe": 7,
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'41",
+     "fc": 183
+    },
+    {
+     "min": 6,
+     "ritmo": "4'39",
+     "fc": 194
+    },
+    {
+     "min": 6,
+     "ritmo": "4'33",
+     "fc": 199
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 280,
+     "metros": 1005,
+     "ritmo": "4'39",
+     "fc": 180,
+     "fcMax": 194
+    },
+    {
+     "seg": 81,
+     "metros": 281,
+     "ritmo": "4'48",
+     "fc": 192,
+     "fcMax": 194
+    },
+    {
+     "seg": 121,
+     "metros": 289,
+     "ritmo": "6'58",
+     "fc": 182,
+     "fcMax": 195
+    },
+    {
+     "seg": 278,
+     "metros": 997,
+     "ritmo": "4'39",
+     "fc": 193,
+     "fcMax": 200
+    },
+    {
+     "seg": 81,
+     "metros": 288,
+     "ritmo": "4'42",
+     "fc": 198,
+     "fcMax": 201
+    },
+    {
+     "seg": 121,
+     "metros": 272,
+     "ritmo": "7'25",
+     "fc": 187,
+     "fcMax": 201
+    },
+    {
+     "seg": 273,
+     "metros": 995,
+     "ritmo": "4'34",
+     "fc": 198,
+     "fcMax": 205
+    },
+    {
+     "seg": 86,
+     "metros": 321,
+     "ritmo": "4'28",
+     "fc": 203,
+     "fcMax": 205
+    },
+    {
+     "seg": 2,
+     "metros": 3,
+     "ritmo": "13'11",
+     "fc": 205,
+     "fcMax": 205
+    }
+   ]
+  },
+  {
+   "id": "i220015834",
+   "data": "2026-12-08",
+   "hora": "13:10",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 3091,
+   "fc": 94,
+   "fcMax": 126
+  },
+  {
+   "id": "i219445430",
+   "data": "2026-12-07",
+   "hora": "08:35",
+   "nome": "Progressivo 40min",
+   "tipo": "Run",
+   "duracaoSeg": 2400,
+   "distanciaKm": 6.16,
+   "ritmo": "6'30",
+   "fc": 158,
+   "fcMax": 182,
+   "rpe": 3,
+   "voltas": [
+    {
+     "seg": 405,
+     "metros": 1003,
+     "ritmo": "6'44",
+     "fc": 148,
+     "fcMax": 156
+    },
+    {
+     "seg": 405,
+     "metros": 1001,
+     "ritmo": "6'45",
+     "fc": 153,
+     "fcMax": 158
+    },
+    {
+     "seg": 401,
+     "metros": 999,
+     "ritmo": "6'41",
+     "fc": 155,
+     "fcMax": 161
+    },
+    {
+     "seg": 396,
+     "metros": 1000,
+     "ritmo": "6'36",
+     "fc": 157,
+     "fcMax": 161
+    },
+    {
+     "seg": 314,
+     "metros": 776,
+     "ritmo": "6'45",
+     "fc": 157,
+     "fcMax": 163
+    },
+    {
+     "seg": 120,
+     "metros": 324,
+     "ritmo": "6'10",
+     "fc": 164,
+     "fcMax": 169
+    },
+    {
+     "seg": 119,
+     "metros": 334,
+     "ritmo": "5'56",
+     "fc": 169,
+     "fcMax": 174
+    },
+    {
+     "seg": 120,
+     "metros": 353,
+     "ritmo": "5'40",
+     "fc": 175,
+     "fcMax": 179
+    },
+    {
+     "seg": 120,
+     "metros": 365,
+     "ritmo": "5'29",
+     "fc": 179,
+     "fcMax": 182
+    },
+    {
+     "seg": 1,
+     "metros": 2,
+     "ritmo": "8'35",
+     "fc": 181,
+     "fcMax": 181
+    },
+    {
+     "seg": 1,
+     "metros": 0,
+     "fc": 182,
+     "fcMax": 182
+    }
+   ]
+  },
+  {
+   "id": "i219285245",
+   "data": "2026-12-06",
+   "hora": "19:11",
+   "nome": "Rodagem 60min",
+   "tipo": "Run",
+   "duracaoSeg": 3603,
+   "distanciaKm": 9.1,
+   "ritmo": "6'36",
+   "fc": 152,
+   "fcMax": 168,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 407,
+     "metros": 999,
+     "ritmo": "6'48",
+     "fc": 137,
+     "fcMax": 150
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "6'08",
+     "fc": 144,
+     "fcMax": 144
+    },
+    {
+     "seg": 404,
+     "metros": 1003,
+     "ritmo": "6'43",
+     "fc": 146,
+     "fcMax": 152
+    },
+    {
+     "seg": 397,
+     "metros": 998,
+     "ritmo": "6'38",
+     "fc": 149,
+     "fcMax": 159
+    },
+    {
+     "seg": 397,
+     "metros": 998,
+     "ritmo": "6'38",
+     "fc": 152,
+     "fcMax": 160
+    },
+    {
+     "seg": 395,
+     "metros": 1001,
+     "ritmo": "6'35",
+     "fc": 153,
+     "fcMax": 159
+    },
+    {
+     "seg": 394,
+     "metros": 1002,
+     "ritmo": "6'33",
+     "fc": 154,
+     "fcMax": 160
+    },
+    {
+     "seg": 392,
+     "metros": 1000,
+     "ritmo": "6'32",
+     "fc": 155,
+     "fcMax": 162
+    },
+    {
+     "seg": 394,
+     "metros": 1002,
+     "ritmo": "6'33",
+     "fc": 159,
+     "fcMax": 165
+    },
+    {
+     "seg": 384,
+     "metros": 999,
+     "ritmo": "6'24",
+     "fc": 161,
+     "fcMax": 168
+    },
+    {
+     "seg": 40,
+     "metros": 98,
+     "ritmo": "6'48",
+     "fc": 160,
+     "fcMax": 163
+    }
+   ]
+  },
+  {
+   "id": "i219225407",
+   "data": "2026-12-06",
+   "hora": "15:55",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 3261,
+   "fc": 85,
+   "fcMax": 118
+  },
+  {
+   "id": "i218795901",
+   "data": "2026-12-05",
+   "hora": "16:06",
+   "nome": "Rodagem 40min",
+   "tipo": "Run",
+   "duracaoSeg": 2506,
+   "distanciaKm": 6.03,
+   "ritmo": "6'56",
+   "fc": 156,
+   "fcMax": 168,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 418,
+     "metros": 1002,
+     "ritmo": "6'57",
+     "fc": 140,
+     "fcMax": 151
+    },
+    {
+     "seg": 411,
+     "metros": 1003,
+     "ritmo": "6'50",
+     "fc": 154,
+     "fcMax": 158
+    },
+    {
+     "seg": 405,
+     "metros": 999,
+     "ritmo": "6'45",
+     "fc": 157,
+     "fcMax": 161
+    },
+    {
+     "seg": 410,
+     "metros": 1002,
+     "ritmo": "6'49",
+     "fc": 161,
+     "fcMax": 167
+    },
+    {
+     "seg": 428,
+     "metros": 998,
+     "ritmo": "7'09",
+     "fc": 162,
+     "fcMax": 165
+    },
+    {
+     "seg": 425,
+     "metros": 1000,
+     "ritmo": "7'05",
+     "fc": 162,
+     "fcMax": 168
+    },
+    {
+     "seg": 13,
+     "metros": 23,
+     "ritmo": "9'16",
+     "fc": 162,
+     "fcMax": 164
+    }
+   ]
+  },
+  {
+   "id": "i218025784",
+   "data": "2026-12-03",
+   "hora": "20:26",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 2374,
+   "fc": 86,
+   "fcMax": 118
+  },
+  {
+   "id": "i217556542",
+   "data": "2026-12-02",
+   "hora": "17:27",
+   "nome": "Rodagem 30min",
+   "tipo": "Run",
+   "duracaoSeg": 1801,
+   "distanciaKm": 4.37,
+   "ritmo": "6'52",
+   "fc": 150,
+   "fcMax": 159,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 406,
+     "metros": 1003,
+     "ritmo": "6'45",
+     "fc": 142,
+     "fcMax": 152
+    },
+    {
+     "seg": 107,
+     "metros": 255,
+     "ritmo": "6'59",
+     "fc": 149,
+     "fcMax": 152
+    },
+    {
+     "seg": 415,
+     "metros": 1000,
+     "ritmo": "6'55",
+     "fc": 150,
+     "fcMax": 155
+    },
+    {
+     "seg": 417,
+     "metros": 1001,
+     "ritmo": "6'57",
+     "fc": 152,
+     "fcMax": 156
+    },
+    {
+     "seg": 414,
+     "metros": 1000,
+     "ritmo": "6'54",
+     "fc": 155,
+     "fcMax": 159
+    },
+    {
+     "seg": 44,
+     "metros": 108,
+     "ritmo": "6'49",
+     "fc": 158,
+     "fcMax": 159
+    }
+   ]
+  },
+  {
+   "id": "i216059502",
+   "data": "2026-11-29",
+   "hora": "09:56",
+   "nome": "Corrida",
+   "tipo": "Run",
+   "duracaoSeg": 4,
+   "rpe": 1
+  },
+  {
+   "id": "i216046431",
+   "data": "2026-11-25",
+   "hora": "02:05",
+   "nome": "Trilha",
+   "tipo": "Hike",
+   "duracaoSeg": 9924,
+   "distanciaKm": 11.61,
+   "fc": 90,
+   "fcMax": 148
+  },
+  {
+   "id": "i216046439",
+   "data": "2026-11-22",
+   "hora": "09:05",
+   "nome": "Corrida",
+   "tipo": "Run",
+   "duracaoSeg": 2690,
+   "distanciaKm": 6.5,
+   "ritmo": "6'54",
+   "fc": 159,
+   "fcMax": 180,
+   "rpe": 3,
+   "voltas": [
+    {
+     "seg": 411,
+     "metros": 1000,
+     "ritmo": "6'51",
+     "fc": 147,
+     "fcMax": 160
+    },
+    {
+     "seg": 1,
+     "metros": 3,
+     "ritmo": "6'37",
+     "fc": 160,
+     "fcMax": 160
+    },
+    {
+     "seg": 429,
+     "metros": 1000,
+     "ritmo": "7'09",
+     "fc": 157,
+     "fcMax": 167
+    },
+    {
+     "seg": 444,
+     "metros": 1000,
+     "ritmo": "7'24",
+     "fc": 153,
+     "fcMax": 158
+    },
+    {
+     "seg": 437,
+     "metros": 1000,
+     "ritmo": "7'17",
+     "fc": 150,
+     "fcMax": 172
+    },
+    {
+     "seg": 393,
+     "metros": 1000,
+     "ritmo": "6'33",
+     "fc": 166,
+     "fcMax": 173
+    },
+    {
+     "seg": 391,
+     "metros": 1002,
+     "ritmo": "6'30",
+     "fc": 171,
+     "fcMax": 180
+    },
+    {
+     "seg": 195,
+     "metros": 496,
+     "ritmo": "6'33",
+     "fc": 169,
+     "fcMax": 177
+    }
+   ]
+  },
+  {
+   "id": "i216046466",
+   "data": "2026-11-21",
+   "hora": "19:23",
+   "nome": "Força",
+   "tipo": "WeightTraining",
+   "duracaoSeg": 2782,
+   "fc": 86,
+   "fcMax": 122
+  },
+  {
+   "id": "i216046476",
+   "data": "2026-11-19",
+   "hora": "09:17",
+   "nome": "TAF 6/8",
+   "tipo": "Run",
+   "duracaoSeg": 723,
+   "distanciaKm": 2.78,
+   "ritmo": "4'20",
+   "fc": 194,
+   "fcMax": 211,
+   "rpe": 10,
+   "tiros": [
+    {
+     "min": 12.1,
+     "ritmo": "4'21",
+     "fc": 194
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 14,
+     "metros": 59,
+     "ritmo": "3'57",
+     "fc": 89,
+     "fcMax": 95
+    },
+    {
+     "seg": 64,
+     "metros": 253,
+     "ritmo": "4'13",
+     "fc": 135,
+     "fcMax": 169
+    },
+    {
+     "seg": 80,
+     "metros": 311,
+     "ritmo": "4'17",
+     "fc": 188,
+     "fcMax": 195
+    },
+    {
+     "seg": 81,
+     "metros": 305,
+     "ritmo": "4'25",
+     "fc": 196,
+     "fcMax": 198
+    },
+    {
+     "seg": 81,
+     "metros": 308,
+     "ritmo": "4'23",
+     "fc": 199,
+     "fcMax": 202
+    },
+    {
+     "seg": 80,
+     "metros": 307,
+     "ritmo": "4'21",
+     "fc": 202,
+     "fcMax": 205
+    },
+    {
+     "seg": 81,
+     "metros": 305,
+     "ritmo": "4'26",
+     "fc": 205,
+     "fcMax": 207
+    },
+    {
+     "seg": 83,
+     "metros": 310,
+     "ritmo": "4'28",
+     "fc": 207,
+     "fcMax": 210
+    },
+    {
+     "seg": 82,
+     "metros": 309,
+     "ritmo": "4'25",
+     "fc": 209,
+     "fcMax": 211
+    },
+    {
+     "seg": 80,
+     "metros": 318,
+     "ritmo": "4'12",
+     "fc": 210,
+     "fcMax": 211
+    },
+    {
+     "seg": 1,
+     "metros": 0,
+     "fc": 211,
+     "fcMax": 211
+    }
+   ]
+  },
+  {
+   "id": "i216046495",
+   "data": "2026-11-19",
+   "hora": "08:58",
+   "nome": "aquecimento",
+   "tipo": "Run",
+   "duracaoSeg": 430,
+   "distanciaKm": 0.87,
+   "ritmo": "8'12",
+   "fc": 130,
+   "fcMax": 156,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 549,
+     "metros": 872,
+     "ritmo": "10'30",
+     "fc": 129,
+     "fcMax": 156
+    },
+    {
+     "seg": 1,
+     "metros": 0,
+     "fc": 148,
+     "fcMax": 148
+    }
+   ]
+  }
+ ]
+}
