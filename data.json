@@ -122,13 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-25T22:29:07-03:00",
+   "lidoEm": "2026-12-26T10:05:45-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-25",
-    "nome": "Costas e bíceps",
-    "tipo": "forca",
-    "duracaoMin": 62,
-    "fc": 80
+    "data": "2026-12-26",
+    "nome": "Longão",
+    "tipo": "longao",
+    "duracaoMin": 83,
+    "distanciaKm": 12.0,
+    "ritmo": "6'53",
+    "fc": 163
    }
   },
   "trajetoria": {
@@ -1008,8 +1010,9 @@
      "linhas": [
       "FC até 165 (até 160 acima de 27 °C)"
      ],
-     "nota": "Previsão de 36 °C: saia antes das 8h e leve água. Acima de 27 °C a FC vai até 160. Se ela não baixar nem trotando devagar, pare em 70 min.",
-     "status": "pendente"
+     "nota": "RPE 3. Saída às 8h37. FC subiu de 149 no primeiro km para 170 no final, com o ritmo estável.",
+     "status": "feito",
+     "feito": "83 min · 12,0 km · 6'53/km · FC 163"
     },
     {
      "data": "2026-12-27",
@@ -1036,7 +1039,7 @@
     {
      "data": "2026-12-26",
      "treino": "perna",
-     "nota": "Fim da tarde, umas 6 h ou mais depois do longão. Neste sábado, com 2 séries a menos por causa dos tiros de quinta. Se o calor te derrubar no longão, pule.",
+     "nota": "A partir das 16h, porque o longão terminou perto das 10h. Com 2 séries a menos e sem ir até a falha. Se a perna estiver pesada ou você ainda estiver abatido do calor, pule.",
      "exercicios": [
       {
        "nome": "Agachamento ou leg press",
@@ -1063,9 +1066,193 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "Semana 2 das férias",
+   "inicio": "2026-12-28",
+   "fim": "2027-01-03",
+   "fase": "Base 2",
+   "dias": [
+    {
+     "data": "2026-12-28",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "35 min",
+     "linhas": [
+      "FC até 165 (até 160 acima de 27 °C)"
+     ],
+     "status": "pendente",
+     "nota": "Semana mais leve: o volume cai para cerca de 36 km depois de duas semanas perto de 40."
+    },
+    {
+     "data": "2026-12-29",
+     "tipo": "limiar",
+     "titulo": "Limiar",
+     "principal": "4 × 6 min",
+     "linhas": [
+      "4'40 a 5'00 por km",
+      "2 min de trote entre os blocos",
+      "10 min leves antes e 10 depois"
+     ],
+     "nota": "Antes das 8h. A meta é repetir os 4 blocos com a FC mais baixa que no dia 22.",
+     "blocos": [
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-30",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "35 min",
+     "linhas": [
+      "FC até 165 (até 160 acima de 27 °C)"
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2026-12-31",
+     "tipo": "tiros",
+     "titulo": "Tiros de VO2",
+     "principal": "5 × 3 min",
+     "linhas": [
+      "4'05 a 4'30 por km",
+      "2 min de trote entre os tiros",
+      "15 min leves antes e 10 depois"
+     ],
+     "nota": "Um tiro a menos que no dia 24, para recuperar. Os 5 × 4 min ficam para a semana seguinte. Corra antes das 8h.",
+     "blocos": [
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 3,
+       "tipo": "forte",
+       "txt": "tiro"
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-01",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Ano Novo"
+     ]
+    },
+    {
+     "data": "2027-01-02",
+     "tipo": "longao",
+     "titulo": "Longão",
+     "principal": "65 min",
+     "linhas": [
+      "FC até 165 (até 160 acima de 27 °C)"
+     ],
+     "nota": "Antes das 8h e com água. Mais curto de propósito, para fechar a semana leve.",
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-03",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Dia seguinte ao longão"
+     ]
+    }
+   ],
+   "regras": [
+    "Leves e longão pela FC: até 165, ou até 160 acima de 27 °C. Limiar e tiros pelo ritmo.",
+    "Tiros: se não segurar 4'30, encerre a série ali.",
+    "Dor que muda a passada: pare e avise.",
+    "Dormiu menos de 6h: encurte para 30 a 40 min.",
+    "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
+   ]
   }
  ],
  "atividades": [
+  {
+   "data": "2026-12-26",
+   "nome": "Longão",
+   "tipo": "longao",
+   "duracaoMin": 83,
+   "distanciaKm": 12.0,
+   "ritmo": "6'53",
+   "fc": 163,
+   "rpe": "3",
+   "analise": "Maior corrida do ciclo: 12 km em 83 min, com esforço 3. O ritmo ficou estável do começo ao fim, mas a FC foi subindo: 149 no primeiro km, perto de 160 a 163 no meio e 170 no final, com pico de 176. Subir assim com o mesmo ritmo é típico de corrida longa, e calor e cansaço dos tiros de quinta podem ter somado. A média coube no teto de 165, mas passou do teto de 160 que vale acima de 27 °C. Contra o longão do dia 13, também no calor e com a mesma FC média de 163, foram 2 km a mais e 4 s/km mais rápido: bom sinal de resistência. No próximo, saia mais cedo e, quando a FC passar do teto, diminua ou caminhe 1 min."
+  },
   {
    "data": "2026-12-25",
    "nome": "Costas e bíceps",
