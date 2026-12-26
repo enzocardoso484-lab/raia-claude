@@ -838,7 +838,7 @@ function renderMusc(){
   let h='';
   if(p)h+=`<article class="next" style="--bar:var(--forca)">
     <p class="nwhen"><span>Próxima musculação</span>${q?`<span class="now">${esc(q)}</span>`:''}<span>${esc(longo(p.data))}</span></p>
-    <h2 class="disp">${esc(p.t.nome)}</h2>
+    <h2 class="disp">${esc(p.t.nome)}${p.t.opcional?' <span class="pill forca">Opcional</span>':''}</h2>
     <p class="nmain">${esc(p.t.duracao||'')}</p>
     ${p.nota||p.t.encaixe?`<p class="nnote">${esc(p.nota||p.t.encaixe)}</p>`:''}
     ${exsHTML(p.exercicios||p.t.exercicios)}
@@ -846,7 +846,7 @@ function renderMusc(){
   h+=`<p class="muted small center">${feitas.length?`Feito nesta semana: ${feitas.map(a=>`${esc(DOW[parse(a.data).getDay()].toLowerCase())} ${parse(a.data).getDate()}${a.duracaoMin?` (${esc(dur(a.duracaoMin))})`:''}`).join(', ')}`:'Nenhuma musculação registrada nesta semana ainda.'}</p>`;
   // Um cartão por treino, na data em que ele volta a aparecer.
   const resto=[];for(const x of L.slice(1))if(x.treino!==p.treino&&!resto.some(y=>y.treino===x.treino))resto.push(x);
-  if(resto.length)h+=`<h3 class="sech">Depois vem</h3><section class="card"><ul class="acts">${resto.map(x=>{const ab=S.abertosMu.has(x.treino);return `<li class="act tem${ab?' open':''}" data-k="${esc(x.treino)}" style="--bar:var(--forca)"><button class="ahead" type="button" aria-expanded="${ab}">${badge(x.data,true)}<div class="dc"><p class="nm">${esc(x.t.nome)}</p><p class="mt"><span>${esc(x.t.duracao||'')}</span></p></div>${CHEV}</button><div class="dbody"><div class="dbin"><div>${x.nota||x.t.encaixe?`<p>${esc(x.nota||x.t.encaixe)}</p>`:''}${exsHTML(x.exercicios||x.t.exercicios)}</div></div></div></li>`}).join('')}</ul></section>`;
+  if(resto.length)h+=`<h3 class="sech">Depois vem</h3><section class="card"><ul class="acts">${resto.map(x=>{const ab=S.abertosMu.has(x.treino);return `<li class="act tem${ab?' open':''}" data-k="${esc(x.treino)}" style="--bar:var(--forca)"><button class="ahead" type="button" aria-expanded="${ab}">${badge(x.data,true)}<div class="dc"><p class="nm">${esc(x.t.nome)}${x.t.opcional?'<span class="pill forca">Opcional</span>':''}</p><p class="mt"><span>${esc(x.t.duracao||'')}</span></p></div>${CHEV}</button><div class="dbody"><div class="dbin"><div>${x.nota||x.t.encaixe?`<p>${esc(x.nota||x.t.encaixe)}</p>`:''}${exsHTML(x.exercicios||x.t.exercicios)}</div></div></div></li>`}).join('')}</ul></section>`;
   if((M.regras||[]).length)h+=`<section class="card"><h3 class="ch">Evoluir sem atrapalhar a corrida</h3><div class="pad2"><ul class="rl">${M.regras.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
   box.innerHTML=h;
 }

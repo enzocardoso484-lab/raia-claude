@@ -1630,6 +1630,10 @@
     "treino": "peito"
    },
    {
+    "dia": 4,
+    "treino": "ombro"
+   },
+   {
     "dia": 6,
     "treino": "perna"
    }
@@ -1693,6 +1697,36 @@
     ]
    },
    {
+    "id": "ombro",
+    "nome": "Ombro e core",
+    "opcional": true,
+    "duracao": "cerca de 35 min",
+    "encaixe": "Opcional, depois dos tiros. Assim a sexta continua de folga total antes do longão.",
+    "exercicios": [
+     {
+      "nome": "Desenvolvimento com halteres",
+      "series": "2 × 8 a 10"
+     },
+     {
+      "nome": "Elevação lateral",
+      "series": "3 × 12 a 15"
+     },
+     {
+      "nome": "Crucifixo inverso",
+      "series": "3 × 12 a 15"
+     },
+     {
+      "nome": "Abdominal na polia",
+      "series": "3 × 10 a 12"
+     },
+     {
+      "nome": "Prancha lateral",
+      "series": "2 × 30 s",
+      "obs": "De cada lado"
+     }
+    ]
+   },
+   {
     "id": "perna",
     "nome": "Perna",
     "duracao": "cerca de 40 min",
@@ -1724,6 +1758,7 @@
    }
   ],
   "regras": [
+   "3 treinos são a base. O 4º, ombro e core, só entra se você estiver bem recuperado, e é o primeiro a sair.",
    "Só 2 treinos na semana? Faça a perna e junte costas e peito num dia só: os 2 primeiros exercícios de cada.",
    "Pare cada série quando ainda daria para fazer mais 2 repetições. Na perna, nunca vá até a falha.",
    "Fez o máximo de repetições em todas as séries? Suba a carga no treino seguinte: 1 a 2 kg em cima, 2,5 a 5 kg na perna.",
