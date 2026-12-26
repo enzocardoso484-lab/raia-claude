@@ -1,6 +1,112 @@
 {
- "lidoEm": "2026-12-25T22:29:07-03:00",
+ "lidoEm": "2026-12-26T10:05:45-03:00",
  "atividades": [
+  {
+   "id": "i228008660",
+   "data": "2026-12-26",
+   "hora": "08:37",
+   "nome": "Rodagem 80min",
+   "tipo": "Run",
+   "duracaoSeg": 4966,
+   "distanciaKm": 12.02,
+   "ritmo": "6'53",
+   "fc": 163,
+   "fcMax": 176,
+   "rpe": 3,
+   "voltas": [
+    {
+     "seg": 417,
+     "metros": 1001,
+     "ritmo": "6'57",
+     "fc": 149,
+     "fcMax": 159
+    },
+    {
+     "seg": 430,
+     "metros": 1002,
+     "ritmo": "7'09",
+     "fc": 159,
+     "fcMax": 165
+    },
+    {
+     "seg": 416,
+     "metros": 998,
+     "ritmo": "6'57",
+     "fc": 160,
+     "fcMax": 165
+    },
+    {
+     "seg": 408,
+     "metros": 1001,
+     "ritmo": "6'48",
+     "fc": 162,
+     "fcMax": 165
+    },
+    {
+     "seg": 407,
+     "metros": 1001,
+     "ritmo": "6'46",
+     "fc": 161,
+     "fcMax": 165
+    },
+    {
+     "seg": 411,
+     "metros": 1000,
+     "ritmo": "6'51",
+     "fc": 162,
+     "fcMax": 166
+    },
+    {
+     "seg": 408,
+     "metros": 1000,
+     "ritmo": "6'48",
+     "fc": 163,
+     "fcMax": 168
+    },
+    {
+     "seg": 408,
+     "metros": 1002,
+     "ritmo": "6'47",
+     "fc": 165,
+     "fcMax": 169
+    },
+    {
+     "seg": 411,
+     "metros": 998,
+     "ritmo": "6'52",
+     "fc": 166,
+     "fcMax": 169
+    },
+    {
+     "seg": 424,
+     "metros": 999,
+     "ritmo": "7'04",
+     "fc": 166,
+     "fcMax": 170
+    },
+    {
+     "seg": 416,
+     "metros": 1002,
+     "ritmo": "6'55",
+     "fc": 167,
+     "fcMax": 174
+    },
+    {
+     "seg": 245,
+     "metros": 594,
+     "ritmo": "6'52",
+     "fc": 170,
+     "fcMax": 176
+    },
+    {
+     "seg": 168,
+     "metros": 416,
+     "ritmo": "6'44",
+     "fc": 169,
+     "fcMax": 175
+    }
+   ]
+  },
   {
    "id": "i227836243",
    "data": "2026-12-25",
