@@ -27,3 +27,11 @@ O workflow "Buscar treinos" (`.github/workflows/treinos.yml`) roda a cada 2 hora
 - A chave da API fica só no segredo `INTERVALS_API_KEY` do repositório. Se trocar a chave no intervals.icu, atualizar o segredo.
 - `tiros` junta as voltas seguidas mais rápidas que 5'15/km. As voltas originais ficam em `voltas`, para conferir.
 - Sem mapa nem localização, porque o repositório é público.
+
+## Cores e ajustes
+
+O botão no topo abre o painel com cor de destaque, cor de fundo, modo (automático, dia, noite) e som. As escolhas ficam guardadas só no aparelho (`localStorage`).
+
+- Cor nova: um bloco `:root[data-cor=nome]` no CSS e um item em `AJ.cor.ops` no script. Fundo novo: o mesmo com `data-fundo` e `AJ.fundo.ops`.
+- As cores de intensidade (leve, moderado, forte, força) não mudam com o tema.
+- Os quilômetros por semana somam o total do dia (`distanciaTotalKm`, quando existe), com aquecimento e volta à calma.
