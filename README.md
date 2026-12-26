@@ -14,6 +14,7 @@ App de treinos de corrida rumo aos 3.000 m no Cooper de 12 minutos. Instala no A
 
 - Dados novos: editar só `data.json`, commit e push. O app busca os dados toda vez que abre e no botão "Buscar dados novos".
 - Pace de cada tiro: em treinos de tiros e de limiar, preencher `tiros` na atividade, na ordem em que foram feitos: `"tiros": [{"min": 3, "ritmo": "4'11", "fc": 186}]` (`fc` é opcional). O app monta a lista e a média.
+- Aba Musculação: os treinos, os dias padrão (`padrao`, com `dia` de 0, domingo, a 6, sábado) e as regras ficam em `musculacao` no `data.json`. Para mudar os dias de uma semana, preencher `musculacao` nela: `[{"data": "2026-12-26", "treino": "perna", "nota": "...", "exercicios": [...]}]` (`nota`, `exercicios` e `status` são opcionais; lista vazia tira a musculação da semana). Se a ordem das corridas mudar, rever esses dias.
 - Botão "Tirar dúvida": abre a página RAIA Dúvidas no claude.ai, que usa uma cópia do `data.json`. Atualizar essa cópia junto com os dados.
 - Versão nova do app: mudar `index.html`, subir `VERSAO` no script e o mesmo número em `versao.json`. Se mudar ícones ou o manifest, subir também `V` em `sw.js`.
 

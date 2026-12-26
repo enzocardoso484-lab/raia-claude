@@ -320,6 +320,15 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 .mt{display:flex;flex-wrap:wrap;gap:0 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600;margin-top:1px}
 .nt{font-size:12.5px;color:var(--muted);margin-top:3px}
 
+/* musculação */
+.exs{list-style:none;margin:14px 0 0;padding:0}
+.exs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:8px 0}
+.exs li+li{border-top:1px solid var(--line)}
+.exs span{font-weight:700;font-size:14.5px;color:var(--ink)}
+.exs b{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.exs small{grid-column:1/-1;font-size:12.5px;color:var(--muted);font-weight:600}
+.dbin .exs{margin-top:2px}
+
 /* plano */
 .tj h2{font-size:clamp(26px,8vw,34px);line-height:1.05;margin-top:4px}
 .tj h2 .arr{color:var(--muted);font-weight:600;margin:0 .15em}
@@ -392,9 +401,9 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 /* barra de abas */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;pointer-events:none;padding:0 max(5vw,12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(5vw,12px,env(safe-area-inset-left,0px))}
-.tabs>div{position:relative;pointer-events:auto;max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:6px;border-radius:26px;background:color-mix(in srgb,var(--surface) 84%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);box-shadow:0 10px 30px -10px rgba(8,16,40,.3)}
-.tind{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 24px)/4);border-radius:20px;background:var(--brand);box-shadow:0 8px 18px -8px var(--brand);transform:translateX(calc(var(--ti,0)*(100% + 4px)));transition:transform .55s var(--spring)}
-.tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border:0;background:none;border-radius:20px;color:var(--muted);font-size:11.5px;font-weight:800;cursor:pointer;min-height:54px;transition:color .3s,transform .35s var(--spring)}
+.tabs>div{position:relative;pointer-events:auto;max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:6px;border-radius:26px;background:color-mix(in srgb,var(--surface) 84%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);box-shadow:0 10px 30px -10px rgba(8,16,40,.3)}
+.tind{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 28px)/5);border-radius:20px;background:var(--brand);box-shadow:0 8px 18px -8px var(--brand);transform:translateX(calc(var(--ti,0)*(100% + 4px)));transition:transform .55s var(--spring)}
+.tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border:0;background:none;border-radius:20px;color:var(--muted);font-size:clamp(9px,2.6vw,11.5px);letter-spacing:-.02em;white-space:nowrap;font-weight:800;cursor:pointer;min-height:54px;transition:color .3s,transform .35s var(--spring)}
 .tab:active{transform:scale(.9);transition-duration:.08s}
 .tab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .tab[aria-current=page]{color:#140f0b}
@@ -482,6 +491,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
       <div id="regras"></div>
     </div>
   </section>
+  <section id="v-musculacao" class="view" hidden></section>
   <section id="v-historico" class="view" hidden></section>
   <section id="v-plano" class="view" hidden></section>
   <section id="v-sync" class="view" hidden></section>
@@ -492,6 +502,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 <nav class="tabs" aria-label="Seções"><div>
   <span id="tind" class="tind" aria-hidden="true"></span>
   <button id="t-semana" class="tab" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Semana</button>
+  <button id="t-musculacao" class="tab" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6.5v11M17 6.5v11M3.5 9.5v5M20.5 9.5v5M7 12h10"/></svg>Musculação</button>
   <button id="t-historico" class="tab" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17"/></svg>Histórico</button>
   <button id="t-plano" class="tab" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 21V4M5.5 4H17l-2.2 4L17 12H5.5"/></svg>Plano</button>
   <button id="t-sync" class="tab" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/></svg>Atualização</button>
@@ -499,7 +510,7 @@ button.dhead:active{transform:scale(.985);transition-duration:.08s}
 
 <script>
 {
-const VERSAO='3.0';
+const VERSAO='3.1';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -534,7 +545,7 @@ const tp=t=>{const x=TIPOS[t]||[t||'Treino','leve'];return {label:x[0],cls:x[1]}
 const isRun=a=>!['forca','campo','folga'].includes(a.tipo);
 const same=(a,b)=>String(a||b||'').toLowerCase().startsWith(String(b||'').toLowerCase());
 const CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-const S={estado:null,semanas:[],ativ:[],wi:null,view:null,abertos:new Set(),abertosAt:new Set(),wkAbertas:new Set(),wkFechadas:new Set(),fechados:new Set(),regras:{},carregando:null,offline:false,err:'',texto:null,tok:0,vistos:new Set(),pronto:false,correu:false,nextKey:null,ultArrasto:0,ultimaBusca:0,trocando:false,avisou:false,aoDados:null,heroN:1,heroP:0};
+const S={estado:null,semanas:[],ativ:[],wi:null,view:null,abertos:new Set(),abertosAt:new Set(),abertosMu:new Set(),wkAbertas:new Set(),wkFechadas:new Set(),fechados:new Set(),regras:{},carregando:null,offline:false,err:'',texto:null,tok:0,vistos:new Set(),pronto:false,correu:false,nextKey:null,ultArrasto:0,ultimaBusca:0,trocando:false,avisou:false,aoDados:null,heroN:1,heroP:0};
 const ciclo=()=>{const i=S.estado?.inicioCiclo;return i?S.ativ.filter(a=>a.data>=i):S.ativ};
 
 /* ---------- som e vibração ---------- */
@@ -570,7 +581,7 @@ const Som=(()=>{
     s.connect(bp);bp.connect(v);v.connect(out);s.start(t0);s.stop(t0+d+.05);
   }
   const N={E5:659.25,G5:783.99,A5:880,C6:1046.5,D6:1174.66,E6:1318.51,G6:1567.98,A6:1760};
-  const ABA=[N.C6,N.D6,N.E6,N.G6];
+  const ABA=[N.C6,N.D6,N.E6,N.G6,N.A6];
   return{
     get ligado(){return ligado},
     set(v){ligado=!!v;try{localStorage.setItem('raia-som',v?'1':'0')}catch(e){}if(!v&&ctx&&ctx.suspend)ctx.suspend().catch(()=>{})},
@@ -807,6 +818,39 @@ function renderHist(){
   box.innerHTML=h;
 }
 
+/* Musculação: os dias vêm de `semanas[].musculacao`; sem isso, do padrão em `musculacao.padrao`. */
+function sessoesMusc(){
+  const M=S.musc,t=today(),out=[];
+  for(let k=semanaDe(t),i=0;i<3;i++,k=addDays(fimDe(k),1)){
+    const w=S.semanas.find(x=>x.inicio===k);
+    if(w&&Array.isArray(w.musculacao)){out.push(...w.musculacao);continue}
+    for(let d=k;d<=fimDe(k);d=addDays(d,1))for(const p of M.padrao||[])if(p.dia===parse(d).getDay())out.push({data:d,treino:p.treino});
+  }
+  return out.map(x=>({...x,t:(M.treinos||[]).find(y=>y.id===x.treino)})).filter(x=>x.t).sort((a,b)=>a.data<b.data?-1:1);
+}
+const exsHTML=L=>`<ul class="exs">${(L||[]).map(x=>`<li><span>${esc(x.nome)}</span><b>${esc(x.series)}</b>${x.obs?`<small>${esc(x.obs)}</small>`:''}</li>`).join('')}</ul>`;
+function renderMusc(){
+  const box=$('v-musculacao'),M=S.musc;
+  if(!M||!(M.treinos||[]).length){box.innerHTML=S.estado?msg('Sem treino de musculação','Peça ao Claude para montar a sugestão da semana.'):vazio();return}
+  const t=today(),feitas=S.ativ.filter(a=>a.tipo==='forca'&&a.data>=semanaDe(t)&&a.data<=t).reverse();
+  const L=sessoesMusc().filter(x=>x.data>=t&&(!x.status||x.status==='pendente')&&!feitas.some(a=>a.data===x.data));
+  const p=L[0],q=p?quando(p.data):'';
+  let h='';
+  if(p)h+=`<article class="next" style="--bar:var(--forca)">
+    <p class="nwhen"><span>Próxima musculação</span>${q?`<span class="now">${esc(q)}</span>`:''}<span>${esc(longo(p.data))}</span></p>
+    <h2 class="disp">${esc(p.t.nome)}</h2>
+    <p class="nmain">${esc(p.t.duracao||'')}</p>
+    ${p.nota||p.t.encaixe?`<p class="nnote">${esc(p.nota||p.t.encaixe)}</p>`:''}
+    ${exsHTML(p.exercicios||p.t.exercicios)}
+  </article>`;
+  h+=`<p class="muted small center">${feitas.length?`Feito nesta semana: ${feitas.map(a=>`${esc(DOW[parse(a.data).getDay()].toLowerCase())} ${parse(a.data).getDate()}${a.duracaoMin?` (${esc(dur(a.duracaoMin))})`:''}`).join(', ')}`:'Nenhuma musculação registrada nesta semana ainda.'}</p>`;
+  // Um cartão por treino, na data em que ele volta a aparecer.
+  const resto=[];for(const x of L.slice(1))if(x.treino!==p.treino&&!resto.some(y=>y.treino===x.treino))resto.push(x);
+  if(resto.length)h+=`<h3 class="sech">Depois vem</h3><section class="card"><ul class="acts">${resto.map(x=>{const ab=S.abertosMu.has(x.treino);return `<li class="act tem${ab?' open':''}" data-k="${esc(x.treino)}" style="--bar:var(--forca)"><button class="ahead" type="button" aria-expanded="${ab}">${badge(x.data,true)}<div class="dc"><p class="nm">${esc(x.t.nome)}</p><p class="mt"><span>${esc(x.t.duracao||'')}</span></p></div>${CHEV}</button><div class="dbody"><div class="dbin"><div>${x.nota||x.t.encaixe?`<p>${esc(x.nota||x.t.encaixe)}</p>`:''}${exsHTML(x.exercicios||x.t.exercicios)}</div></div></div></li>`}).join('')}</ul></section>`;
+  if((M.regras||[]).length)h+=`<section class="card"><h3 class="ch">Evoluir sem atrapalhar a corrida</h3><div class="pad2"><ul class="rl">${M.regras.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
+  box.innerHTML=h;
+}
+
 function trajHTML(e){
   const T=e.trajetoria;
   if(!T?.inicio||!T?.fim)return '';
@@ -896,10 +940,10 @@ function corre(){
   $('pista').style.setProperty('--p',S.heroP.toFixed(4));
   conta($('pl1n'),S.heroN,{ms:1300,de:1});
 }
-function renderAll(){renderHero();renderProximo();renderSemana();renderHist();renderPlano();renderSync()}
+function renderAll(){renderHero();renderProximo();renderSemana();renderMusc();renderHist();renderPlano();renderSync()}
 
 /* ---------- navegação ---------- */
-const VIEWS=['semana','historico','plano','sync'];
+const VIEWS=['semana','musculacao','historico','plano','sync'];
 function marcaTab(v){$('tind').style.setProperty('--ti',VIEWS.indexOf(v));for(const x of VIEWS){const b=$('t-'+x);if(x===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}}
 function primeiraVez(v){
   if(S.vistos.has(v)||!S.estado||!S.pronto)return;
@@ -952,6 +996,13 @@ $('v-historico').addEventListener('click',e=>{
   const li=b.closest('.act'),k=li.dataset.k,abre=!li.classList.contains('open');
   li.classList.toggle('open',abre);b.setAttribute('aria-expanded',String(abre));
   if(abre){S.abertosAt.add(k);Som.abre()}else{S.abertosAt.delete(k);Som.fecha()}
+  vib(5);
+});
+$('v-musculacao').addEventListener('click',e=>{
+  const b=e.target.closest('button.ahead');if(!b)return;
+  const li=b.closest('.act'),k=li.dataset.k,abre=!li.classList.contains('open');
+  li.classList.toggle('open',abre);b.setAttribute('aria-expanded',String(abre));
+  if(abre){S.abertosMu.add(k);Som.abre()}else{S.abertosMu.delete(k);Som.fecha()}
   vib(5);
 });
 $('strip').addEventListener('click',e=>{
@@ -1025,6 +1076,7 @@ function aplicar(d){
   S.estado=d.estado||null;
   S.semanas=(d.semanas||[]).slice().sort((a,b)=>a.inicio<b.inicio?-1:a.inicio>b.inicio?1:0);
   S.ativ=(d.atividades||[]).slice().sort((a,b)=>a.data<b.data?1:a.data>b.data?-1:0);
+  S.musc=d.musculacao||null;
   S.err='';
   renderAll();
   if(S.aoDados){const f=S.aoDados;S.aoDados=null;f()}

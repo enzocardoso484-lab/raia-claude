@@ -1027,6 +1027,37 @@
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
     "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
+   ],
+   "musculacao": [
+    {
+     "data": "2026-12-26",
+     "treino": "perna",
+     "nota": "Fim da tarde, umas 6 h ou mais depois do longão. Neste sábado, com 2 séries a menos por causa dos tiros de quinta. Se o calor te derrubar no longão, pule.",
+     "exercicios": [
+      {
+       "nome": "Agachamento ou leg press",
+       "series": "2 × 5",
+       "obs": "Pesado, com descanso de 2 a 3 min"
+      },
+      {
+       "nome": "Terra romeno",
+       "series": "2 × 6 a 8",
+       "obs": "Desça controlando, sem arredondar as costas"
+      },
+      {
+       "nome": "Mesa flexora",
+       "series": "2 × 8 a 10"
+      },
+      {
+       "nome": "Panturrilha em pé",
+       "series": "3 × 8 a 12"
+      },
+      {
+       "nome": "Prancha",
+       "series": "2 × 40 s"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -1587,5 +1618,118 @@
    "rpe": "9",
    "tipo": "aula"
   }
- ]
+ ],
+ "musculacao": {
+  "padrao": [
+   {
+    "dia": 1,
+    "treino": "costas"
+   },
+   {
+    "dia": 3,
+    "treino": "peito"
+   },
+   {
+    "dia": 6,
+    "treino": "perna"
+   }
+  ],
+  "treinos": [
+   {
+    "id": "costas",
+    "nome": "Costas e bíceps",
+    "duracao": "cerca de 45 min",
+    "encaixe": "No dia do leve, de preferência depois da corrida.",
+    "exercicios": [
+     {
+      "nome": "Puxada na frente",
+      "series": "3 × 8 a 10"
+     },
+     {
+      "nome": "Remada com o peito apoiado",
+      "series": "3 × 8 a 10",
+      "obs": "O apoio poupa a lombar para o limiar do dia seguinte"
+     },
+     {
+      "nome": "Remada unilateral",
+      "series": "2 × 10 a 12"
+     },
+     {
+      "nome": "Rosca direta",
+      "series": "3 × 8 a 12"
+     },
+     {
+      "nome": "Rosca martelo",
+      "series": "2 × 10 a 12"
+     }
+    ]
+   },
+   {
+    "id": "peito",
+    "nome": "Peito e tríceps",
+    "duracao": "cerca de 45 min",
+    "encaixe": "No dia do leve, depois da corrida. Não cansa a perna para os tiros do dia seguinte.",
+    "exercicios": [
+     {
+      "nome": "Supino reto",
+      "series": "3 × 6 a 10"
+     },
+     {
+      "nome": "Supino inclinado com halteres",
+      "series": "3 × 8 a 10"
+     },
+     {
+      "nome": "Crucifixo na máquina",
+      "series": "2 × 10 a 12"
+     },
+     {
+      "nome": "Elevação lateral",
+      "series": "2 × 12 a 15"
+     },
+     {
+      "nome": "Tríceps na corda",
+      "series": "3 × 10 a 12"
+     }
+    ]
+   },
+   {
+    "id": "perna",
+    "nome": "Perna",
+    "duracao": "cerca de 40 min",
+    "encaixe": "No dia do longão, umas 6 h ou mais depois. Domingo de folga e segunda leve dão tempo de recuperar até o limiar.",
+    "exercicios": [
+     {
+      "nome": "Agachamento ou leg press",
+      "series": "3 × 5",
+      "obs": "Pesado, com descanso de 2 a 3 min"
+     },
+     {
+      "nome": "Terra romeno",
+      "series": "3 × 6 a 8",
+      "obs": "Desça controlando, sem arredondar as costas"
+     },
+     {
+      "nome": "Mesa flexora",
+      "series": "2 × 8 a 10"
+     },
+     {
+      "nome": "Panturrilha em pé",
+      "series": "3 × 8 a 12"
+     },
+     {
+      "nome": "Prancha",
+      "series": "2 × 40 s"
+     }
+    ]
+   }
+  ],
+  "regras": [
+   "Só 2 treinos na semana? Faça a perna e junte costas e peito num dia só: os 2 primeiros exercícios de cada.",
+   "Pare cada série quando ainda daria para fazer mais 2 repetições. Na perna, nunca vá até a falha.",
+   "Fez o máximo de repetições em todas as séries? Suba a carga no treino seguinte: 1 a 2 kg em cima, 2,5 a 5 kg na perna.",
+   "Mesmo dia: corrida primeiro, musculação depois.",
+   "Nada de perna na véspera de limiar, tiros, longão ou teste.",
+   "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
+  ]
+ }
 }
