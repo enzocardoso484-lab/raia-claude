@@ -991,7 +991,7 @@
       }
      ],
      "status": "feito",
-     "feito": "6 × 3 min · 4'11 a 4'21/km, média 4'17 · FC 186 a 189 · RPE 9 · feito às 9h40 no sol"
+     "feito": "6 × 3 min · 4'11 a 4'21/km, média 4'17 · FC 182 a 189 · RPE 9 · feito às 9h40 no sol"
     },
     {
      "data": "2026-12-25",
@@ -1027,6 +1027,37 @@
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
     "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
+   ],
+   "musculacao": [
+    {
+     "data": "2026-12-26",
+     "treino": "perna",
+     "nota": "Fim da tarde, umas 6 h ou mais depois do longão. Neste sábado, com 2 séries a menos por causa dos tiros de quinta. Se o calor te derrubar no longão, pule.",
+     "exercicios": [
+      {
+       "nome": "Agachamento ou leg press",
+       "series": "2 × 5",
+       "obs": "Pesado, com descanso de 2 a 3 min"
+      },
+      {
+       "nome": "Terra romeno",
+       "series": "2 × 6 a 8",
+       "obs": "Desça controlando, sem arredondar as costas"
+      },
+      {
+       "nome": "Mesa flexora",
+       "series": "2 × 8 a 10"
+      },
+      {
+       "nome": "Panturrilha em pé",
+       "series": "3 × 8 a 12"
+      },
+      {
+       "nome": "Prancha",
+       "series": "2 × 40 s"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -1043,7 +1074,39 @@
    "duracaoTotalMin": 48,
    "rpe": "9",
    "nota": "Ritmo e FC só dos 6 tiros. Atividade inteira: 48 min, 8,0 km, 5'56/km, FC 175. Feito às 9h40, com máxima de 35 °C prevista. Parte dos descansos foi caminhando.",
-   "analise": "Primeira vez com 6 tiros, e você fez todos dentro da faixa: 4'11, 4'13, 4'20, 4'17, 4'21 e 4'19, sem nenhum acima de 4'30. A média foi 4'17, igual ao ritmo do seu TAF, e a FC ficou em 186 a 189 em todos, a zona certa de VO2. Ficou 6 s/km mais lento que na semana passada, mas com um tiro a mais, sol forte às 9h40 e descansos caminhando: no calor isso é mais do que esperado. Foram 18 min perto do máximo, contra 15 na semana passada. Caminhar no descanso não estraga o treino, o que conta é o tempo nos tiros. O sol cobrou: esforço 9. Da próxima vez, saia antes das 8h. Próximo passo da progressão: 5 × 4 min."
+   "analise": "Primeira vez com 6 tiros, e você fez todos dentro da faixa: 4'11, 4'13, 4'20, 4'17, 4'21 e 4'19, sem nenhum acima de 4'30. A média foi 4'17, igual ao ritmo do seu TAF, e a FC subiu de 182 no primeiro para 186 a 189 nos outros, a zona certa de VO2. Ficou 6 s/km mais lento que na semana passada, mas com um tiro a mais, sol forte às 9h40 e descansos caminhando: no calor isso é mais do que esperado. Foram 18 min perto do máximo, contra 15 na semana passada. Caminhar no descanso não estraga o treino, o que conta é o tempo nos tiros. O sol cobrou: esforço 9. Da próxima vez, saia antes das 8h. Próximo passo da progressão: 5 × 4 min.",
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'11",
+     "fc": 182
+    },
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 186
+    },
+    {
+     "min": 3,
+     "ritmo": "4'20",
+     "fc": 187
+    },
+    {
+     "min": 3,
+     "ritmo": "4'17",
+     "fc": 189
+    },
+    {
+     "min": 3,
+     "ritmo": "4'21",
+     "fc": 189
+    },
+    {
+     "min": 3,
+     "ritmo": "4'19",
+     "fc": 187
+    }
+   ]
   },
   {
    "data": "2026-12-23",
@@ -1191,7 +1254,24 @@
    "nota": "Ritmo e FC só da parte comparável: 3 blocos + 2 trotes de 2 min (22 min), igual à atividade do dia 9. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
    "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
    "distanciaTotalKm": 7.2,
-   "duracaoTotalMin": 42
+   "duracaoTotalMin": 42,
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'48",
+     "fc": 176
+    },
+    {
+     "min": 6,
+     "ritmo": "4'44",
+     "fc": 180
+    },
+    {
+     "min": 6,
+     "ritmo": "4'41",
+     "fc": 183
+    }
+   ]
   },
   {
    "data": "2026-12-14",
@@ -1275,7 +1355,24 @@
    "rpe": "7",
    "tipo": "limiar",
    "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes.",
-   "analise": "Primeiro limiar desde o TAF. Os dois primeiros blocos ficaram na faixa (4'41 e 4'40) e o terceiro saiu rápido demais (4'32). Esforço 7 é o certo para limiar. Próximo passo: 4 × 6 min, segurando o último bloco na faixa."
+   "analise": "Primeiro limiar desde o TAF. Os dois primeiros blocos ficaram na faixa (4'41 e 4'40) e o terceiro saiu rápido demais (4'32). Esforço 7 é o certo para limiar. Próximo passo: 4 × 6 min, segurando o último bloco na faixa.",
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'41",
+     "fc": 183
+    },
+    {
+     "min": 6,
+     "ritmo": "4'40",
+     "fc": 194
+    },
+    {
+     "min": 6,
+     "ritmo": "4'32",
+     "fc": 199
+    }
+   ]
   },
   {
    "data": "2026-12-09",
@@ -1521,5 +1618,153 @@
    "rpe": "9",
    "tipo": "aula"
   }
- ]
+ ],
+ "musculacao": {
+  "padrao": [
+   {
+    "dia": 1,
+    "treino": "costas"
+   },
+   {
+    "dia": 3,
+    "treino": "peito"
+   },
+   {
+    "dia": 4,
+    "treino": "ombro"
+   },
+   {
+    "dia": 6,
+    "treino": "perna"
+   }
+  ],
+  "treinos": [
+   {
+    "id": "costas",
+    "nome": "Costas e bíceps",
+    "duracao": "cerca de 45 min",
+    "encaixe": "No dia do leve, de preferência depois da corrida.",
+    "exercicios": [
+     {
+      "nome": "Puxada na frente",
+      "series": "3 × 8 a 10"
+     },
+     {
+      "nome": "Remada com o peito apoiado",
+      "series": "3 × 8 a 10",
+      "obs": "O apoio poupa a lombar para o limiar do dia seguinte"
+     },
+     {
+      "nome": "Remada unilateral",
+      "series": "2 × 10 a 12"
+     },
+     {
+      "nome": "Rosca direta",
+      "series": "3 × 8 a 12"
+     },
+     {
+      "nome": "Rosca martelo",
+      "series": "2 × 10 a 12"
+     }
+    ]
+   },
+   {
+    "id": "peito",
+    "nome": "Peito e tríceps",
+    "duracao": "cerca de 45 min",
+    "encaixe": "No dia do leve, depois da corrida. Não cansa a perna para os tiros do dia seguinte.",
+    "exercicios": [
+     {
+      "nome": "Supino reto",
+      "series": "3 × 6 a 10"
+     },
+     {
+      "nome": "Supino inclinado com halteres",
+      "series": "3 × 8 a 10"
+     },
+     {
+      "nome": "Crucifixo na máquina",
+      "series": "2 × 10 a 12"
+     },
+     {
+      "nome": "Elevação lateral",
+      "series": "2 × 12 a 15"
+     },
+     {
+      "nome": "Tríceps na corda",
+      "series": "3 × 10 a 12"
+     }
+    ]
+   },
+   {
+    "id": "ombro",
+    "nome": "Ombro e core",
+    "opcional": true,
+    "duracao": "cerca de 35 min",
+    "encaixe": "Opcional, depois dos tiros. Assim a sexta continua de folga total antes do longão.",
+    "exercicios": [
+     {
+      "nome": "Desenvolvimento com halteres",
+      "series": "2 × 8 a 10"
+     },
+     {
+      "nome": "Elevação lateral",
+      "series": "3 × 12 a 15"
+     },
+     {
+      "nome": "Crucifixo inverso",
+      "series": "3 × 12 a 15"
+     },
+     {
+      "nome": "Abdominal na polia",
+      "series": "3 × 10 a 12"
+     },
+     {
+      "nome": "Prancha lateral",
+      "series": "2 × 30 s",
+      "obs": "De cada lado"
+     }
+    ]
+   },
+   {
+    "id": "perna",
+    "nome": "Perna",
+    "duracao": "cerca de 40 min",
+    "encaixe": "No dia do longão, umas 6 h ou mais depois. Domingo de folga e segunda leve dão tempo de recuperar até o limiar.",
+    "exercicios": [
+     {
+      "nome": "Agachamento ou leg press",
+      "series": "3 × 5",
+      "obs": "Pesado, com descanso de 2 a 3 min"
+     },
+     {
+      "nome": "Terra romeno",
+      "series": "3 × 6 a 8",
+      "obs": "Desça controlando, sem arredondar as costas"
+     },
+     {
+      "nome": "Mesa flexora",
+      "series": "2 × 8 a 10"
+     },
+     {
+      "nome": "Panturrilha em pé",
+      "series": "3 × 8 a 12"
+     },
+     {
+      "nome": "Prancha",
+      "series": "2 × 40 s"
+     }
+    ]
+   }
+  ],
+  "regras": [
+   "3 treinos são a base. O 4º, ombro e core, só entra se você estiver bem recuperado, e é o primeiro a sair.",
+   "Só 2 treinos na semana? Faça a perna e junte costas e peito num dia só: os 2 primeiros exercícios de cada.",
+   "Pare cada série quando ainda daria para fazer mais 2 repetições. Na perna, nunca vá até a falha.",
+   "Fez o máximo de repetições em todas as séries? Suba a carga no treino seguinte: 1 a 2 kg em cima, 2,5 a 5 kg na perna.",
+   "Mesmo dia: corrida primeiro, musculação depois.",
+   "Nada de perna na véspera de limiar, tiros, longão ou teste.",
+   "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
+  ]
+ }
 }

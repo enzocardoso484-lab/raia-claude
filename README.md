@@ -13,6 +13,9 @@ App de treinos de corrida rumo aos 3.000 m no Cooper de 12 minutos. Instala no A
 ## Como publicar
 
 - Dados novos: editar só `data.json`, commit e push. O app busca os dados toda vez que abre e no botão "Buscar dados novos".
+- Pace de cada tiro: em treinos de tiros e de limiar, preencher `tiros` na atividade, na ordem em que foram feitos: `"tiros": [{"min": 3, "ritmo": "4'11", "fc": 186}]` (`fc` é opcional). O app monta a lista e a média.
+- Aba Musculação: os treinos, os dias padrão (`padrao`, com `dia` de 0, domingo, a 6, sábado) e as regras ficam em `musculacao` no `data.json`. Para mudar os dias de uma semana, preencher `musculacao` nela: `[{"data": "2026-12-26", "treino": "perna", "nota": "...", "exercicios": [...]}]` (`nota`, `exercicios` e `status` são opcionais; `opcional: true` no treino mostra a etiqueta; lista vazia tira a musculação da semana). Se a ordem das corridas mudar, rever esses dias.
+- Botão "Tirar dúvida": abre a página RAIA Dúvidas no claude.ai, que usa uma cópia do `data.json`. Atualizar essa cópia junto com os dados.
 - Versão nova do app: mudar `index.html`, subir `VERSAO` no script e o mesmo número em `versao.json`. Se mudar ícones ou o manifest, subir também `V` em `sw.js`.
 
 Publicado com GitHub Pages a partir da branch `main`, pasta raiz.
@@ -24,3 +27,11 @@ O workflow "Buscar treinos" (`.github/workflows/treinos.yml`) roda a cada 2 hora
 - A chave da API fica só no segredo `INTERVALS_API_KEY` do repositório. Se trocar a chave no intervals.icu, atualizar o segredo.
 - `tiros` junta as voltas seguidas mais rápidas que 5'15/km. As voltas originais ficam em `voltas`, para conferir.
 - Sem mapa nem localização, porque o repositório é público.
+
+## Cores e ajustes
+
+O botão no topo abre o painel com cor de destaque, cor de fundo, modo (automático, dia, noite) e som. As escolhas ficam guardadas só no aparelho (`localStorage`).
+
+- Cor nova: um bloco `:root[data-cor=nome]` no CSS e um item em `AJ.cor.ops` no script. Fundo novo: o mesmo com `data-fundo` e `AJ.fundo.ops`.
+- As cores de intensidade (leve, moderado, forte, força) não mudam com o tema.
+- Os quilômetros por semana somam o total do dia (`distanciaTotalKm`, quando existe), com aquecimento e volta à calma.
