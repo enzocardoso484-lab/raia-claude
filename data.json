@@ -122,15 +122,13 @@
   "ritmosNota": "Leves e longões pela FC, até 165 (160 acima de 27 °C). Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-24T11:25:00-03:00",
+   "lidoEm": "2026-12-25T22:29:07-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-24",
-    "nome": "Tiros de VO2 6 × 3 min",
-    "tipo": "tiros",
-    "duracaoMin": 48,
-    "distanciaKm": 8.0,
-    "ritmo": "5'56",
-    "fc": 175
+    "data": "2026-12-25",
+    "nome": "Costas e bíceps",
+    "tipo": "forca",
+    "duracaoMin": 62,
+    "fc": 80
    }
   },
   "trajetoria": {
@@ -999,7 +997,8 @@
      "titulo": "Folga",
      "linhas": [
       "Natal"
-     ]
+     ],
+     "nota": "Musculação à noite: costas e bíceps, 62 min."
     },
     {
      "data": "2026-12-26",
@@ -1029,6 +1028,11 @@
     "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
    ],
    "musculacao": [
+    {
+     "data": "2026-12-25",
+     "treino": "costas",
+     "status": "feito"
+    },
     {
      "data": "2026-12-26",
      "treino": "perna",
@@ -1062,6 +1066,13 @@
   }
  ],
  "atividades": [
+  {
+   "data": "2026-12-25",
+   "nome": "Costas e bíceps",
+   "tipo": "forca",
+   "duracaoMin": 62,
+   "fc": 80
+  },
   {
    "data": "2026-12-24",
    "nome": "Tiros de VO2 6 × 3 min",
