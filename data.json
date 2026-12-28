@@ -1040,30 +1040,6 @@
     {
      "data": "2026-12-27",
      "treino": "perna",
-     "exercicios": [
-      {
-       "nome": "Agachamento ou leg press",
-       "series": "2 × 5",
-       "obs": "Pesado, com descanso de 2 a 3 min"
-      },
-      {
-       "nome": "Terra romeno",
-       "series": "2 × 6 a 8",
-       "obs": "Desça controlando, sem arredondar as costas"
-      },
-      {
-       "nome": "Mesa flexora",
-       "series": "2 × 8 a 10"
-      },
-      {
-       "nome": "Panturrilha em pé",
-       "series": "3 × 8 a 12"
-      },
-      {
-       "nome": "Prancha",
-       "series": "2 × 40 s"
-      }
-     ],
      "status": "feito"
     }
    ]
@@ -1241,6 +1217,24 @@
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
     "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
+   ],
+   "musculacao": [
+    {
+     "data": "2026-12-28",
+     "treino": "peito"
+    },
+    {
+     "data": "2026-12-30",
+     "treino": "costas"
+    },
+    {
+     "data": "2026-12-31",
+     "treino": "ombro"
+    },
+    {
+     "data": "2027-01-02",
+     "treino": "perna"
+    }
    ]
   }
  ],
@@ -1859,130 +1853,87 @@
   ],
   "treinos": [
    {
-    "id": "costas",
-    "nome": "Costas e bíceps",
-    "duracao": "cerca de 45 min",
-    "encaixe": "No dia do leve, de preferência depois da corrida.",
-    "exercicios": [
+    "id": "perna",
+    "nome": "Perna",
+    "musculos": [
      {
-      "nome": "Puxada na frente",
-      "series": "3 × 8 a 10"
+      "id": "quadriceps",
+      "nome": "Quadríceps",
+      "meta": 6,
+      "teto": 8
      },
      {
-      "nome": "Remada com o peito apoiado",
-      "series": "3 × 8 a 10",
-      "obs": "O apoio poupa a lombar para o limiar do dia seguinte"
+      "id": "posterior",
+      "nome": "Posterior",
+      "meta": 6,
+      "teto": 8
      },
      {
-      "nome": "Remada unilateral",
-      "series": "2 × 10 a 12"
-     },
-     {
-      "nome": "Rosca direta",
-      "series": "3 × 8 a 12"
-     },
-     {
-      "nome": "Rosca martelo",
-      "series": "2 × 10 a 12"
+      "id": "panturrilha",
+      "nome": "Panturrilha",
+      "meta": 4,
+      "teto": 8
      }
     ]
    },
    {
     "id": "peito",
     "nome": "Peito e tríceps",
-    "duracao": "cerca de 45 min",
-    "encaixe": "No dia do leve, depois da corrida. Não cansa a perna para os tiros do dia seguinte.",
-    "exercicios": [
+    "musculos": [
      {
-      "nome": "Supino reto",
-      "series": "3 × 6 a 10"
+      "id": "peito",
+      "nome": "Peito",
+      "meta": 10,
+      "teto": 14
      },
      {
-      "nome": "Supino inclinado com halteres",
-      "series": "3 × 8 a 10"
+      "id": "triceps",
+      "nome": "Tríceps",
+      "meta": 6,
+      "teto": 10
+     }
+    ]
+   },
+   {
+    "id": "costas",
+    "nome": "Costas e bíceps",
+    "musculos": [
+     {
+      "id": "costas",
+      "nome": "Costas",
+      "meta": 10,
+      "teto": 14
      },
      {
-      "nome": "Crucifixo na máquina",
-      "series": "2 × 10 a 12"
-     },
-     {
-      "nome": "Elevação lateral",
-      "series": "2 × 12 a 15"
-     },
-     {
-      "nome": "Tríceps na corda",
-      "series": "3 × 10 a 12"
+      "id": "biceps",
+      "nome": "Bíceps",
+      "meta": 6,
+      "teto": 10
      }
     ]
    },
    {
     "id": "ombro",
-    "nome": "Ombro e core",
-    "opcional": true,
-    "duracao": "cerca de 35 min",
-    "encaixe": "Opcional, depois dos tiros. Assim a sexta continua de folga total antes do longão.",
-    "exercicios": [
+    "nome": "Ombro",
+    "musculos": [
      {
-      "nome": "Desenvolvimento com halteres",
-      "series": "2 × 8 a 10"
-     },
-     {
-      "nome": "Elevação lateral",
-      "series": "3 × 12 a 15"
-     },
-     {
-      "nome": "Crucifixo inverso",
-      "series": "3 × 12 a 15"
-     },
-     {
-      "nome": "Abdominal na polia",
-      "series": "3 × 10 a 12"
-     },
-     {
-      "nome": "Prancha lateral",
-      "series": "2 × 30 s",
-      "obs": "De cada lado"
-     }
-    ]
-   },
-   {
-    "id": "perna",
-    "nome": "Perna",
-    "duracao": "cerca de 40 min",
-    "encaixe": "No dia do longão, umas 6 h ou mais depois. Domingo de folga e segunda leve dão tempo de recuperar até o limiar.",
-    "exercicios": [
-     {
-      "nome": "Agachamento ou leg press",
-      "series": "3 × 5",
-      "obs": "Pesado, com descanso de 2 a 3 min"
-     },
-     {
-      "nome": "Terra romeno",
-      "series": "3 × 6 a 8",
-      "obs": "Desça controlando, sem arredondar as costas"
-     },
-     {
-      "nome": "Mesa flexora",
-      "series": "2 × 8 a 10"
-     },
-     {
-      "nome": "Panturrilha em pé",
-      "series": "3 × 8 a 12"
-     },
-     {
-      "nome": "Prancha",
-      "series": "2 × 40 s"
+      "id": "ombro",
+      "nome": "Ombro",
+      "meta": 8,
+      "teto": 12
      }
     ]
    }
   ],
   "regras": [
-   "3 treinos são a base. O 4º, ombro e core, só entra se você estiver bem recuperado, e é o primeiro a sair.",
-   "Só 2 treinos na semana? Faça a perna e junte costas e peito num dia só: os 2 primeiros exercícios de cada.",
-   "Pare cada série quando ainda daria para fazer mais 2 repetições. Na perna, nunca vá até a falha.",
-   "Fez o máximo de repetições em todas as séries? Suba a carga no treino seguinte: 1 a 2 kg em cima, 2,5 a 5 kg na perna.",
-   "Mesmo dia: corrida primeiro, musculação depois.",
-   "Nada de perna na véspera de limiar, tiros, longão ou teste.",
+   "Conte só as séries pesadas, sem o aquecimento. Supino conta para peito e puxada conta para costas. Bíceps, tríceps e ombro já trabalham nelas, por isso a meta deles é menor.",
+   "Fazia menos séries que isso? Comece com umas 2 a menos por músculo e some 1 por semana até a meta.",
+   "Para subir carga: 2 ou 3 séries de 4 a 6 repetições no primeiro exercício do dia. Para massa: o resto de 6 a 12.",
+   "Pare quando ainda daria para fazer 1 ou 2 repetições. Na perna, pare com 2 sobrando, nunca até a falha.",
+   "Completou o máximo de repetições em todas as séries? Suba a carga no treino seguinte.",
+   "Mais de umas 10 séries do mesmo músculo num dia rende pouco. Passou disso, divida em 2 dias.",
+   "Semana apertada? O ombro é o primeiro a sair, porque os supinos já trabalham parte dele.",
+   "Mesmo dia: corrida primeiro, musculação depois. Perna, só umas 6 h depois, e nunca na véspera de limiar, tiros, longão ou teste.",
    "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
   ]
  }
