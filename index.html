@@ -344,8 +344,10 @@ button.dhead[aria-expanded=true] .l1{display:none}
 .mop{width:100%;min-height:50px;padding:8px 14px;border:0;background:none;font-size:15.5px;font-weight:800;text-align:left;cursor:pointer}
 .mtr.on .mop{color:var(--forca-ink)}
 .mser{padding:0 8px 8px 14px}
-.mser div{display:grid;grid-template-columns:minmax(0,1fr) 44px 34px 44px;align-items:center;font-size:14px;font-weight:700}
-.mser b{text-align:center;font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.mser div{display:grid;grid-template-columns:minmax(0,1fr) 44px 48px 44px;padding:3px 0;align-items:center;font-size:14px;font-weight:700}
+.mser small{display:block;font-size:12px;font-weight:600;color:var(--muted);line-height:1.25}
+.mser input{width:48px;height:40px;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);text-align:center;appearance:textfield;-moz-appearance:textfield;font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.mser input::-webkit-inner-spin-button{appearance:none;margin:0}
 .mpm{height:44px;border:0;background:none;color:var(--forca-ink);font-size:24px;font-weight:700;line-height:1;cursor:pointer}
 .mpm:disabled{opacity:.3}
 .mst{margin-top:12px}
@@ -920,6 +922,7 @@ function renderHist(){
 let marcas={};try{marcas=JSON.parse(localStorage.getItem('raia-musc'))||{}}catch(e){}
 const treinosMu=()=>(S.musc&&S.musc.treinos||[]).filter(x=>x.musculos);
 const lista=L=>L.length<2?L.join(''):`${L.slice(0,-1).join(', ')} e ${L[L.length-1]}`;
+const faltaTxt=(m,n)=>n>m.teto?`passou do teto de ${m.teto}`:n>=m.meta?'meta batida':n===m.meta-1?'falta 1':`faltam ${m.meta-n}`;
 const nSeries=n=>`${n} ${n===1?'série':'séries'}`;
 function feitoEm(d){
   if(marcas[d])return marcas[d];
@@ -954,17 +957,17 @@ function renderMusc(){
   if(!dias.includes(S.diaMu))S.diaMu=t;
   const dia=S.diaMu,f=feitoEm(dia),rel=S.ativ.find(a=>a.data===dia&&a.tipo==='forca');
   const quandoDia=dia===t?'hoje':dia===addDays(t,-1)?'ontem':longo(dia);
+  const W=semanaMusc(),naSemana=dia>=W.ini;
   const algum=T.some(x=>f[x.id]),semSeries=T.some(x=>f[x.id]&&!x.musculos.some(m=>+f[x.id][m.id]>0));
   let h=`<section class="card pad"><h2 class="big2 disp">O que você treinou?</h2>
     <div class="mdias" role="group" aria-label="Dia do treino">${dias.map(d=>{const x=parse(d),n=nomesEm(d);return `<button class="mdia${n?' tem':''}" type="button" data-dia="${d}" aria-pressed="${d===dia}" aria-label="${esc(`${DOWL[x.getDay()]}, ${x.getDate()} de ${MESL[x.getMonth()]}${n?': '+n:''}`)}">${esc(d===t?'Hoje':DOW[x.getDay()])}<b>${x.getDate()}</b><i></i></button>`}).join('')}</div>
-    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos uma série de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><b>${n}</b><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais uma série de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
-    <p class="muted small mst">${!algum?`Toque no treino que você fez ${esc(quandoDia)}.`:semSeries?'Falta informar quantas séries você fez.':'Ajuste para as séries que você fez de verdade.'}${rel&&rel.duracaoMin?` O relógio registrou ${esc(dur(rel.duracaoMin))}.`:''}</p>
+    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}${naSemana?`<small>${esc(faltaTxt(m,W.tot[m.id]||0))} na semana</small>`:''}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos uma série de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><input type="number" inputmode="numeric" min="0" max="30" value="${n}" ${k} aria-label="Séries de ${esc(m.nome.toLowerCase())}"><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais uma série de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
+    <p class="muted small mst">${!algum?`Toque no treino que você fez ${esc(quandoDia)}.`:semSeries?'Agora coloque quantas séries você fez de cada músculo.':'Já descontado do volume da semana.'}${rel&&rel.duracaoMin?` O relógio registrou ${esc(dur(rel.duracaoMin))}.`:''}</p>
   </section>`;
-  const W=semanaMusc();
   h+=`<section class="card"><h3 class="ch">Volume da semana, ${esc(faixa(W.ini,fimDe(W.ini)))}</h3>${T.map(x=>{
     const q=W.dias.filter(d=>feitoEm(d)[x.id]),p=q.length?null:proximoDia(x.id);
     const st=q.length?`Feito ${lista(q.map(diaCurto))}`:p?`Melhor dia: ${p===t?'hoje':diaCurto(p)}`:'';
-    return `<div class="vol3"><h4>${esc(x.nome)}<small>${esc(st)}</small></h4>${x.musculos.map(m=>{const n=W.tot[m.id]||0,c=n>m.teto?' passou':n>=m.meta?' cheio':'';return `<div class="vmus${c}"><p><span>${esc(m.nome)}</span><span><b>${n}</b> de ${nSeries(m.meta)}${n>m.teto?`, passou do teto de ${m.teto}`:''}</span></p><div class="barra"><i style="width:${Math.min(100,n/m.meta*100)}%"></i></div></div>`}).join('')}</div>`}).join('')}
+    return `<div class="vol3"><h4>${esc(x.nome)}<small>${esc(st)}</small></h4>${x.musculos.map(m=>{const n=W.tot[m.id]||0,c=n>m.teto?' passou':n>=m.meta?' cheio':'';return `<div class="vmus${c}"><p><span>${esc(m.nome)}</span><span><b>${n}</b> de ${nSeries(m.meta)}${n?`, ${faltaTxt(m,n)}`:''}</span></p><div class="barra"><i style="width:${Math.min(100,n/m.meta*100)}%"></i></div></div>`}).join('')}</div>`}).join('')}
     <div class="mcop"><button class="btnr" type="button" id="mcopia">Copiar para o Claude</button></div></section>`;
   const R=S.musc.regras||[];
   if(R.length)h+=sanfona('musc','Ganhar massa sem atrapalhar a corrida',`<ul class="rl">${R.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`,{n:R.length});
@@ -1128,6 +1131,11 @@ $('v-historico').addEventListener('click',e=>{
   if(abre){S.abertosAt.add(k);Som.abre()}else{S.abertosAt.delete(k);Som.fecha()}
   vib(5);
 });
+const limSeries=n=>Math.max(0,Math.min(30,Math.round(n)||0));
+function salvaMusc(f){
+  marcas[S.diaMu]=f;
+  try{localStorage.setItem('raia-musc',JSON.stringify(marcas))}catch(_){toast('Não deu para salvar neste celular.')}
+}
 $('v-musculacao').addEventListener('click',async e=>{
   if(e.target.closest('#mcopia')){
     const x=textoMusc();
@@ -1140,17 +1148,23 @@ $('v-musculacao').addEventListener('click',async e=>{
   if(dia)S.diaMu=dia;
   else{
     const f=JSON.parse(JSON.stringify(feitoEm(S.diaMu)));
-    if(m)f[t][m]=Math.max(0,Math.min(30,(+f[t][m]||0)+(+v)));
+    if(m)f[t][m]=limSeries((+f[t][m]||0)+(+v));
     else if(f[t])delete f[t];
-    // Começa com o que falta para a meta da semana; ele ajusta para o que fez.
-    else{const mesma=S.diaMu>=semanaDe(today()),tot=semanaMusc().tot;f[t]=Object.fromEntries(treinosMu().find(x=>x.id===t).musculos.map(x=>[x.id,mesma?Math.max(0,x.meta-(tot[x.id]||0)):x.meta]))}
-    marcas[S.diaMu]=f;
-    try{localStorage.setItem('raia-musc',JSON.stringify(marcas))}catch(_){toast('Não deu para salvar neste celular.')}
+    else f[t]=Object.fromEntries(treinosMu().find(x=>x.id===t).musculos.map(x=>[x.id,0]));
+    salvaMusc(f);
   }
   Som.toque();vib(6);
   renderMusc();renderHist();
   const q=dia?`.mdia[data-dia="${dia}"]`:m?`.mpm[data-m="${m}"][data-v="${v}"]`:`.mop[data-t="${t}"]`;
   $('v-musculacao').querySelector(q)?.focus({preventScroll:true});
+});
+$('v-musculacao').addEventListener('focusin',e=>{if(e.target.matches('.mser input'))e.target.select()});
+$('v-musculacao').addEventListener('change',e=>{
+  const c=e.target.closest('.mser input');if(!c)return;
+  const {t,m}=c.dataset,f=JSON.parse(JSON.stringify(feitoEm(S.diaMu)));
+  f[t][m]=limSeries(+c.value);salvaMusc(f);
+  // Espera o toque que tirou o foco do campo terminar antes de redesenhar.
+  setTimeout(()=>{const a=document.activeElement?.dataset||{},campo=document.activeElement?.matches?.('.mser input');renderMusc();renderHist();if(campo)$('v-musculacao').querySelector(`.mser input[data-m="${a.m}"]`)?.focus({preventScroll:true})},250);
 });
 $('strip').addEventListener('click',e=>{
   const b=e.target.closest('.sd');if(!b)return;

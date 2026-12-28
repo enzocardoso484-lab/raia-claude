@@ -1859,20 +1859,20 @@
      {
       "id": "quadriceps",
       "nome": "Quadríceps",
-      "meta": 5,
+      "meta": 6,
       "teto": 8
      },
      {
       "id": "posterior",
       "nome": "Posterior",
-      "meta": 5,
+      "meta": 6,
       "teto": 8
      },
      {
       "id": "panturrilha",
       "nome": "Panturrilha",
-      "meta": 3,
-      "teto": 6
+      "meta": 4,
+      "teto": 8
      }
     ]
    },
@@ -1883,14 +1883,14 @@
      {
       "id": "peito",
       "nome": "Peito",
-      "meta": 8,
-      "teto": 12
+      "meta": 10,
+      "teto": 14
      },
      {
       "id": "triceps",
       "nome": "Tríceps",
-      "meta": 4,
-      "teto": 8
+      "meta": 6,
+      "teto": 10
      }
     ]
    },
@@ -1902,13 +1902,13 @@
       "id": "costas",
       "nome": "Costas",
       "meta": 10,
-      "teto": 12
+      "teto": 14
      },
      {
       "id": "biceps",
       "nome": "Bíceps",
-      "meta": 4,
-      "teto": 8
+      "meta": 6,
+      "teto": 10
      }
     ]
    },
@@ -1919,21 +1919,21 @@
      {
       "id": "ombro",
       "nome": "Ombro",
-      "meta": 6,
-      "teto": 10
+      "meta": 8,
+      "teto": 12
      }
     ]
    }
   ],
   "regras": [
-   "Conte só as séries pesadas, sem o aquecimento. Supino conta para peito e puxada conta para costas: tríceps e bíceps já ganham com elas, por isso a meta deles é menor.",
-   "Treinou o mesmo grupo em 2 dias? Divida as séries da semana entre eles.",
-   "Semana apertada? O ombro é o primeiro a sair, porque os supinos já trabalham parte dele.",
-   "Faça de 6 a 12 repetições e pare quando ainda daria para fazer 1 ou 2. Na perna, pare com 2 sobrando, nunca até a falha.",
+   "Conte só as séries pesadas, sem o aquecimento. Supino conta para peito e puxada conta para costas. Bíceps, tríceps e ombro já trabalham nelas, por isso a meta deles é menor.",
+   "Fazia menos séries que isso? Comece com umas 2 a menos por músculo e some 1 por semana até a meta.",
+   "Para subir carga: 2 ou 3 séries de 4 a 6 repetições no primeiro exercício do dia. Para massa: o resto de 6 a 12.",
+   "Pare quando ainda daria para fazer 1 ou 2 repetições. Na perna, pare com 2 sobrando, nunca até a falha.",
    "Completou o máximo de repetições em todas as séries? Suba a carga no treino seguinte.",
-   "Está recuperando bem? Some 1 ou 2 séries por semana em peito ou costas, até 12. A perna fica como está.",
-   "Mesmo dia: corrida primeiro, musculação depois. Perna, só umas 6 h depois.",
-   "Nada de perna na véspera de limiar, tiros, longão ou teste.",
+   "Mais de umas 10 séries do mesmo músculo num dia rende pouco. Passou disso, divida em 2 dias.",
+   "Semana apertada? O ombro é o primeiro a sair, porque os supinos já trabalham parte dele.",
+   "Mesmo dia: corrida primeiro, musculação depois. Perna, só umas 6 h depois, e nunca na véspera de limiar, tiros, longão ou teste.",
    "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
   ]
  }
