@@ -961,7 +961,7 @@ function renderMusc(){
   const algum=T.some(x=>f[x.id]),semSeries=T.some(x=>f[x.id]&&!x.musculos.some(m=>+f[x.id][m.id]>0));
   let h=`<section class="card pad"><h2 class="big2 disp">O que você treinou?</h2>
     <div class="mdias" role="group" aria-label="Dia do treino">${dias.map(d=>{const x=parse(d),n=nomesEm(d);return `<button class="mdia${n?' tem':''}" type="button" data-dia="${d}" aria-pressed="${d===dia}" aria-label="${esc(`${DOWL[x.getDay()]}, ${x.getDate()} de ${MESL[x.getMonth()]}${n?': '+n:''}`)}">${esc(d===t?'Hoje':DOW[x.getDay()])}<b>${x.getDate()}</b><i></i></button>`}).join('')}</div>
-    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}${naSemana?`<small>${esc(faltaTxt(m,W.tot[m.id]||0))} na semana</small>`:''}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos uma série de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><input type="number" inputmode="numeric" min="0" max="30" value="${n}" ${k} aria-label="Séries de ${esc(m.nome.toLowerCase())}"><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais uma série de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
+    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}${naSemana?`<small>${esc(faltaTxt(m,W.tot[m.id]||0))} na semana</small>`:''}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos 3 séries de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><input type="number" inputmode="numeric" min="0" max="30" value="${n}" ${k} aria-label="Séries de ${esc(m.nome.toLowerCase())}"><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais 3 séries de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
     <p class="muted small mst">${!algum?`Toque no treino que você fez ${esc(quandoDia)}.`:semSeries?'Agora coloque quantas séries você fez de cada músculo.':'Já descontado do volume da semana.'}${rel&&rel.duracaoMin?` O relógio registrou ${esc(dur(rel.duracaoMin))}.`:''}</p>
   </section>`;
   h+=`<section class="card"><h3 class="ch">Volume da semana, ${esc(faixa(W.ini,fimDe(W.ini)))}</h3>${T.map(x=>{
@@ -1148,7 +1148,7 @@ $('v-musculacao').addEventListener('click',async e=>{
   if(dia)S.diaMu=dia;
   else{
     const f=JSON.parse(JSON.stringify(feitoEm(S.diaMu)));
-    if(m)f[t][m]=limSeries((+f[t][m]||0)+(+v));
+    if(m){const n=+f[t][m]||0;f[t][m]=limSeries(v>0?(Math.floor(n/3)+1)*3:(Math.ceil(n/3)-1)*3)} // de 3 em 3; digitando, vale qualquer número
     else if(f[t])delete f[t];
     else f[t]=Object.fromEntries(treinosMu().find(x=>x.id===t).musculos.map(x=>[x.id,0]));
     salvaMusc(f);
