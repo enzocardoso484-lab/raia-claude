@@ -1021,7 +1021,7 @@
      "linhas": [
       "Dia seguinte ao longão"
      ],
-     "nota": "Musculação à noite, 63 min."
+     "nota": "Musculação à noite: perna, 63 min."
     }
    ],
    "regras": [
@@ -1038,9 +1038,8 @@
      "status": "feito"
     },
     {
-     "data": "2026-12-26",
+     "data": "2026-12-27",
      "treino": "perna",
-     "nota": "A partir das 16h, porque o longão terminou perto das 10h. Com 2 séries a menos e sem ir até a falha. Se a perna estiver pesada ou você ainda estiver abatido do calor, pule.",
      "exercicios": [
       {
        "nome": "Agachamento ou leg press",
@@ -1064,7 +1063,8 @@
        "nome": "Prancha",
        "series": "2 × 40 s"
       }
-     ]
+     ],
+     "status": "feito"
     }
    ]
   },
@@ -1258,7 +1258,7 @@
   },
   {
    "data": "2026-12-27",
-   "nome": "Força",
+   "nome": "Perna",
    "tipo": "forca",
    "duracaoMin": 63,
    "fc": 90
