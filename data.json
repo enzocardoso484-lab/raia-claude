@@ -1217,6 +1217,24 @@
     "Dor que muda a passada: pare e avise.",
     "Dormiu menos de 6h: encurte para 30 a 40 min.",
     "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
+   ],
+   "musculacao": [
+    {
+     "data": "2026-12-28",
+     "treino": "peito"
+    },
+    {
+     "data": "2026-12-30",
+     "treino": "costas"
+    },
+    {
+     "data": "2026-12-31",
+     "treino": "ombro"
+    },
+    {
+     "data": "2027-01-02",
+     "treino": "perna"
+    }
    ]
   }
  ],
@@ -1825,6 +1843,10 @@
     "treino": "peito"
    },
    {
+    "dia": 4,
+    "treino": "ombro"
+   },
+   {
     "dia": 6,
     "treino": "perna"
    }
@@ -1889,11 +1911,24 @@
       "teto": 8
      }
     ]
+   },
+   {
+    "id": "ombro",
+    "nome": "Ombro",
+    "musculos": [
+     {
+      "id": "ombro",
+      "nome": "Ombro",
+      "meta": 6,
+      "teto": 10
+     }
+    ]
    }
   ],
   "regras": [
    "Conte só as séries pesadas, sem o aquecimento. Supino conta para peito e puxada conta para costas: tríceps e bíceps já ganham com elas, por isso a meta deles é menor.",
    "Treinou o mesmo grupo em 2 dias? Divida as séries da semana entre eles.",
+   "Semana apertada? O ombro é o primeiro a sair, porque os supinos já trabalham parte dele.",
    "Faça de 6 a 12 repetições e pare quando ainda daria para fazer 1 ou 2. Na perna, pare com 2 sobrando, nunca até a falha.",
    "Completou o máximo de repetições em todas as séries? Suba a carga no treino seguinte.",
    "Está recuperando bem? Some 1 ou 2 séries por semana em peito ou costas, até 12. A perna fica como está.",
