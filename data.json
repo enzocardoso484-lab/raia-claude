@@ -1936,10 +1936,16 @@
     "nome": "Ombro",
     "musculos": [
      {
-      "id": "ombro",
-      "nome": "Ombro",
-      "meta": 8,
-      "teto": 12
+      "id": "ombro_lateral",
+      "nome": "Lateral",
+      "meta": 6,
+      "teto": 10
+     },
+     {
+      "id": "ombro_posterior",
+      "nome": "Posterior",
+      "meta": 4,
+      "teto": 8
      }
     ]
    }
@@ -1951,7 +1957,7 @@
    "Pare quando ainda daria para fazer 1 ou 2 repetições. Na perna, pare com 2 sobrando, nunca até a falha.",
    "Completou o máximo de repetições em todas as séries? Suba a carga no treino seguinte.",
    "Mais de umas 10 séries do mesmo músculo num dia rende pouco. Passou disso, divida em 2 dias.",
-   "Semana apertada? O ombro é o primeiro a sair, porque os supinos já trabalham parte dele.",
+   "Semana apertada? O ombro é o primeiro a sair: a parte da frente já trabalha nos supinos, e a posterior, nas remadas.",
    "Mesmo dia: corrida primeiro, musculação depois. Perna, só umas 6 h depois, e nunca na véspera de limiar, tiros, longão ou teste.",
    "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
   ]
