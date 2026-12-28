@@ -332,13 +332,37 @@ button.dhead[aria-expanded=true] .l1{display:none}
 .nt{font-size:12.5px;color:var(--muted);margin-top:3px}
 
 /* musculação */
-.exs{list-style:none;margin:14px 0 0;padding:0}
-.exs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:8px 0}
-.exs li+li{border-top:1px solid var(--line)}
-.exs span{font-weight:700;font-size:14.5px;color:var(--ink)}
-.exs b{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.exs small{grid-column:1/-1;font-size:12.5px;color:var(--muted);font-weight:600}
-.dbin .exs{margin-top:2px}
+.mdias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:14px}
+.mdia{display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 0 8px;border:0;border-radius:14px;background:none;cursor:pointer;font-size:12px;font-weight:700;color:var(--muted)}
+.mdia b{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:17px;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
+.mdia i{width:6px;height:6px;margin-top:3px;border-radius:50%}
+.mdia.tem i{background:var(--forca)}
+.mdia[aria-pressed=true]{background:var(--surface2)}
+.mops{display:grid;gap:8px;margin-top:12px}
+.mtr{border:2px solid var(--line);border-radius:16px;transition:background-color .2s,border-color .2s}
+.mtr.on{background:var(--forca-bg);border-color:var(--forca)}
+.mop{width:100%;min-height:50px;padding:8px 14px;border:0;background:none;font-size:15.5px;font-weight:800;text-align:left;cursor:pointer}
+.mtr.on .mop{color:var(--forca-ink)}
+.mser{padding:0 8px 8px 14px}
+.mser div{display:grid;grid-template-columns:minmax(0,1fr) 44px 34px 44px;align-items:center;font-size:14px;font-weight:700}
+.mser b{text-align:center;font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.mpm{height:44px;border:0;background:none;color:var(--forca-ink);font-size:24px;font-weight:700;line-height:1;cursor:pointer}
+.mpm:disabled{opacity:.3}
+.mst{margin-top:12px}
+.vol3{padding:4px 18px 8px}
+.vol3+.vol3{border-top:1px solid var(--line);padding-top:12px}
+.vol3 h4{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:0 0 4px;font-size:15px;font-weight:800}
+.vol3 h4 small{font-size:12.5px;color:var(--muted);font-weight:700;text-align:right}
+.vmus{padding:5px 0 7px;font-size:13.5px;font-weight:600}
+.vmus p{display:flex;justify-content:space-between;gap:12px}
+.vmus b{font-weight:800;font-variant-numeric:tabular-nums}
+.vmus .barra{height:6px;margin-top:4px;border-radius:99px;background:var(--line);overflow:hidden}
+.vmus .barra i{display:block;height:100%;border-radius:inherit;background:var(--forca)}
+.vmus.cheio .barra i{background:var(--leve)}
+.vmus.passou .barra i{background:var(--forte)}
+.vmus.passou b{color:var(--forte-ink)}
+.mcop{padding:4px 18px 18px}
+.mcop .btnr{width:100%}
 
 /* plano */
 .tj h2{font-size:clamp(26px,8vw,34px);line-height:1.05;margin-top:4px}
@@ -551,7 +575,7 @@ button.dhead[aria-expanded=true] .l1{display:none}
 
 <script>
 {
-const VERSAO='3.2';
+const VERSAO='3.3';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -588,7 +612,7 @@ const isRun=a=>!['forca','campo','folga'].includes(a.tipo);
 const same=(a,b)=>String(a||b||'').toLowerCase().startsWith(String(b||'').toLowerCase());
 const sanfona=(k,titulo,corpo,{n=0,aberta=false}={})=>{const ab=S.sanf[k]??aberta;return `<section class="card rcard${ab?' open':''}" data-ac="${esc(k)}"><button class="rhead" type="button" aria-expanded="${ab}"><span><b>${esc(titulo)}</b>${n?`<span class="n">${n}</span>`:''}</span>${CHEV}</button><div class="dbody"><div class="dbin"><div>${corpo}</div></div></div></section>`};
 const CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-const S={estado:null,semanas:[],ativ:[],wi:null,view:null,abertos:new Set(),abertosAt:new Set(),abertosMu:new Set(),wkAbertas:new Set(),wkFechadas:new Set(),fechados:new Set(),sanf:{},carregando:null,offline:false,err:'',texto:null,tok:0,vistos:new Set(),pronto:false,correu:false,nextKey:null,ultArrasto:0,ultimaBusca:0,trocando:false,avisou:false,aoDados:null,heroN:1,heroP:0};
+const S={estado:null,semanas:[],ativ:[],wi:null,view:null,abertos:new Set(),abertosAt:new Set(),diaMu:null,wkAbertas:new Set(),wkFechadas:new Set(),fechados:new Set(),sanf:{},carregando:null,offline:false,err:'',texto:null,tok:0,vistos:new Set(),pronto:false,correu:false,nextKey:null,ultArrasto:0,ultimaBusca:0,trocando:false,avisou:false,aoDados:null,heroN:1,heroP:0};
 const ciclo=()=>{const i=S.estado?.inicioCiclo;return i?S.ativ.filter(a=>a.data>=i):S.ativ};
 
 /* ---------- som e vibração ---------- */
@@ -886,43 +910,74 @@ function renderHist(){
     const wk=S.semanas.find(x=>x.inicio===k),P=wk?pctSemana(wk):null;
     const kmS=r.reduce((s,a)=>s+kmDe(a),0);
     const ab=S.wkAbertas.has(k)||(!S.wkFechadas.has(k)&&k===atual);
-    const forca=f.length?`<p class="frc"><b>Força</b> ${f.map(a=>`${esc(DOW[parse(a.data).getDay()].toLowerCase())} ${parse(a.data).getDate()}${a.duracaoMin?` (${esc(dur(a.duracaoMin))})`:''}`).join(', ')}</p>`:'';
+    const forca=f.length?`<p class="frc"><b>Força</b> ${f.map(a=>`${esc(DOW[parse(a.data).getDay()].toLowerCase())} ${parse(a.data).getDate()}${nomesEm(a.data)?` ${esc(nomesEm(a.data).toLowerCase())}`:''}${a.duracaoMin?` (${esc(dur(a.duracaoMin))})`:''}`).join(', ')}</p>`:'';
     h+=`<section class="card wgrp${ab?' open':''}" data-k="${esc(k)}"><button class="whead" type="button" aria-expanded="${ab}"><span class="wn"><b>${esc(nomeSem(k))}</b><small>${esc(faixa(k,fimDe(k)))}, ${r.length} ${r.length===1?'corrida':'corridas'}</small></span><span class="wst"><span>${km(kmS)} km</span>${P?`<span>${P.pct}% feito</span>`:''}</span>${CHEV}</button><div class="dbody"><div class="dbin"><div><ul class="acts">${[...r,...o].map(actHTML).join('')}</ul>${forca}</div></div></div></section>`;
   }
   box.innerHTML=h;
 }
 
-/* Musculação: os dias vêm de `semanas[].musculacao`; sem isso, do padrão em `musculacao.padrao`. */
-function sessoesMusc(){
-  const M=S.musc,t=today(),out=[];
-  for(let k=semanaDe(t),i=0;i<3;i++,k=addDays(fimDe(k),1)){
-    const w=S.semanas.find(x=>x.inicio===k);
-    if(w&&Array.isArray(w.musculacao)){out.push(...w.musculacao);continue}
-    for(let d=k;d<=fimDe(k);d=addDays(d,1))for(const p of M.padrao||[])if(p.dia===parse(d).getDay())out.push({data:d,treino:p.treino});
-  }
-  return out.map(x=>({...x,t:(M.treinos||[]).find(y=>y.id===x.treino)})).filter(x=>x.t).sort((a,b)=>a.data<b.data?-1:1);
+/* Musculação. O que ele marca fica só neste celular ('raia-musc': {data: {treino: {músculo: séries}}}) e vale mais que o data.json. */
+let marcas={};try{marcas=JSON.parse(localStorage.getItem('raia-musc'))||{}}catch(e){}
+const treinosMu=()=>(S.musc&&S.musc.treinos||[]).filter(x=>x.musculos);
+const lista=L=>L.length<2?L.join(''):`${L.slice(0,-1).join(', ')} e ${L[L.length-1]}`;
+const nSeries=n=>`${n} ${n===1?'série':'séries'}`;
+function feitoEm(d){
+  if(marcas[d])return marcas[d];
+  const o={};
+  for(const w of S.semanas)for(const x of w.musculacao||[])if(x.data===d&&x.status==='feito')o[x.treino]=x.series||{};
+  return o;
 }
-const exsHTML=L=>`<ul class="exs">${(L||[]).map(x=>`<li><span>${esc(x.nome)}</span><b>${esc(x.series)}</b>${x.obs?`<small>${esc(x.obs)}</small>`:''}</li>`).join('')}</ul>`;
+const nomesEm=d=>{const f=feitoEm(d);return lista(treinosMu().filter(t=>f[t.id]).map((t,i)=>i?t.nome.toLowerCase():t.nome))};
+// Próximo dia sugerido para o treino: `semanas[].musculacao` ou, sem isso, `musculacao.padrao`.
+function proximoDia(id){
+  for(let d=today(),i=0;i<14;i++,d=addDays(d,1)){
+    if(Object.keys(feitoEm(d)).length)continue;
+    const w=S.semanas.find(x=>x.inicio<=d&&d<=x.fim);
+    const L=w&&Array.isArray(w.musculacao)?w.musculacao.filter(x=>x.data===d&&(!x.status||x.status==='pendente')):(S.musc.padrao||[]).filter(x=>x.dia===parse(d).getDay());
+    if(L.some(x=>x.treino===id))return d;
+  }
+  return null;
+}
+function semanaMusc(){
+  const t=today(),ini=semanaDe(t),dias=[],tot={};
+  for(let d=ini;d<=t;d=addDays(d,1)){
+    dias.push(d);
+    for(const m of Object.values(feitoEm(d)))for(const [k,n] of Object.entries(m))tot[k]=(tot[k]||0)+(+n||0);
+  }
+  return {ini,dias,tot};
+}
+const diaCurto=d=>`${DOW[parse(d).getDay()].toLowerCase()} ${parse(d).getDate()}`;
 function renderMusc(){
-  const box=$('v-musculacao'),M=S.musc;
-  if(!M||!(M.treinos||[]).length){box.innerHTML=S.estado?msg('Sem treino de musculação','Peça ao Claude para montar a sugestão da semana.'):vazio();return}
-  const t=today(),feitas=S.ativ.filter(a=>a.tipo==='forca'&&a.data>=semanaDe(t)&&a.data<=t).reverse();
-  const L=sessoesMusc().filter(x=>x.data>=t&&(!x.status||x.status==='pendente')&&!feitas.some(a=>a.data===x.data));
-  const p=L[0],q=p?quando(p.data):'';
-  let h='';
-  if(p)h+=`<article class="next" style="--bar:var(--forca)">
-    <p class="nwhen"><span>Próxima musculação</span>${q?`<span class="now">${esc(q)}</span>`:''}<span>${esc(longo(p.data))}</span></p>
-    <h2 class="disp">${esc(p.t.nome)}${p.t.opcional?' <span class="pill forca">Opcional</span>':''}</h2>
-    <p class="nmain">${esc(p.t.duracao||'')}</p>
-    ${p.nota||p.t.encaixe?`<p class="nnote">${esc(p.nota||p.t.encaixe)}</p>`:''}
-    ${exsHTML(p.exercicios||p.t.exercicios)}
-  </article>`;
-  h+=`<p class="muted small center">${feitas.length?`Feito nesta semana: ${feitas.map(a=>`${esc(DOW[parse(a.data).getDay()].toLowerCase())} ${parse(a.data).getDate()}${a.duracaoMin?` (${esc(dur(a.duracaoMin))})`:''}`).join(', ')}`:'Nenhuma musculação registrada nesta semana ainda.'}</p>`;
-  // Um cartão por treino, na data em que ele volta a aparecer.
-  const resto=[];for(const x of L.slice(1))if(x.treino!==p.treino&&!resto.some(y=>y.treino===x.treino))resto.push(x);
-  if(resto.length)h+=`<h3 class="sech">Depois vem</h3><section class="card"><ul class="acts">${resto.map(x=>{const ab=S.abertosMu.has(x.treino);return `<li class="act tem${ab?' open':''}" data-k="${esc(x.treino)}" style="--bar:var(--forca)"><button class="ahead" type="button" aria-expanded="${ab}">${badge(x.data,true)}<div class="dc"><p class="nm">${esc(x.t.nome)}${x.t.opcional?'<span class="pill forca">Opcional</span>':''}</p><p class="mt"><span>${esc(x.t.duracao||'')}</span></p></div>${CHEV}</button><div class="dbody"><div class="dbin"><div>${x.nota||x.t.encaixe?`<p>${esc(x.nota||x.t.encaixe)}</p>`:''}${exsHTML(x.exercicios||x.t.exercicios)}</div></div></div></li>`}).join('')}</ul></section>`;
-  if((M.regras||[]).length)h+=sanfona('musc','Evoluir sem atrapalhar a corrida',`<ul class="rl">${M.regras.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`,{n:M.regras.length});
+  const box=$('v-musculacao'),T=treinosMu(),t=today();
+  if(!T.length){box.innerHTML=S.estado?msg('Sem musculação','Peça ao Claude para montar o volume da semana.'):vazio();return}
+  const dias=Array.from({length:7},(_,i)=>addDays(t,i-6));
+  if(!dias.includes(S.diaMu))S.diaMu=t;
+  const dia=S.diaMu,f=feitoEm(dia),rel=S.ativ.find(a=>a.data===dia&&a.tipo==='forca');
+  const quandoDia=dia===t?'hoje':dia===addDays(t,-1)?'ontem':longo(dia);
+  const algum=T.some(x=>f[x.id]),semSeries=T.some(x=>f[x.id]&&!x.musculos.some(m=>+f[x.id][m.id]>0));
+  let h=`<section class="card pad"><h2 class="big2 disp">O que você treinou?</h2>
+    <div class="mdias" role="group" aria-label="Dia do treino">${dias.map(d=>{const x=parse(d),n=nomesEm(d);return `<button class="mdia${n?' tem':''}" type="button" data-dia="${d}" aria-pressed="${d===dia}" aria-label="${esc(`${DOWL[x.getDay()]}, ${x.getDate()} de ${MESL[x.getMonth()]}${n?': '+n:''}`)}">${esc(d===t?'Hoje':DOW[x.getDay()])}<b>${x.getDate()}</b><i></i></button>`}).join('')}</div>
+    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos uma série de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><b>${n}</b><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais uma série de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
+    <p class="muted small mst">${!algum?`Toque no treino que você fez ${esc(quandoDia)}.`:semSeries?'Falta informar quantas séries você fez.':'Ajuste para as séries que você fez de verdade.'}${rel&&rel.duracaoMin?` O relógio registrou ${esc(dur(rel.duracaoMin))}.`:''}</p>
+  </section>`;
+  const W=semanaMusc();
+  h+=`<section class="card"><h3 class="ch">Volume da semana, ${esc(faixa(W.ini,fimDe(W.ini)))}</h3>${T.map(x=>{
+    const q=W.dias.filter(d=>feitoEm(d)[x.id]),p=q.length?null:proximoDia(x.id);
+    const st=q.length?`Feito ${lista(q.map(diaCurto))}`:p?`Melhor dia: ${p===t?'hoje':diaCurto(p)}`:'';
+    return `<div class="vol3"><h4>${esc(x.nome)}<small>${esc(st)}</small></h4>${x.musculos.map(m=>{const n=W.tot[m.id]||0,c=n>m.teto?' passou':n>=m.meta?' cheio':'';return `<div class="vmus${c}"><p><span>${esc(m.nome)}</span><span><b>${n}</b> de ${nSeries(m.meta)}${n>m.teto?`, passou do teto de ${m.teto}`:''}</span></p><div class="barra"><i style="width:${Math.min(100,n/m.meta*100)}%"></i></div></div>`}).join('')}</div>`}).join('')}
+    <div class="mcop"><button class="btnr" type="button" id="mcopia">Copiar para o Claude</button></div></section>`;
+  const R=S.musc.regras||[];
+  if(R.length)h+=sanfona('musc','Ganhar massa sem atrapalhar a corrida',`<ul class="rl">${R.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`,{n:R.length});
   box.innerHTML=h;
+}
+// Texto com os últimos 7 dias, para colar no chat: o Claude não lê o que fica salvo no celular.
+function textoMusc(){
+  const L=[];
+  for(let i=6;i>=0;i--){
+    const d=addDays(today(),-i),f=feitoEm(d);
+    for(const x of treinosMu())if(f[x.id])L.push(`${dm(d)}: ${x.nome} (${x.musculos.some(m=>+f[x.id][m.id]>0)?x.musculos.map(m=>`${m.nome.toLowerCase()} ${+f[x.id][m.id]||0}`).join(', '):'séries não informadas'})`);
+  }
+  return L.length?`Musculação dos últimos 7 dias, em séries:\n${L.join('\n')}`:'';
 }
 
 function trajHTML(e){
@@ -1073,12 +1128,29 @@ $('v-historico').addEventListener('click',e=>{
   if(abre){S.abertosAt.add(k);Som.abre()}else{S.abertosAt.delete(k);Som.fecha()}
   vib(5);
 });
-$('v-musculacao').addEventListener('click',e=>{
-  const b=e.target.closest('button.ahead');if(!b)return;
-  const li=b.closest('.act'),k=li.dataset.k,abre=!li.classList.contains('open');
-  li.classList.toggle('open',abre);b.setAttribute('aria-expanded',String(abre));
-  if(abre){S.abertosMu.add(k);Som.abre()}else{S.abertosMu.delete(k);Som.fecha()}
-  vib(5);
+$('v-musculacao').addEventListener('click',async e=>{
+  if(e.target.closest('#mcopia')){
+    const x=textoMusc();
+    if(!x){Som.limite();toast('Marque um treino primeiro.');return}
+    try{await navigator.clipboard.writeText(x);Som.sucesso();vib(8);toast('Copiado. Cole no chat com o Claude.')}catch(_){Som.erro();toast('Não deu para copiar neste celular.')}
+    return;
+  }
+  const b=e.target.closest('.mdia,.mop,.mpm');if(!b)return;
+  const {dia,t,m,v}=b.dataset;
+  if(dia)S.diaMu=dia;
+  else{
+    const f=JSON.parse(JSON.stringify(feitoEm(S.diaMu)));
+    if(m)f[t][m]=Math.max(0,Math.min(30,(+f[t][m]||0)+(+v)));
+    else if(f[t])delete f[t];
+    // Começa com o que falta para a meta da semana; ele ajusta para o que fez.
+    else{const mesma=S.diaMu>=semanaDe(today()),tot=semanaMusc().tot;f[t]=Object.fromEntries(treinosMu().find(x=>x.id===t).musculos.map(x=>[x.id,mesma?Math.max(0,x.meta-(tot[x.id]||0)):x.meta]))}
+    marcas[S.diaMu]=f;
+    try{localStorage.setItem('raia-musc',JSON.stringify(marcas))}catch(_){toast('Não deu para salvar neste celular.')}
+  }
+  Som.toque();vib(6);
+  renderMusc();renderHist();
+  const q=dia?`.mdia[data-dia="${dia}"]`:m?`.mpm[data-m="${m}"][data-v="${v}"]`:`.mop[data-t="${t}"]`;
+  $('v-musculacao').querySelector(q)?.focus({preventScroll:true});
 });
 $('strip').addEventListener('click',e=>{
   const b=e.target.closest('.sd');if(!b)return;
