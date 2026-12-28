@@ -365,6 +365,13 @@ button.dhead[aria-expanded=true] .l1{display:none}
 .vmus.passou b{color:var(--forte-ink)}
 .mcop{padding:4px 18px 18px}
 .mcop .btnr{width:100%}
+.mcop>p{font-size:13px;font-weight:600;color:var(--muted);text-align:center}
+.mcop>p b{color:var(--leve-ink);font-weight:800}
+.mcop>p.ruim b{color:var(--forte-ink)}
+.mlink{display:block;width:100%;min-height:44px;margin-top:4px;border:0;background:none;color:var(--hot);font-size:13.5px;font-weight:800;cursor:pointer}
+.mliga ol{margin:0 0 12px;padding-left:20px;display:grid;gap:6px;font-size:13.5px}
+.mliga a{color:var(--hot);font-weight:800}
+.mliga input{width:100%;height:48px;margin-bottom:10px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:inherit}
 
 /* plano */
 .tj h2{font-size:clamp(26px,8vw,34px);line-height:1.05;margin-top:4px}
@@ -577,7 +584,7 @@ button.dhead[aria-expanded=true] .l1{display:none}
 
 <script>
 {
-const VERSAO='3.3';
+const VERSAO='3.4';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -922,7 +929,7 @@ function renderHist(){
 let marcas={};try{marcas=JSON.parse(localStorage.getItem('raia-musc'))||{}}catch(e){}
 const treinosMu=()=>(S.musc&&S.musc.treinos||[]).filter(x=>x.musculos);
 const lista=L=>L.length<2?L.join(''):`${L.slice(0,-1).join(', ')} e ${L[L.length-1]}`;
-const faltaTxt=(m,n)=>n>m.teto?`passou do teto de ${m.teto}`:n>=m.meta?'meta batida':n===m.meta-1?'falta 1':`faltam ${m.meta-n}`;
+const faltaTxt=(m,n,meta)=>n>m.teto?`passou do teto de ${m.teto}`:n>=meta?'meta batida':n===meta-1?'falta 1':`faltam ${meta-n}`;
 const nSeries=n=>`${n} ${n===1?'série':'séries'}`;
 function feitoEm(d){
   if(marcas[d])return marcas[d];
@@ -947,7 +954,8 @@ function semanaMusc(){
     dias.push(d);
     for(const m of Object.values(feitoEm(d)))for(const [k,n] of Object.entries(m))tot[k]=(tot[k]||0)+(+n||0);
   }
-  return {ini,dias,tot};
+  const w=S.semanas.find(x=>x.inicio===ini),meta=m=>w?.metas?.[m.id]??m.meta;
+  return {ini,dias,tot,meta};
 }
 const diaCurto=d=>`${DOW[parse(d).getDay()].toLowerCase()} ${parse(d).getDate()}`;
 function renderMusc(){
@@ -961,19 +969,76 @@ function renderMusc(){
   const algum=T.some(x=>f[x.id]),semSeries=T.some(x=>f[x.id]&&!x.musculos.some(m=>+f[x.id][m.id]>0));
   let h=`<section class="card pad"><h2 class="big2 disp">O que você treinou?</h2>
     <div class="mdias" role="group" aria-label="Dia do treino">${dias.map(d=>{const x=parse(d),n=nomesEm(d);return `<button class="mdia${n?' tem':''}" type="button" data-dia="${d}" aria-pressed="${d===dia}" aria-label="${esc(`${DOWL[x.getDay()]}, ${x.getDate()} de ${MESL[x.getMonth()]}${n?': '+n:''}`)}">${esc(d===t?'Hoje':DOW[x.getDay()])}<b>${x.getDate()}</b><i></i></button>`}).join('')}</div>
-    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}${naSemana?`<small>${esc(faltaTxt(m,W.tot[m.id]||0))} na semana</small>`:''}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos uma série de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><input type="number" inputmode="numeric" min="0" max="30" value="${n}" ${k} aria-label="Séries de ${esc(m.nome.toLowerCase())}"><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais uma série de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
+    <div class="mops" role="group" aria-label="Treino de ${esc(quandoDia)}">${T.map(x=>{const on=!!f[x.id];return `<div class="mtr${on?' on':''}"><button class="mop" type="button" data-t="${esc(x.id)}" aria-pressed="${on}">${esc(x.nome)}</button>${on?`<div class="mser">${x.musculos.map(m=>{const n=+f[x.id][m.id]||0,k=`data-t="${esc(x.id)}" data-m="${esc(m.id)}"`;return `<div><span>${esc(m.nome)}${naSemana?`<small>${esc(faltaTxt(m,W.tot[m.id]||0,W.meta(m)))} na semana</small>`:''}</span><button class="mpm" type="button" ${k} data-v="-1" aria-label="Menos 3 séries de ${esc(m.nome.toLowerCase())}"${n?'':' disabled'}>−</button><input type="number" inputmode="numeric" min="0" max="30" value="${n}" ${k} aria-label="Séries de ${esc(m.nome.toLowerCase())}"><button class="mpm" type="button" ${k} data-v="1" aria-label="Mais 3 séries de ${esc(m.nome.toLowerCase())}">+</button></div>`}).join('')}</div>`:''}</div>`}).join('')}</div>
     <p class="muted small mst">${!algum?`Toque no treino que você fez ${esc(quandoDia)}.`:semSeries?'Agora coloque quantas séries você fez de cada músculo.':'Já descontado do volume da semana.'}${rel&&rel.duracaoMin?` O relógio registrou ${esc(dur(rel.duracaoMin))}.`:''}</p>
   </section>`;
   h+=`<section class="card"><h3 class="ch">Volume da semana, ${esc(faixa(W.ini,fimDe(W.ini)))}</h3>${T.map(x=>{
     const q=W.dias.filter(d=>feitoEm(d)[x.id]),p=q.length?null:proximoDia(x.id);
     const st=q.length?`Feito ${lista(q.map(diaCurto))}`:p?`Melhor dia: ${p===t?'hoje':diaCurto(p)}`:'';
-    return `<div class="vol3"><h4>${esc(x.nome)}<small>${esc(st)}</small></h4>${x.musculos.map(m=>{const n=W.tot[m.id]||0,c=n>m.teto?' passou':n>=m.meta?' cheio':'';return `<div class="vmus${c}"><p><span>${esc(m.nome)}</span><span><b>${n}</b> de ${nSeries(m.meta)}${n?`, ${faltaTxt(m,n)}`:''}</span></p><div class="barra"><i style="width:${Math.min(100,n/m.meta*100)}%"></i></div></div>`}).join('')}</div>`}).join('')}
-    <div class="mcop"><button class="btnr" type="button" id="mcopia">Copiar para o Claude</button></div></section>`;
+    return `<div class="vol3"><h4>${esc(x.nome)}<small>${esc(st)}</small></h4>${x.musculos.filter(m=>!m.extra).map(m=>{const n=W.tot[m.id]||0,meta=W.meta(m),c=n>m.teto?' passou':n>=meta?' cheio':'';return `<div class="vmus${c}"><p><span>${esc(m.nome)}</span><span><b>${n}</b> de ${nSeries(meta)}${n?`, ${faltaTxt(m,n,meta)}`:''}</span></p><div class="barra"><i style="width:${Math.min(100,n/meta*100)}%"></i></div></div>`}).join('')}</div>`}).join('')}
+    <div class="mcop" id="menvio">${envioHTML()}</div></section>`;
   const R=S.musc.regras||[];
   if(R.length)h+=sanfona('musc','Ganhar massa sem atrapalhar a corrida',`<ul class="rl">${R.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`,{n:R.length});
   box.innerHTML=h;
 }
-// Texto com os últimos 7 dias, para colar no chat: o Claude não lê o que fica salvo no celular.
+/* Envio sozinho: grava as marcas no texto do issue 8 do repositório, que o Claude lê.
+   A permissão (token do GitHub só de issues) fica apenas neste celular e nunca entra no código. */
+const ENVIO='https://api.github.com/repos/enzocardoso484-lab/raia-claude/issues/8';
+const PERMISSAO='https://github.com/settings/personal-access-tokens/new?name=RAIA&description=Envia%20os%20treinos%20do%20app&expires_in=366&issues=write';
+const guardado=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}};
+const guarda=(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}};
+const Envio={estado:'',abrir:false,timer:null,indo:false};
+const temEnvio=()=>!!guardado('raia-gh');
+const pendente=()=>temEnvio()&&guardado('raia-musc-enviado')!==JSON.stringify(marcas);
+async function gh(token,corpo){
+  const r=await fetch(ENVIO,{method:corpo?'PATCH':'GET',cache:'no-store',keepalive:!!corpo,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json',...(corpo?{'Content-Type':'application/json'}:{})},...(corpo?{body:JSON.stringify({body:corpo})}:{})});
+  if(!r.ok)throw Object.assign(new Error('http '+r.status),{status:r.status});
+  return r.json();
+}
+const corpoEnvio=()=>`Registro de musculação que o app RAIA atualiza sozinho. Não precisa mexer aqui.\n\n\`\`\`json\n${JSON.stringify({enviadoEm:new Date().toISOString(),dias:marcas},null,1)}\n\`\`\``;
+function pintaEnvio(){const b=$('menvio');if(b&&!b.contains(document.activeElement?.matches?.('input')?document.activeElement:null))b.innerHTML=envioHTML()}
+function envioHTML(){
+  if(temEnvio()&&Envio.estado!=='vencida'){
+    const q=guardado('raia-musc-quando'),d=q?new Date(q):null;
+    const t=Envio.estado==='falhou'?'Ainda não enviado. Vai sozinho quando houver internet.':pendente()?'Enviando ao Claude…':`<b>O Claude já tem seus treinos.</b>${d?` Enviado ${esc(quandoFoi(d))}.`:''}`;
+    return `<p>${t}</p>`;
+  }
+  const copia='<button class="mlink" type="button" id="mcopia">Copiar para o Claude</button>';
+  if(!Envio.abrir)return `${Envio.estado==='vencida'?'<p class="ruim"><b>A permissão venceu.</b> Ligue de novo para voltar a enviar.</p>':''}<button class="btnr" type="button" id="mabre">Enviar sozinho ao Claude</button>${copia}`;
+  return `<div class="mliga"><ol><li><a href="${PERMISSAO}" target="_blank" rel="noopener">Abra esta página do GitHub</a>.</li><li>Em Repository access, escolha <b>Only select repositories</b> e marque <b>raia-claude</b>.</li><li>Toque em <b>Generate token</b>, copie o código e cole aqui.</li></ol><input id="mtoken" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Código do GitHub" aria-label="Código do GitHub"><button class="btnr" type="button" id="mliga">Ligar</button></div>${copia}`;
+}
+async function envia(){
+  clearTimeout(Envio.timer);
+  if(Envio.indo||!pendente())return;
+  Envio.indo=true;Envio.estado='indo';pintaEnvio();
+  const foto=JSON.stringify(marcas);
+  try{await gh(guardado('raia-gh'),corpoEnvio());guarda('raia-musc-enviado',foto);guarda('raia-musc-quando',new Date().toISOString());Envio.estado=''}
+  catch(e){Envio.estado=[401,403,404].includes(e.status)?'vencida':'falhou'}
+  Envio.indo=false;pintaEnvio();
+  if(!Envio.estado&&pendente())envia();
+}
+function agendaEnvio(){if(!temEnvio())return;clearTimeout(Envio.timer);Envio.timer=setTimeout(envia,3000);pintaEnvio()}
+async function ligaEnvio(){
+  const token=($('mtoken').value||'').trim(),b=$('mliga');
+  if(!token){Som.limite();toast('Cole o código do GitHub primeiro.');return}
+  b.disabled=true;b.textContent='Ligando…';
+  try{
+    // Junta o que já estava enviado, para trocar de celular sem perder nada.
+    const j=await gh(token),m=String(j.body||'').match(/```json\s*([\s\S]*?)```/);
+    let antes={};try{antes=JSON.parse(m[1]).dias||{}}catch(e){}
+    const junto={...antes,...marcas};
+    const velhas=marcas;marcas=junto;
+    try{await gh(token,corpoEnvio())}catch(e){marcas=velhas;throw e}
+    guarda('raia-gh',token);guarda('raia-musc',JSON.stringify(marcas));guarda('raia-musc-enviado',JSON.stringify(marcas));guarda('raia-musc-quando',new Date().toISOString());
+    Envio.estado='';Envio.abrir=false;Som.sucesso();vib([12,50,20]);toast('Ligado. Agora vai sozinho.');renderMusc();
+  }catch(e){
+    b.disabled=false;b.textContent='Ligar';Som.erro();
+    toast(e.status?'O GitHub recusou. Confira o passo 2 e copie o código de novo.':'Sem internet. Tente de novo.',{tempo:5000});
+  }
+}
+addEventListener('online',envia);
+document.addEventListener('visibilitychange',()=>{if(temEnvio())envia()});
+// Texto com os últimos 7 dias, para colar no chat enquanto o envio não estiver ligado.
 function textoMusc(){
   const L=[];
   for(let i=6;i>=0;i--){
@@ -1135,8 +1200,11 @@ const limSeries=n=>Math.max(0,Math.min(30,Math.round(n)||0));
 function salvaMusc(f){
   marcas[S.diaMu]=f;
   try{localStorage.setItem('raia-musc',JSON.stringify(marcas))}catch(_){toast('Não deu para salvar neste celular.')}
+  agendaEnvio();
 }
 $('v-musculacao').addEventListener('click',async e=>{
+  if(e.target.closest('#mabre')){Envio.abrir=true;Som.abre();pintaEnvio();return}
+  if(e.target.closest('#mliga')){ligaEnvio();return}
   if(e.target.closest('#mcopia')){
     const x=textoMusc();
     if(!x){Som.limite();toast('Marque um treino primeiro.');return}
@@ -1148,14 +1216,14 @@ $('v-musculacao').addEventListener('click',async e=>{
   if(dia)S.diaMu=dia;
   else{
     const f=JSON.parse(JSON.stringify(feitoEm(S.diaMu)));
-    if(m)f[t][m]=limSeries((+f[t][m]||0)+(+v));
+    if(m){const n=+f[t][m]||0;f[t][m]=limSeries(v>0?(Math.floor(n/3)+1)*3:(Math.ceil(n/3)-1)*3)} // de 3 em 3; digitando, vale qualquer número
     else if(f[t])delete f[t];
     else f[t]=Object.fromEntries(treinosMu().find(x=>x.id===t).musculos.map(x=>[x.id,0]));
     salvaMusc(f);
   }
   Som.toque();vib(6);
   renderMusc();renderHist();
-  const q=dia?`.mdia[data-dia="${dia}"]`:m?`.mpm[data-m="${m}"][data-v="${v}"]`:`.mop[data-t="${t}"]`;
+  const q=dia?`.mdia[data-dia="${dia}"]`:m?`.mpm[data-t="${t}"][data-m="${m}"][data-v="${v}"]`:`.mop[data-t="${t}"]`;
   $('v-musculacao').querySelector(q)?.focus({preventScroll:true});
 });
 $('v-musculacao').addEventListener('focusin',e=>{if(e.target.matches('.mser input'))e.target.select()});
@@ -1164,7 +1232,7 @@ $('v-musculacao').addEventListener('change',e=>{
   const {t,m}=c.dataset,f=JSON.parse(JSON.stringify(feitoEm(S.diaMu)));
   f[t][m]=limSeries(+c.value);salvaMusc(f);
   // Espera o toque que tirou o foco do campo terminar antes de redesenhar.
-  setTimeout(()=>{const a=document.activeElement?.dataset||{},campo=document.activeElement?.matches?.('.mser input');renderMusc();renderHist();if(campo)$('v-musculacao').querySelector(`.mser input[data-m="${a.m}"]`)?.focus({preventScroll:true})},250);
+  setTimeout(()=>{const a=document.activeElement?.dataset||{},campo=document.activeElement?.matches?.('.mser input');renderMusc();renderHist();if(campo)$('v-musculacao').querySelector(`.mser input[data-t="${a.t}"][data-m="${a.m}"]`)?.focus({preventScroll:true})},250);
 });
 $('strip').addEventListener('click',e=>{
   const b=e.target.closest('.sd');if(!b)return;
@@ -1269,7 +1337,8 @@ function carregar(){
 }
 async function atualizarManual(viaPuxar){
   if(!viaPuxar){Som.toque();vib(6)}
-  const r=await carregar();
+  const [r,nova]=await Promise.all([carregar(),confereVersao()]);
+  if(nova)return r;
   if(r==='novo'){Som.sucesso();vib([12,50,20]);toast('Dados novos carregados.')}
   else if(r==='igual'){Som.neutro();vib(8);toast('Você já está com os dados mais recentes.')}
   else{Som.erro();vib([20,60,20]);toast('Sem internet. Mostrando os últimos dados salvos.')}
@@ -1358,7 +1427,12 @@ async function confereVersao(){
     const r=await fetch('versao.json?t='+Date.now(),{cache:'no-store'});
     if(!r.ok||r.headers.get('x-raia-cache')==='1')return;
     const j=await r.json();
-    if(j&&j.versao&&j.versao!==VERSAO)avisaVersao();
+    if(!j||!j.versao||j.versao===VERSAO)return false;
+    // Recarrega sozinho, uma vez por versão; se ainda assim abrir a antiga, mostra o aviso.
+    if(document.activeElement?.matches?.('input')){avisaVersao();return true}
+    let tentou=true;try{tentou=sessionStorage.getItem('raia-recarregou')===j.versao;if(!tentou)sessionStorage.setItem('raia-recarregou',j.versao)}catch(e){}
+    if(tentou){S.avisou=false;avisaVersao();return true}
+    await recarrega();return true;
   }catch(e){}
 }
 if('serviceWorker' in navigator){
@@ -1366,7 +1440,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(tinha)avisaVersao()});
   addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
 }
-setTimeout(confereVersao,3500);
+confereVersao();
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')confereVersao()});
 
 /* ---------- início ---------- */
@@ -1378,6 +1452,7 @@ try{const t=localStorage.getItem('raia-data');if(t){const d=JSON.parse(t);S.text
 if(!tinhaCache)renderAll();
 carregar().then(r=>{if(r==='novo'&&tinhaCache&&S.pronto)toast('Dados novos carregados.')});
 abertura();
+envia();
 }
 </script>
 </body>
