@@ -577,7 +577,7 @@ button.dhead[aria-expanded=true] .l1{display:none}
 
 <script>
 {
-const VERSAO='3.3';
+const VERSAO='3.4';
 const $=id=>document.getElementById(id);
 const root=document.documentElement;
 const reduzido=(()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}})();
@@ -1269,7 +1269,8 @@ function carregar(){
 }
 async function atualizarManual(viaPuxar){
   if(!viaPuxar){Som.toque();vib(6)}
-  const r=await carregar();
+  const [r,nova]=await Promise.all([carregar(),confereVersao()]);
+  if(nova)return r;
   if(r==='novo'){Som.sucesso();vib([12,50,20]);toast('Dados novos carregados.')}
   else if(r==='igual'){Som.neutro();vib(8);toast('Você já está com os dados mais recentes.')}
   else{Som.erro();vib([20,60,20]);toast('Sem internet. Mostrando os últimos dados salvos.')}
@@ -1358,7 +1359,12 @@ async function confereVersao(){
     const r=await fetch('versao.json?t='+Date.now(),{cache:'no-store'});
     if(!r.ok||r.headers.get('x-raia-cache')==='1')return;
     const j=await r.json();
-    if(j&&j.versao&&j.versao!==VERSAO)avisaVersao();
+    if(!j||!j.versao||j.versao===VERSAO)return false;
+    // Recarrega sozinho, uma vez por versão; se ainda assim abrir a antiga, mostra o aviso.
+    if(document.activeElement?.matches?.('input')){avisaVersao();return true}
+    let tentou=true;try{tentou=sessionStorage.getItem('raia-recarregou')===j.versao;if(!tentou)sessionStorage.setItem('raia-recarregou',j.versao)}catch(e){}
+    if(tentou){S.avisou=false;avisaVersao();return true}
+    await recarrega();return true;
   }catch(e){}
 }
 if('serviceWorker' in navigator){
@@ -1366,7 +1372,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(tinha)avisaVersao()});
   addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
 }
-setTimeout(confereVersao,3500);
+confereVersao();
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')confereVersao()});
 
 /* ---------- início ---------- */
