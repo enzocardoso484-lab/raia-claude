@@ -1879,19 +1879,19 @@
       "id": "quadriceps",
       "nome": "Quadríceps",
       "meta": 6,
-      "teto": 8
+      "teto": 9
      },
      {
       "id": "posterior",
       "nome": "Posterior",
       "meta": 6,
-      "teto": 8
+      "teto": 9
      },
      {
       "id": "panturrilha",
       "nome": "Panturrilha",
-      "meta": 4,
-      "teto": 8
+      "meta": 3,
+      "teto": 6
      }
     ]
    },
@@ -1902,14 +1902,14 @@
      {
       "id": "peito",
       "nome": "Peito",
-      "meta": 10,
-      "teto": 14
+      "meta": 9,
+      "teto": 15
      },
      {
       "id": "triceps",
       "nome": "Tríceps",
       "meta": 6,
-      "teto": 10
+      "teto": 9
      }
     ]
    },
@@ -1920,14 +1920,14 @@
      {
       "id": "costas",
       "nome": "Costas",
-      "meta": 10,
-      "teto": 14
+      "meta": 9,
+      "teto": 15
      },
      {
       "id": "biceps",
       "nome": "Bíceps",
       "meta": 6,
-      "teto": 10
+      "teto": 9
      }
     ]
    },
@@ -1939,24 +1939,24 @@
       "id": "ombro_lateral",
       "nome": "Lateral",
       "meta": 6,
-      "teto": 10
+      "teto": 9
      },
      {
       "id": "ombro_posterior",
       "nome": "Posterior",
-      "meta": 4,
-      "teto": 8
+      "meta": 3,
+      "teto": 6
      }
     ]
    }
   ],
   "regras": [
    "Conte só as séries pesadas, sem o aquecimento. Supino conta para peito e puxada conta para costas. Bíceps, tríceps e ombro já trabalham nelas, por isso a meta deles é menor.",
-   "Fazia menos séries que isso? Comece com umas 2 a menos por músculo e some 1 por semana até a meta.",
-   "Para subir carga: 2 ou 3 séries de 4 a 6 repetições no primeiro exercício do dia. Para massa: o resto de 6 a 12.",
+   "Conta fácil: 3 séries por exercício. Fazia menos que a meta? Comece com um exercício a menos por músculo e some ele de volta quando estiver recuperando bem.",
+   "Para subir carga: 3 séries de 4 a 6 repetições no primeiro exercício do dia. Para massa: o resto de 6 a 12.",
    "Pare quando ainda daria para fazer 1 ou 2 repetições. Na perna, pare com 2 sobrando, nunca até a falha.",
    "Completou o máximo de repetições em todas as séries? Suba a carga no treino seguinte.",
-   "Mais de umas 10 séries do mesmo músculo num dia rende pouco. Passou disso, divida em 2 dias.",
+   "Mais de 9 a 12 séries do mesmo músculo num dia rende pouco. Passou disso, divida em 2 dias.",
    "Semana apertada? O ombro é o primeiro a sair: a parte da frente já trabalha nos supinos, e a posterior, nas remadas.",
    "Mesmo dia: corrida primeiro, musculação depois. Perna, só umas 6 h depois, e nunca na véspera de limiar, tiros, longão ou teste.",
    "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
