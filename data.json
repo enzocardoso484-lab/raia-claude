@@ -122,15 +122,13 @@
   "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-28T10:55:40-03:00",
+   "lidoEm": "2026-12-28T19:29:39-03:00",
    "ultimaAtividade": {
     "data": "2026-12-28",
-    "nome": "Leve",
-    "tipo": "leve",
-    "duracaoMin": 35,
-    "distanciaKm": 5.3,
-    "ritmo": "6'34",
-    "fc": 157
+    "nome": "Peito e tríceps",
+    "tipo": "forca",
+    "duracaoMin": 50,
+    "fc": 87
    }
   },
   "trajetoria": {
@@ -1230,7 +1228,12 @@
    "musculacao": [
     {
      "data": "2026-12-28",
-     "treino": "peito"
+     "treino": "peito",
+     "status": "feito",
+     "series": {
+      "peito": 10,
+      "triceps": 6
+     }
     },
     {
      "data": "2026-12-30",
@@ -1248,6 +1251,13 @@
   }
  ],
  "atividades": [
+  {
+   "data": "2026-12-28",
+   "nome": "Peito e tríceps",
+   "tipo": "forca",
+   "duracaoMin": 50,
+   "fc": 87
+  },
   {
    "data": "2026-12-28",
    "nome": "Leve",
