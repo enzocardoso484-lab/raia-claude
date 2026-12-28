@@ -1247,7 +1247,10 @@
      "data": "2027-01-02",
      "treino": "perna"
     }
-   ]
+   ],
+   "metas": {
+    "ombro_lateral": 9
+   }
   }
  ],
  "atividades": [
@@ -1910,6 +1913,13 @@
       "nome": "Tríceps",
       "meta": 6,
       "teto": 9
+     },
+     {
+      "id": "ombro_lateral",
+      "nome": "Lateral do ombro",
+      "meta": 12,
+      "teto": 18,
+      "extra": true
      }
     ]
    },
@@ -1928,6 +1938,13 @@
       "nome": "Bíceps",
       "meta": 6,
       "teto": 9
+     },
+     {
+      "id": "ombro_lateral",
+      "nome": "Lateral do ombro",
+      "meta": 12,
+      "teto": 18,
+      "extra": true
      }
     ]
    },
@@ -1938,8 +1955,8 @@
      {
       "id": "ombro_lateral",
       "nome": "Lateral",
-      "meta": 6,
-      "teto": 9
+      "meta": 12,
+      "teto": 18
      },
      {
       "id": "ombro_posterior",
@@ -1957,7 +1974,7 @@
    "Pare quando ainda daria para fazer 1 ou 2 repetições. Na perna, pare com 2 sobrando, nunca até a falha.",
    "Completou o máximo de repetições em todas as séries? Suba a carga no treino seguinte.",
    "Mais de 9 a 12 séries do mesmo músculo num dia rende pouco. Passou disso, divida em 2 dias.",
-   "Semana apertada? O ombro é o primeiro a sair: a parte da frente já trabalha nos supinos, e a posterior, nas remadas.",
+   "Lateral do ombro: 12 séries na semana, 6 no treino de ombro, 3 no de peito e 3 no de costas. Sem o treino de ombro na semana, passe parte delas para os outros dois.",
    "Mesmo dia: corrida primeiro, musculação depois. Perna, só umas 6 h depois, e nunca na véspera de limiar, tiros, longão ou teste.",
    "Aula de EF pesada, noite com menos de 6 h ou perna dolorida: corte a musculação antes de cortar a corrida."
   ]
