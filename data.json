@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-26T10:05:45-03:00",
+   "lidoEm": "2026-12-28T10:55:40-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-26",
-    "nome": "Longão",
-    "tipo": "longao",
-    "duracaoMin": 83,
-    "distanciaKm": 12.0,
-    "ritmo": "6'53",
-    "fc": 163
+    "data": "2026-12-28",
+    "nome": "Leve",
+    "tipo": "leve",
+    "duracaoMin": 35,
+    "distanciaKm": 5.3,
+    "ritmo": "6'34",
+    "fc": 157
    }
   },
   "trajetoria": {
@@ -1020,7 +1020,8 @@
      "titulo": "Folga",
      "linhas": [
       "Dia seguinte ao longão"
-     ]
+     ],
+     "nota": "Musculação à noite, 63 min."
     }
    ],
    "regras": [
@@ -1081,8 +1082,9 @@
      "linhas": [
       "FC até 165"
      ],
-     "status": "pendente",
-     "nota": "Semana mais leve: o volume cai para cerca de 36 km depois de duas semanas perto de 40."
+     "status": "feito",
+     "nota": "RPE 2. Semana mais leve: o volume cai para cerca de 36 km depois de duas semanas perto de 40.",
+     "feito": "35 min · 5,3 km · 6'34/km · FC 157"
     },
     {
      "data": "2026-12-29",
@@ -1243,6 +1245,24 @@
   }
  ],
  "atividades": [
+  {
+   "data": "2026-12-28",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 35,
+   "distanciaKm": 5.3,
+   "ritmo": "6'34",
+   "fc": 157,
+   "rpe": "2",
+   "analise": "Leve muito bem feito: 35 min certinhos, FC 157, dentro do teto de 165, e esforço 2. Foi o leve sem progressivo mais rápido do ciclo. Contra o de quarta passada, foram 10 s/km mais rápido com FC 4 batimentos mais alta. O ritmo ficou regular do começo ao fim, entre 6'30 e 6'40, dois dias depois do longão de 12 km: sinal de boa recuperação. Amanhã tem limiar."
+  },
+  {
+   "data": "2026-12-27",
+   "nome": "Força",
+   "tipo": "forca",
+   "duracaoMin": 63,
+   "fc": 90
+  },
   {
    "data": "2026-12-26",
    "nome": "Longão",
