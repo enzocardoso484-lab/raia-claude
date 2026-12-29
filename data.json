@@ -122,13 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-28T19:29:39-03:00",
+   "lidoEm": "2026-12-29T11:43:03-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-28",
-    "nome": "Peito e tríceps",
-    "tipo": "forca",
-    "duracaoMin": 50,
-    "fc": 87
+    "data": "2026-12-29",
+    "nome": "Limiar 4 × 6 min",
+    "tipo": "limiar",
+    "duracaoMin": 48,
+    "distanciaKm": 8.1,
+    "ritmo": "5'55",
+    "fc": 170
    }
   },
   "trajetoria": {
@@ -1079,7 +1081,7 @@
       "2 min de trote entre os blocos",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "Antes das 8h. A meta é repetir os 4 blocos com a FC mais baixa que no dia 22.",
+     "nota": "O 3º bloco parou perto dos 5 min, por dor do lado da barriga; o 4º foi completo. Início às 10h50, no calor.",
      "blocos": [
       {
        "min": 6,
@@ -1117,7 +1119,8 @@
        "txt": "limiar"
       }
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "4 × 6 min · 4'45, 4'44, 4'52 e 4'42/km · FC 177 a 187 · RPE 8"
     },
     {
      "data": "2026-12-30",
@@ -1139,7 +1142,7 @@
       "2 min de trote entre os tiros",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "Um tiro a menos que no dia 24, para recuperar. Os 5 × 4 min ficam para a semana seguinte. Corra antes das 8h.",
+     "nota": "Um tiro a menos que no dia 24, para recuperar. Comece a 4'20 a 4'25 e só acelere nos dois últimos. Os 5 × 4 min ficam para a semana seguinte. Corra antes das 8h.",
      "blocos": [
       {
        "min": 3,
@@ -1255,6 +1258,42 @@
  ],
  "atividades": [
   {
+   "data": "2026-12-29",
+   "nome": "Limiar 4 × 6 min",
+   "tipo": "limiar",
+   "duracaoMin": 23,
+   "distanciaKm": 4.8,
+   "ritmo": "4'45",
+   "fc": 183,
+   "distanciaTotalKm": 8.1,
+   "duracaoTotalMin": 48,
+   "rpe": "8",
+   "nota": "Ritmo e FC só dos 4 blocos. Atividade inteira: 48 min, 8,1 km, 5'55/km, FC 170. Início às 10h50. O 3º bloco parou perto dos 5 min, por dor do lado da barriga, e o minuto final e os 2 de descanso foram parado. Calor e perna um pouco pesada.",
+   "analise": "Treino forte, mesmo com a parada no 3º bloco: foram uns 23 dos 24 min previstos. Contra o dia 22, também no calor, os blocos saíram bem mais rápidos (4'45, 4'44, 4'52 e 4'42, antes 4'56, 4'55, 4'59 e 4'56) e com FC média 2 a 7 batimentos mais baixa. Contra o dia 16, os dois primeiros blocos foram quase iguais (4'48 e 4'44), com FC 1 e 5 batimentos mais alta. Não há sinal de perda de desempenho. O que parou o 3º bloco foi a dor do lado da barriga, que atrapalha a respiração e não mede condicionamento. O 4º a 4'42 foi o mais rápido, mas veio depois de uns 3 min parado, o que ajuda. Se a dor voltar, diminua e solte o ar bem fundo por 1 min antes de parar, e evite refeição grande nas 2 a 3 h antes. No próximo limiar, comece entre 4'50 e 4'55 e só acelere nos dois últimos.",
+   "tiros": [
+    {
+     "min": 6,
+     "ritmo": "4'45",
+     "fc": 177
+    },
+    {
+     "min": 6,
+     "ritmo": "4'44",
+     "fc": 185
+    },
+    {
+     "min": 5,
+     "ritmo": "4'52",
+     "fc": 187
+    },
+    {
+     "min": 6,
+     "ritmo": "4'42",
+     "fc": 185
+    }
+   ]
+  },
+  {
    "data": "2026-12-28",
    "nome": "Peito e tríceps",
    "tipo": "forca",
@@ -1358,14 +1397,14 @@
    "data": "2026-12-22",
    "nome": "Limiar 4 × 6 min",
    "tipo": "limiar",
-   "duracaoMin": 32,
-   "distanciaKm": 5.5,
-   "ritmo": "5'21",
-   "fc": 187,
+   "duracaoMin": 24,
+   "distanciaKm": 4.9,
+   "ritmo": "4'56",
+   "fc": 188,
    "distanciaTotalKm": 8.4,
    "duracaoTotalMin": 49,
    "rpe": "7",
-   "nota": "Ritmo e FC só dos 4 blocos e trotes (32 min). Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
+   "nota": "Ritmo e FC só dos blocos. Atividade inteira: 49 min, 8,4 km, 5'56/km, FC 177. Feito às 11h47 com 32 °C.",
    "analise": "Os 4 blocos foram feitos, todos perto de 4'55 a 5'00, no limite de cima da faixa. A FC no fim dos blocos chegou a 191 a 197, acima do limiar, e o esforço foi 7. Não é queda de forma: com 32 °C ao meio-dia, o coração divide o trabalho entre correr e resfriar o corpo. O mesmo ritmo que no dia 16 deu FC 176 a 183, hoje custou 10 a 15 batimentos a mais. Completar os 4 blocos nesse calor tem mérito. Nos próximos treinos fortes, corra antes das 8h.",
    "tiros": [
     {
@@ -1481,12 +1520,12 @@
    "data": "2026-12-16",
    "nome": "Limiar 3 × 6 min",
    "tipo": "limiar",
-   "duracaoMin": 22,
-   "distanciaKm": 4.3,
-   "ritmo": "5'04",
-   "fc": 178,
+   "duracaoMin": 18,
+   "distanciaKm": 3.8,
+   "ritmo": "4'44",
+   "fc": 180,
    "rpe": "6 a 7",
-   "nota": "Ritmo e FC só da parte comparável: 3 blocos + 2 trotes de 2 min (22 min), igual à atividade do dia 9. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
+   "nota": "Ritmo e FC só dos blocos. Atividade inteira: 42 min, 7,2 km, 5'48/km, FC 166.",
    "analise": "Bloco a bloco contra o dia 9: 1º 4'48 e FC 176 (antes 4'41 e 183); 2º 4'44 e FC 180 (antes 4'40 e 194); 3º 4'41 e FC 183 (antes 4'33 e 199). Ritmo uns 6 s/km mais lento, mas FC 7, 14 e 16 batimentos mais baixa, e ela subiu bem menos de um bloco para o outro. Desta vez os blocos ficaram dentro da faixa, sem o último fugir. Parte da diferença vem do aquecimento de hoje, que no dia 9 não teve. Saíram 3 blocos em vez dos 4 previstos.",
    "distanciaTotalKm": 7.2,
    "duracaoTotalMin": 42,
@@ -1582,14 +1621,14 @@
   },
   {
    "data": "2026-12-09",
-   "distanciaKm": 4.45,
-   "duracaoMin": 22,
-   "fc": 191,
+   "distanciaKm": 3.9,
+   "duracaoMin": 18,
+   "fc": 192,
    "nome": "Limiar 3 × 6 min",
-   "ritmo": "4'57",
+   "ritmo": "4'38",
    "rpe": "7",
    "tipo": "limiar",
-   "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo médio inclui os trotes.",
+   "nota": "Blocos a 4'41, 4'40 e 4'32/km. Ritmo e FC só dos blocos.",
    "analise": "Primeiro limiar desde o TAF. Os dois primeiros blocos ficaram na faixa (4'41 e 4'40) e o terceiro saiu rápido demais (4'32). Esforço 7 é o certo para limiar. Próximo passo: 4 × 6 min, segurando o último bloco na faixa.",
    "tiros": [
     {
@@ -1607,7 +1646,9 @@
      "ritmo": "4'32",
      "fc": 199
     }
-   ]
+   ],
+   "distanciaTotalKm": 4.45,
+   "duracaoTotalMin": 22
   },
   {
    "data": "2026-12-09",
