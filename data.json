@@ -1234,17 +1234,23 @@
      "treino": "peito",
      "status": "feito",
      "series": {
-      "peito": 10,
-      "triceps": 6
+      "peito": 9,
+      "triceps": 6,
+      "ombro_lateral": 0
+     }
+    },
+    {
+     "data": "2026-12-29",
+     "treino": "ombro",
+     "status": "feito",
+     "series": {
+      "ombro_lateral": 9,
+      "ombro_posterior": 6
      }
     },
     {
      "data": "2026-12-30",
      "treino": "costas"
-    },
-    {
-     "data": "2026-12-31",
-     "treino": "ombro"
     },
     {
      "data": "2027-01-02",
