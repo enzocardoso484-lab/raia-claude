@@ -1081,7 +1081,7 @@
       "2 min de trote entre os blocos",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "O 3º bloco parou perto dos 5 min, por dor do lado da barriga; o 4º foi completo. Início às 10h50, no calor.",
+     "nota": "3º bloco: 4'52 correndo por quase 5 min, 5'22 contando a parada por dor do lado da barriga. O 4º foi completo. Início às 10h50, no calor.",
      "blocos": [
       {
        "min": 6,
@@ -1120,7 +1120,7 @@
       }
      ],
      "status": "feito",
-     "feito": "4 × 6 min · 4'45, 4'44, 4'52 e 4'42/km · FC 177 a 187 · RPE 8"
+     "feito": "4 × 6 min · 4'45, 4'44, 5'22 e 4'42/km · FC 177 a 186 · RPE 8"
     },
     {
      "data": "2026-12-30",
@@ -1261,15 +1261,15 @@
    "data": "2026-12-29",
    "nome": "Limiar 4 × 6 min",
    "tipo": "limiar",
-   "duracaoMin": 23,
-   "distanciaKm": 4.8,
-   "ritmo": "4'45",
+   "duracaoMin": 24,
+   "distanciaKm": 4.9,
+   "ritmo": "4'52",
    "fc": 183,
    "distanciaTotalKm": 8.1,
    "duracaoTotalMin": 48,
    "rpe": "8",
-   "nota": "Ritmo e FC só dos 4 blocos. Atividade inteira: 48 min, 8,1 km, 5'55/km, FC 170. Início às 10h50. O 3º bloco parou perto dos 5 min, por dor do lado da barriga, e o minuto final e os 2 de descanso foram parado. Calor e perna um pouco pesada.",
-   "analise": "Treino forte, mesmo com a parada no 3º bloco: foram uns 23 dos 24 min previstos. Contra o dia 22, também no calor, os blocos saíram bem mais rápidos (4'45, 4'44, 4'52 e 4'42, antes 4'56, 4'55, 4'59 e 4'56) e com FC média 2 a 7 batimentos mais baixa. Contra o dia 16, os dois primeiros blocos foram quase iguais (4'48 e 4'44), com FC 1 e 5 batimentos mais alta. Não há sinal de perda de desempenho. O que parou o 3º bloco foi a dor do lado da barriga, que atrapalha a respiração e não mede condicionamento. O 4º a 4'42 foi o mais rápido, mas veio depois de uns 3 min parado, o que ajuda. Se a dor voltar, diminua e solte o ar bem fundo por 1 min antes de parar, e evite refeição grande nas 2 a 3 h antes. No próximo limiar, comece entre 4'50 e 4'55 e só acelere nos dois últimos.",
+   "nota": "Ritmo e FC só dos 4 blocos. Atividade inteira: 48 min, 8,1 km, 5'55/km, FC 170. Início às 10h50, no calor, com a perna um pouco pesada. 3º bloco: 5'22 nos 6 min completos, como no relógio. Correndo, foram quase 5 min a 4'52; a dor do lado da barriga parou o minuto final e os 2 de descanso.",
+   "analise": "Treino forte, mesmo com a parada no 3º bloco: foram uns 23 dos 24 min previstos correndo. Contra o dia 22, também no calor, os três blocos completos saíram bem mais rápidos (4'45, 4'44 e 4'42, antes 4'56, 4'55 e 4'56) e com FC média 2 a 7 batimentos mais baixa. O 3º fechou em 5'22 por causa da parada, mas vinha a 4'52 enquanto você corria. Mesmo com ele, a média dos 4 foi 4'52, contra 4'56. Contra o dia 16, os dois primeiros blocos foram quase iguais (4'48 e 4'44), com FC 1 e 5 batimentos mais alta. Não há sinal de perda de desempenho. O que parou o 3º bloco foi a dor do lado da barriga, que atrapalha a respiração e não mede condicionamento. O 4º a 4'42 foi o mais rápido, mas veio depois de uns 3 min parado, o que ajuda. Se a dor voltar, diminua e solte o ar bem fundo por 1 min antes de parar, e evite refeição grande nas 2 a 3 h antes. No próximo limiar, comece entre 4'50 e 4'55 e só acelere nos dois últimos.",
    "tiros": [
     {
      "min": 6,
@@ -1282,9 +1282,9 @@
      "fc": 185
     },
     {
-     "min": 5,
-     "ritmo": "4'52",
-     "fc": 187
+     "min": 6,
+     "ritmo": "5'22",
+     "fc": 186
     },
     {
      "min": 6,
