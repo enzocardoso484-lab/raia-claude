@@ -1136,6 +1136,15 @@
     },
     {
      "data": "2026-12-31",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Descanso da corrida antes dos tiros"
+     ],
+     "nota": "Costas e bíceps liberados, se ainda não fez."
+    },
+    {
+     "data": "2027-01-01",
      "tipo": "tiros",
      "titulo": "Tiros de VO2",
      "principal": "5 × 3 min",
@@ -1144,7 +1153,7 @@
       "2 min de trote entre os tiros",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "Um tiro a menos que no dia 24, para recuperar. Comece a 4'20 a 4'25 e só acelere nos dois últimos. Os 5 × 4 min ficam para a semana seguinte. Corra antes das 8h.",
+     "nota": "Um tiro a menos que no dia 24, para recuperar. Comece a 4'20 a 4'25 e só acelere nos dois últimos. Se dormir menos de 6 h na virada, troque por 30 a 40 min leves. Os 5 × 4 min ficam para a semana seguinte.",
      "blocos": [
       {
        "min": 3,
@@ -1195,14 +1204,6 @@
      "status": "pendente"
     },
     {
-     "data": "2027-01-01",
-     "tipo": "folga",
-     "titulo": "Folga",
-     "linhas": [
-      "Ano Novo"
-     ]
-    },
-    {
      "data": "2027-01-02",
      "tipo": "longao",
      "titulo": "Longão",
@@ -1210,7 +1211,7 @@
      "linhas": [
       "FC até 165"
      ],
-     "nota": "Antes das 8h e com água. Mais curto de propósito, para fechar a semana leve.",
+     "nota": "Dia seguinte aos tiros: segure o ritmo e, se a perna estiver pesada, encurte para 50 min. Antes das 8h e com água.",
      "status": "pendente"
     },
     {
@@ -1251,12 +1252,13 @@
      }
     },
     {
-     "data": "2026-12-30",
+     "data": "2026-12-31",
      "treino": "costas"
     },
     {
      "data": "2027-01-02",
-     "treino": "perna"
+     "treino": "perna",
+     "nota": "Umas 6 h ou mais depois do longão. Vem depois de tiros e longão seguidos: se a perna estiver pesada, corte séries ou pule."
     }
    ],
    "metas": {
@@ -1275,7 +1277,7 @@
    "fc": 157,
    "rpe": "2",
    "nota": "Correu com peso extra e com o celular.",
-   "analise": "Leve na medida para o dia seguinte ao limiar: 35 min com FC 157, dentro do teto de 165, e esforço 2. Saiu 10 s/km mais lento que o de segunda com a mesma FC média, e o peso extra que você levou ajuda a explicar isso, então não é perda de ritmo. Os dois últimos km completos foram os mais rápidos (6'39 e 6'33), sem a FC sair do controle. Amanhã tem tiros: durma cedo e comece a 4'20 a 4'25."
+   "analise": "Leve na medida para o dia seguinte ao limiar: 35 min com FC 157, dentro do teto de 165, e esforço 2. Saiu 10 s/km mais lento que o de segunda com a mesma FC média, e o peso extra que você levou ajuda a explicar isso, então não é perda de ritmo. Os dois últimos km completos foram os mais rápidos (6'39 e 6'33), sem a FC sair do controle. Amanhã é descanso da corrida, e os tiros ficam para sexta."
   },
   {
    "data": "2026-12-29",
