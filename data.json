@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-29T11:43:03-03:00",
+   "lidoEm": "2026-12-30T19:56:09-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-29",
-    "nome": "Limiar 4 × 6 min",
-    "tipo": "limiar",
-    "duracaoMin": 50,
-    "distanciaKm": 8.1,
-    "ritmo": "6'11",
-    "fc": 170
+    "data": "2026-12-30",
+    "nome": "Leve",
+    "tipo": "leve",
+    "duracaoMin": 35,
+    "distanciaKm": 5.2,
+    "ritmo": "6'44",
+    "fc": 157
    }
   },
   "trajetoria": {
@@ -1130,7 +1130,9 @@
      "linhas": [
       "FC até 165"
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "35 min · 5,2 km · 6'44/km · FC 157",
+     "nota": "RPE 2. À noite, com peso extra e celular."
     },
     {
      "data": "2026-12-31",
@@ -1263,6 +1265,25 @@
   }
  ],
  "atividades": [
+  {
+   "data": "2026-12-30",
+   "nome": "Leve",
+   "tipo": "leve",
+   "duracaoMin": 35,
+   "distanciaKm": 5.2,
+   "ritmo": "6'44",
+   "fc": 157,
+   "rpe": "2",
+   "nota": "Correu com peso extra e com o celular.",
+   "analise": "Leve na medida para o dia seguinte ao limiar: 35 min com FC 157, dentro do teto de 165, e esforço 2. Saiu 10 s/km mais lento que o de segunda com a mesma FC média, e o peso extra que você levou ajuda a explicar isso, então não é perda de ritmo. Os dois últimos km completos foram os mais rápidos (6'39 e 6'33), sem a FC sair do controle. Amanhã tem tiros: durma cedo e comece a 4'20 a 4'25."
+  },
+  {
+   "data": "2026-12-29",
+   "nome": "Ombro",
+   "tipo": "forca",
+   "duracaoMin": 37,
+   "fc": 87
+  },
   {
    "data": "2026-12-29",
    "nome": "Limiar 4 × 6 min",
