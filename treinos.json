@@ -1,6 +1,77 @@
 {
- "lidoEm": "2026-12-29T20:47:05-03:00",
+ "lidoEm": "2026-12-30T19:56:09-03:00",
  "atividades": [
+  {
+   "id": "i230174375",
+   "data": "2026-12-30",
+   "hora": "19:17",
+   "nome": "Leve 35 min",
+   "tipo": "Run",
+   "duracaoSeg": 2087,
+   "distanciaKm": 5.2,
+   "ritmo": "6'41",
+   "fc": 157,
+   "fcMax": 168,
+   "rpe": 2,
+   "voltas": [
+    {
+     "seg": 406,
+     "metros": 1002,
+     "ritmo": "6'45",
+     "fc": 146,
+     "fcMax": 156
+    },
+    {
+     "seg": 1,
+     "metros": 2,
+     "ritmo": "8'20",
+     "fc": 155,
+     "fcMax": 155
+    },
+    {
+     "seg": 411,
+     "metros": 1002,
+     "ritmo": "6'50",
+     "fc": 155,
+     "fcMax": 158
+    },
+    {
+     "seg": 412,
+     "metros": 999,
+     "ritmo": "6'52",
+     "fc": 158,
+     "fcMax": 163
+    },
+    {
+     "seg": 399,
+     "metros": 1000,
+     "ritmo": "6'39",
+     "fc": 160,
+     "fcMax": 167
+    },
+    {
+     "seg": 393,
+     "metros": 1000,
+     "ritmo": "6'33",
+     "fc": 162,
+     "fcMax": 168
+    },
+    {
+     "seg": 80,
+     "metros": 196,
+     "ritmo": "6'49",
+     "fc": 163,
+     "fcMax": 166
+    },
+    {
+     "seg": 2,
+     "metros": 2,
+     "ritmo": "16'40",
+     "fc": 165,
+     "fcMax": 165
+    }
+   ]
+  },
   {
    "id": "i229676496",
    "data": "2026-12-29",
