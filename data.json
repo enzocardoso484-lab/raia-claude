@@ -1253,7 +1253,13 @@
     },
     {
      "data": "2026-12-31",
-     "treino": "costas"
+     "treino": "costas",
+     "status": "feito",
+     "series": {
+      "costas": 9,
+      "biceps": 6,
+      "ombro_lateral": 0
+     }
     },
     {
      "data": "2027-01-02",
