@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2026-12-30T19:56:09-03:00",
+   "lidoEm": "2027-01-01T19:15:36-03:00",
    "ultimaAtividade": {
-    "data": "2026-12-30",
-    "nome": "Leve",
-    "tipo": "leve",
-    "duracaoMin": 35,
-    "distanciaKm": 5.2,
-    "ritmo": "6'44",
-    "fc": 157
+    "data": "2027-01-01",
+    "nome": "Tiros de VO2 5 × 3 min",
+    "tipo": "tiros",
+    "duracaoMin": 43,
+    "distanciaKm": 7.0,
+    "ritmo": "6'09",
+    "fc": 166
    }
   },
   "trajetoria": {
@@ -1141,7 +1141,7 @@
      "linhas": [
       "Descanso da corrida antes dos tiros"
      ],
-     "nota": "Costas e bíceps liberados, se ainda não fez."
+     "nota": "Musculação: costas e bíceps, 48 min."
     },
     {
      "data": "2027-01-01",
@@ -1153,7 +1153,7 @@
       "2 min de trote entre os tiros",
       "10 min leves antes e 10 depois"
      ],
-     "nota": "Um tiro a menos que no dia 24, para recuperar. Comece a 4'20 a 4'25 e só acelere nos dois últimos. Se dormir menos de 6 h na virada, troque por 30 a 40 min leves. Os 5 × 4 min ficam para a semana seguinte.",
+     "nota": "Feito à noite, com clima bom e estômago cheio. Caminhou no intervalo antes do último tiro.",
      "blocos": [
       {
        "min": 3,
@@ -1201,17 +1201,18 @@
        "txt": "tiro"
       }
      ],
-     "status": "pendente"
+     "status": "feito",
+     "feito": "5 × 3 min · 4'11 a 4'25/km, média 4'17 · FC 176 a 186 · RPE 9"
     },
     {
      "data": "2027-01-02",
      "tipo": "longao",
      "titulo": "Longão",
-     "principal": "65 min",
+     "principal": "50 min",
      "linhas": [
       "FC até 165"
      ],
-     "nota": "Dia seguinte aos tiros: segure o ritmo e, se a perna estiver pesada, encurte para 50 min. Antes das 8h e com água.",
+     "nota": "Encurtado de 65 para 50 min, porque os tiros foram na sexta à noite, com esforço 9. Prefira o fim da tarde, para ter quase 24 h de descanso. Se só der de manhã, também serve, bem leve.",
      "status": "pendente"
     },
     {
@@ -1264,15 +1265,227 @@
     {
      "data": "2027-01-02",
      "treino": "perna",
-     "nota": "Umas 6 h ou mais depois do longão. Vem depois de tiros e longão seguidos: se a perna estiver pesada, corte séries ou pule."
+     "nota": "Versão curta: 3 séries de quadríceps e 3 de posterior. Logo depois do longão, se ele for no fim da tarde, ou 6 h ou mais depois, se for de manhã. Perna pesada: pule."
     }
    ],
    "metas": {
     "ombro_lateral": 9
    }
+  },
+  {
+   "titulo": "Semana 3 das férias",
+   "inicio": "2027-01-04",
+   "fim": "2027-01-10",
+   "fase": "Base 2",
+   "dias": [
+    {
+     "data": "2027-01-04",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "40 min",
+     "linhas": [
+      "FC até 165"
+     ],
+     "nota": "O volume volta para perto de 39 km na semana.",
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-05",
+     "tipo": "limiar",
+     "titulo": "Limiar",
+     "principal": "4 × 6 min",
+     "linhas": [
+      "4'40 a 5'00 por km",
+      "2 min de trote entre os blocos",
+      "10 min leves antes e 10 depois"
+     ],
+     "nota": "Comece entre 4'50 e 4'55 e só acelere nos dois últimos. A meta é completar os 4 blocos sem parar.",
+     "blocos": [
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 6,
+       "tipo": "mod",
+       "txt": "limiar"
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-06",
+     "tipo": "leve",
+     "titulo": "Leve",
+     "principal": "40 min",
+     "linhas": [
+      "FC até 165"
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-07",
+     "tipo": "tiros",
+     "titulo": "Tiros de VO2",
+     "principal": "4 × 4 min",
+     "linhas": [
+      "4'15 a 4'30 por km",
+      "2 min de trote entre os tiros",
+      "10 min leves antes e 10 depois"
+     ],
+     "nota": "Tiros mais longos, com 16 min no total. Comece a 4'25 e só acelere nos dois últimos. Os 5 × 4 min vêm depois, se este sair sem quebra.",
+     "blocos": [
+      {
+       "min": 4,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 4,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 4,
+       "tipo": "forte",
+       "txt": "tiro"
+      },
+      {
+       "min": 2,
+       "tipo": "leve",
+       "txt": "trote"
+      },
+      {
+       "min": 4,
+       "tipo": "forte",
+       "txt": "tiro"
+      }
+     ],
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-08",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Descanso antes do longão"
+     ]
+    },
+    {
+     "data": "2027-01-09",
+     "tipo": "longao",
+     "titulo": "Longão",
+     "principal": "75 min",
+     "linhas": [
+      "FC até 165"
+     ],
+     "nota": "Cedo ou no fim da tarde, para fugir do calor. Leve água.",
+     "status": "pendente"
+    },
+    {
+     "data": "2027-01-10",
+     "tipo": "folga",
+     "titulo": "Folga",
+     "linhas": [
+      "Dia seguinte ao longão"
+     ]
+    }
+   ],
+   "regras": [
+    "Leves e longão pela FC: até 165, em qualquer temperatura. Limiar e tiros pelo ritmo.",
+    "No calor, confira pelo esforço: até 4 de 10, conseguindo falar frases. Alguns batimentos acima de 165 no trecho final são aceitáveis.",
+    "Tiros: se não segurar 4'30, encerre a série ali.",
+    "Dor que muda a passada: pare e avise.",
+    "Dormiu menos de 6h: encurte para 30 a 40 min.",
+    "2 ou mais noites abaixo de 5h na semana: faça só um treino forte."
+   ]
   }
  ],
  "atividades": [
+  {
+   "data": "2027-01-01",
+   "nome": "Tiros de VO2 5 × 3 min",
+   "tipo": "tiros",
+   "duracaoMin": 15,
+   "distanciaKm": 3.5,
+   "ritmo": "4'17",
+   "fc": 183,
+   "distanciaTotalKm": 7.0,
+   "duracaoTotalMin": 43,
+   "rpe": "9",
+   "nota": "Ritmo e FC só dos 5 tiros. Atividade inteira: 43 min, 7,0 km, 6'09/km, FC 166. Início às 18h26, com clima bom, mas com o estômago cheio da virada. Caminhou no intervalo antes do último tiro. O relógio subiu o VO2 máx estimado para 53.",
+   "analise": "Os 5 tiros ficaram dentro da faixa, com média de 4'17 mesmo de estômago cheio. Saíram a 4'13, 4'16, 4'19, 4'25 e 4'11: caíram um pouco a cada tiro até o 4º, e o último, depois do intervalo caminhando, foi o mais rápido. Contra o dia 24, mesma média com FC 4 batimentos mais baixa, mas com um tiro a menos e sem o sol. Contra o dia 18, foram 6 s/km mais lentos, com FC parecida. O esforço 9 mostra que custou caro, e a digestão pode explicar parte disso. Da próxima vez, comece mesmo a 4'20 a 4'25, para não cair no meio. O VO2 de 53 é uma estimativa do relógio: vale acompanhar por algumas semanas.",
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 176
+    },
+    {
+     "min": 3,
+     "ritmo": "4'16",
+     "fc": 182
+    },
+    {
+     "min": 3,
+     "ritmo": "4'19",
+     "fc": 185
+    },
+    {
+     "min": 3,
+     "ritmo": "4'25",
+     "fc": 185
+    },
+    {
+     "min": 3,
+     "ritmo": "4'11",
+     "fc": 186
+    }
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "nome": "Costas e bíceps",
+   "tipo": "forca",
+   "duracaoMin": 48,
+   "fc": 91
+  },
   {
    "data": "2026-12-30",
    "nome": "Leve",
