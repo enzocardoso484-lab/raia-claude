@@ -1,6 +1,146 @@
 {
- "lidoEm": "2026-12-31T18:49:12-03:00",
+ "lidoEm": "2027-01-01T19:15:36-03:00",
  "atividades": [
+  {
+   "id": "i231106779",
+   "data": "2027-01-01",
+   "hora": "18:26",
+   "nome": "Treino VO2",
+   "tipo": "Run",
+   "duracaoSeg": 2577,
+   "distanciaKm": 7.01,
+   "ritmo": "6'08",
+   "fc": 166,
+   "fcMax": 194,
+   "rpe": 9,
+   "tiros": [
+    {
+     "min": 3,
+     "ritmo": "4'13",
+     "fc": 176
+    },
+    {
+     "min": 3,
+     "ritmo": "4'16",
+     "fc": 182
+    },
+    {
+     "min": 3,
+     "ritmo": "4'19",
+     "fc": 185
+    },
+    {
+     "min": 3,
+     "ritmo": "4'25",
+     "fc": 185
+    },
+    {
+     "min": 3,
+     "ritmo": "4'11",
+     "fc": 186
+    }
+   ],
+   "voltas": [
+    {
+     "seg": 450,
+     "metros": 1002,
+     "ritmo": "7'29",
+     "fc": 142,
+     "fcMax": 151
+    },
+    {
+     "seg": 151,
+     "metros": 311,
+     "ritmo": "8'06",
+     "fc": 142,
+     "fcMax": 149
+    },
+    {
+     "seg": 181,
+     "metros": 715,
+     "ritmo": "4'13",
+     "fc": 176,
+     "fcMax": 188
+    },
+    {
+     "seg": 119,
+     "metros": 245,
+     "ritmo": "8'05",
+     "fc": 168,
+     "fcMax": 188
+    },
+    {
+     "seg": 180,
+     "metros": 704,
+     "ritmo": "4'16",
+     "fc": 182,
+     "fcMax": 192
+    },
+    {
+     "seg": 120,
+     "metros": 242,
+     "ritmo": "8'16",
+     "fc": 174,
+     "fcMax": 192
+    },
+    {
+     "seg": 180,
+     "metros": 695,
+     "ritmo": "4'19",
+     "fc": 185,
+     "fcMax": 192
+    },
+    {
+     "seg": 120,
+     "metros": 224,
+     "ritmo": "8'55",
+     "fc": 176,
+     "fcMax": 192
+    },
+    {
+     "seg": 180,
+     "metros": 679,
+     "ritmo": "4'25",
+     "fc": 185,
+     "fcMax": 191
+    },
+    {
+     "seg": 120,
+     "metros": 181,
+     "ritmo": "11'05",
+     "fc": 166,
+     "fcMax": 190
+    },
+    {
+     "seg": 180,
+     "metros": 718,
+     "ritmo": "4'11",
+     "fc": 186,
+     "fcMax": 193
+    },
+    {
+     "seg": 477,
+     "metros": 996,
+     "ritmo": "7'59",
+     "fc": 162,
+     "fcMax": 194
+    },
+    {
+     "seg": 123,
+     "metros": 282,
+     "ritmo": "7'16",
+     "fc": 159,
+     "fcMax": 161
+    },
+    {
+     "seg": 8,
+     "metros": 15,
+     "ritmo": "8'46",
+     "fc": 160,
+     "fcMax": 161
+    }
+   ]
+  },
   {
    "id": "i230579665",
    "data": "2026-12-31",
