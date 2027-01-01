@@ -1208,11 +1208,11 @@
      "data": "2027-01-02",
      "tipo": "longao",
      "titulo": "Longão",
-     "principal": "50 min",
+     "principal": "65 min",
      "linhas": [
       "FC até 165"
      ],
-     "nota": "Encurtado de 65 para 50 min, porque os tiros foram na sexta à noite, com esforço 9. Prefira o fim da tarde, para ter quase 24 h de descanso. Se só der de manhã, também serve, bem leve.",
+     "nota": "Bem leve, de preferência no fim da tarde, porque os tiros foram na sexta à noite. Confira aos 50 min e pare ali se a perna estiver pesada, se o esforço passar de 4 de 10 ou se a FC não ficar abaixo de 165 sem caminhar.",
      "status": "pendente"
     },
     {
@@ -1265,7 +1265,7 @@
     {
      "data": "2027-01-02",
      "treino": "perna",
-     "nota": "Versão curta: 3 séries de quadríceps e 3 de posterior. Logo depois do longão, se ele for no fim da tarde, ou 6 h ou mais depois, se for de manhã. Perna pesada: pule."
+     "nota": "Versão curta: 3 séries de quadríceps e 3 de posterior. Com o longão de manhã, espere 6 h ou mais. Com o longão no fim da tarde, faça logo depois. Se estiver cansado, é a primeira coisa a cortar."
     }
    ],
    "metas": {
