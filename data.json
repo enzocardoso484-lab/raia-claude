@@ -122,15 +122,15 @@
   "ritmosNota": "Leves e longões pela FC, até 165. Treinos fortes pelo ritmo. Os tiros de VO2 ficam mais rápidos ao longo das semanas, rumo a 4'00.",
   "sync": {
    "fonte": "intervals.icu, Garmin Forerunner 965",
-   "lidoEm": "2027-01-01T19:15:36-03:00",
+   "lidoEm": "2027-01-02T12:43:35-03:00",
    "ultimaAtividade": {
-    "data": "2027-01-01",
-    "nome": "Tiros de VO2 5 × 3 min",
-    "tipo": "tiros",
-    "duracaoMin": 43,
-    "distanciaKm": 7.0,
-    "ritmo": "6'09",
-    "fc": 166
+    "data": "2027-01-02",
+    "nome": "Longão",
+    "tipo": "longao",
+    "duracaoMin": 66,
+    "distanciaKm": 10.0,
+    "ritmo": "6'37",
+    "fc": 161
    }
   },
   "trajetoria": {
@@ -1212,8 +1212,9 @@
      "linhas": [
       "FC até 165"
      ],
-     "nota": "Bem leve, de preferência no fim da tarde, porque os tiros foram na sexta à noite. Confira aos 50 min e pare ali se a perna estiver pesada, se o esforço passar de 4 de 10 ou se a FC não ficar abaixo de 165 sem caminhar.",
-     "status": "pendente"
+     "nota": "RPE 2. Início às 11h30, no sol. FC máxima de 169, só no trecho final.",
+     "status": "feito",
+     "feito": "66 min · 10,0 km · 6'37/km · FC 161"
     },
     {
      "data": "2027-01-03",
@@ -1265,7 +1266,7 @@
     {
      "data": "2027-01-02",
      "treino": "perna",
-     "nota": "Versão curta: 3 séries de quadríceps e 3 de posterior. Com o longão de manhã, espere 6 h ou mais. Com o longão no fim da tarde, faça logo depois. Se estiver cansado, é a primeira coisa a cortar."
+     "nota": "A partir das 18h30, porque o longão terminou perto das 12h40. Comece com 3 séries de quadríceps e 3 de posterior. Se a perna estiver solta, vá até 6 e 6, sem chegar à falha. Se estiver cansado, pule."
     }
    ],
    "metas": {
@@ -1438,6 +1439,18 @@
   }
  ],
  "atividades": [
+  {
+   "data": "2027-01-02",
+   "nome": "Longão",
+   "tipo": "longao",
+   "duracaoMin": 66,
+   "distanciaKm": 10.0,
+   "ritmo": "6'37",
+   "fc": 161,
+   "rpe": "2",
+   "nota": "Início às 11h30, no sol, no dia seguinte aos tiros. O relógio voltou o VO2 máx estimado para 52.",
+   "analise": "Um dos melhores longões do ciclo: 66 min e 10 km com esforço 2, no sol e menos de 24 h depois dos tiros. A FC ficou estável, perto de 160 a 163 do 3º ao 9º km, e só no trecho final chegou a 165 a 167, com máxima de 169. Contra os primeiros 10 km do longão do dia 26, mesma FC média, de 161, e 17 s/km mais rápido (6'37 contra 6'54). É um bom sinal de base aeróbica, mesmo sem dar para comparar o calor dos dois dias. O VO2 do relógio oscila 1 ponto de um dia para o outro, então olhe a tendência de semanas. Semana fechada com 5 de 5 corridas e 35,6 km."
+  },
   {
    "data": "2027-01-01",
    "nome": "Tiros de VO2 5 × 3 min",
